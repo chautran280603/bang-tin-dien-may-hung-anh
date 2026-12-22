@@ -1,0 +1,1193 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bảng Tin Thị Trường Hàng Ngày — Điện Máy Hùng Anh</title>
+  <style>
+    :root {
+      --bg: #F1F5F9;
+      --surface: #FFFFFF;
+      --surface-soft: #F8FAFC;
+      --ink: #0F172A;
+      --ink-muted: #475569;
+      --ink-light: #64748B;
+      --border: #E2E8F0;
+      --fb: #1D4ED8;
+      --fb-soft: #EFF6FF;
+      --fb-border: #BFDBFE;
+      --tt: #E11D48;
+      --tt-soft: #FFF1F2;
+      --tt-border: #FECDD3;
+      --emerald: #059669;
+      --emerald-soft: #ECFDF5;
+      --emerald-border: #A7F3D0;
+      --amber: #D97706;
+      --amber-soft: #FFFBEB;
+      --amber-border: #FDE68A;
+      --navy: #0F172A;
+      --radius: 14px;
+      --shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Top Executive Masthead */
+    .masthead {
+      background: linear-gradient(135deg, #0F172A 0%, #1E293B 60%, #1E3A8A 100%);
+      color: #FFFFFF;
+      padding: 20px 24px 18px;
+      border-bottom: 3px solid #D97706;
+    }
+    .masthead-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand-block { display: flex; align-items: center; gap: 14px; }
+    .brand-badge {
+      width: 48px; height: 48px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #F59E0B, #EA580C);
+      color: #FFFFFF;
+      font-weight: 900;
+      font-size: 20px;
+      display: flex; align-items: center; justify-content: center;
+      letter-spacing: -0.5px;
+      box-shadow: 0 4px 12px rgba(234, 88, 12, 0.35);
+      flex-shrink: 0;
+    }
+    .brand-title { font-size: 20px; font-weight: 800; letter-spacing: -0.3px; }
+    .brand-sub { font-size: 13px; color: #CBD5E1; margin-top: 2px; }
+    .brand-sub strong { color: #FDE68A; }
+
+    .masthead-actions {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+    }
+    .control-pill {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #FFFFFF;
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      display: inline-flex; align-items: center; gap: 8px;
+    }
+    .control-pill select {
+      background: transparent;
+      border: none;
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 13px;
+      outline: none;
+      cursor: pointer;
+    }
+    .control-pill select option { color: #0F172A; background: #FFFFFF; }
+    .btn-sheet {
+      background: #10B981;
+      color: #FFFFFF;
+      text-decoration: none;
+      padding: 9px 14px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 700;
+      display: inline-flex; align-items: center; gap: 6px;
+      transition: background 0.15s ease;
+    }
+    .btn-sheet:hover { background: #059669; }
+
+    /* Sticky Toolbar */
+    .toolbar {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 24px;
+    }
+    .toolbar-inner {
+      max-width: 1280px; margin: 0 auto;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tab-btn {
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--ink-muted);
+      padding: 9px 16px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex; align-items: center; gap: 7px;
+      transition: all 0.15s ease;
+    }
+    .tab-btn:hover { border-color: #94A3B8; color: var(--ink); }
+    .tab-btn.active-overview { background: var(--navy); color: #FFFFFF; border-color: var(--navy); }
+    .tab-btn.active-videos { background: #EA580C; color: #FFFFFF; border-color: #EA580C; }
+    .tab-btn.active-fb { background: var(--fb); color: #FFFFFF; border-color: var(--fb); }
+    .tab-btn.active-tt { background: var(--tt); color: #FFFFFF; border-color: var(--tt); }
+
+    .search-box {
+      position: relative; min-width: 260px; flex: 0 1 320px;
+    }
+    .search-box input {
+      width: 100%;
+      padding: 9px 14px 9px 36px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: 13.5px;
+      background: var(--surface-soft);
+      color: var(--ink);
+      outline: none;
+    }
+    .search-box input:focus { border-color: var(--fb); background: #FFFFFF; }
+    .search-icon {
+      position: absolute; left: 11px; top: 50%; transform: translateY(-50%);
+      color: var(--ink-light); font-size: 14px; pointer-events: none;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1280px;
+      margin: 22px auto 60px;
+      padding: 0 24px;
+    }
+
+    /* Info Strip */
+    .meta-strip {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 10px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 11px 16px;
+      margin-bottom: 20px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+    .meta-strip strong { color: var(--ink); }
+    .guardrail-pill {
+      background: var(--amber-soft);
+      border: 1px solid var(--amber-border);
+      color: #92400E;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 12px;
+    }
+
+    /* Weather / Headline Banner */
+    .alert-banner {
+      background: linear-gradient(135deg, #FEF3C7 0%, #FFFBEB 100%);
+      border: 1px solid #FCD34D;
+      border-left: 5px solid #D97706;
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin-bottom: 22px;
+      box-shadow: var(--shadow);
+    }
+    .alert-top {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+      margin-bottom: 8px;
+    }
+    .alert-badge {
+      background: #B45309; color: #FFFFFF;
+      font-size: 11.5px; font-weight: 800; padding: 4px 10px; border-radius: 999px;
+      letter-spacing: 0.3px;
+    }
+    .weather-stats { font-size: 13px; font-weight: 700; color: #78350F; }
+    .alert-banner p { font-size: 14px; color: #451A03; }
+
+    /* Section Headers */
+    .section { margin-bottom: 28px; }
+    .section-header {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--border);
+    }
+    .section-title {
+      font-size: 18px; font-weight: 800; color: var(--ink);
+      display: flex; align-items: center; gap: 8px;
+    }
+    .layer-tag {
+      font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;
+      padding: 3px 9px; border-radius: 6px;
+      background: var(--navy); color: #FFFFFF;
+    }
+    .layer-tag.fb { background: var(--fb); }
+    .layer-tag.tt { background: var(--tt); }
+    .layer-tag.emerald { background: var(--emerald); }
+
+    /* Hero Issue Headline Card */
+    .channel-hero {
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      margin-bottom: 22px;
+      color: #FFFFFF;
+      box-shadow: var(--shadow);
+    }
+    .channel-hero.fb-hero { background: linear-gradient(135deg, #1E3A8A 0%, #2563EB 100%); }
+    .channel-hero.tt-hero { background: linear-gradient(135deg, #0F172A 0%, #9F1239 100%); }
+    .channel-hero .kicker {
+      font-size: 11.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.7px;
+      opacity: 0.88; margin-bottom: 6px;
+    }
+    .channel-hero h2 { font-size: 20px; font-weight: 800; line-height: 1.35; }
+    .channel-hero p { font-size: 13.5px; opacity: 0.92; margin-top: 8px; }
+
+    /* Deep Dive Competitor Pillar Cards */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+      gap: 16px;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      box-shadow: var(--shadow);
+    }
+    .pillar-card h3 {
+      font-size: 15.5px; font-weight: 800; color: var(--ink);
+      margin-bottom: 6px; line-height: 1.35;
+    }
+    .comp-line {
+      font-size: 12.5px; font-weight: 700; color: var(--fb);
+      margin-bottom: 12px; display: inline-block;
+      background: var(--fb-soft); border: 1px solid var(--fb-border);
+      padding: 3px 9px; border-radius: 6px;
+    }
+    .comp-line.tt { color: var(--tt); background: var(--tt-soft); border-color: var(--tt-border); }
+
+    .deep-grid {
+      display: grid; grid-template-columns: 1fr; gap: 10px;
+    }
+    .deep-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 13.2px;
+    }
+    .deep-box .lbl {
+      display: block; font-size: 11px; font-weight: 800; text-transform: uppercase;
+      letter-spacing: 0.4px; color: var(--ink-light); margin-bottom: 3px;
+    }
+    .deep-box.gap {
+      background: var(--emerald-soft);
+      border-color: var(--emerald-border);
+    }
+    .deep-box.gap .lbl { color: #047857; }
+    .deep-box.gap span { color: #064E3B; font-weight: 500; }
+
+    /* Table */
+    .table-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow-x: auto;
+      box-shadow: var(--shadow);
+    }
+    table { width: 100%; border-collapse: collapse; min-width: 760px; font-size: 13.5px; }
+    thead th {
+      background: #0F172A; color: #FFFFFF;
+      text-align: left; padding: 12px 14px; font-size: 12.5px; font-weight: 700;
+    }
+    tbody td {
+      padding: 13px 14px; border-bottom: 1px solid var(--border); vertical-align: top;
+    }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:nth-child(even) { background: #F8FAFC; }
+    .td-comp { font-weight: 800; color: var(--navy); width: 16%; }
+    .td-counter {
+      background: #ECFDF5; color: #065F46; font-weight: 600;
+    }
+
+    /* Hung Anh Strategy Cards */
+    .strategy-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--emerald);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+    }
+    .strategy-card h4 { font-size: 14.5px; font-weight: 800; color: var(--navy); margin-bottom: 8px; }
+    .strategy-card p { font-size: 13px; color: var(--ink-muted); margin-bottom: 6px; }
+    .strategy-card p strong { color: var(--ink); }
+
+    /* Copyable Post / Script Cards */
+    .copy-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      box-shadow: var(--shadow);
+      display: flex; flex-direction: column; gap: 10px;
+    }
+    .copy-card-head {
+      display: flex; align-items: flex-start; justify-content: space-between; gap: 12px;
+    }
+    .copy-card h4 { font-size: 15px; font-weight: 800; color: var(--navy); }
+    .copy-btn {
+      background: var(--navy); color: #FFFFFF;
+      border: none; border-radius: 8px;
+      padding: 7px 12px; font-size: 12px; font-weight: 700;
+      cursor: pointer; white-space: nowrap; flex-shrink: 0;
+      transition: background 0.15s ease;
+    }
+    .copy-btn:hover { background: var(--fb); }
+    .script-block {
+      background: #F8FAFC; border: 1px solid var(--border);
+      border-radius: 10px; padding: 12px 14px; font-size: 13.3px; white-space: pre-line;
+    }
+    .script-tag {
+      display: inline-block; font-size: 11px; font-weight: 800;
+      padding: 2px 8px; border-radius: 5px; margin-bottom: 5px;
+      background: #E2E8F0; color: #1E293B;
+    }
+    .script-tag.hook { background: #FEE2E2; color: #991B1B; }
+    .script-tag.cta { background: #DCFCE7; color: #166534; }
+    .script-tag.setting { background: #DBEAFE; color: #1E40AF; }
+
+    /* Question Chips */
+    .q-list { list-style: none; display: grid; gap: 9px; }
+    .q-list li {
+      background: #FFFFFF; border: 1px solid var(--border);
+      border-left: 4px solid var(--tt);
+      border-radius: 10px; padding: 11px 14px;
+      font-size: 13.5px; font-weight: 600; color: var(--ink);
+    }
+
+    /* Role Action Cards on Overview */
+    .role-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 16px 18px; box-shadow: var(--shadow);
+    }
+    .role-badge {
+      display: inline-block; font-size: 11.5px; font-weight: 800;
+      padding: 4px 10px; border-radius: 999px; margin-bottom: 10px;
+    }
+    .role-content { background: var(--fb-soft); color: var(--fb); }
+    .role-mc { background: var(--tt-soft); color: var(--tt); }
+    .role-sale { background: var(--emerald-soft); color: var(--emerald); }
+    .role-card ul { padding-left: 18px; font-size: 13.3px; color: var(--ink-muted); }
+    .role-card li { margin-bottom: 7px; }
+    .role-card li strong { color: var(--ink); }
+
+    /* Sources Footer */
+    .sources-box {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 14px 18px; font-size: 12.5px; color: var(--ink-muted);
+    }
+    .sources-box ul { list-style: none; display: flex; flex-wrap: wrap; gap: 10px 18px; margin-top: 8px; }
+    .sources-box a { color: var(--fb); text-decoration: none; font-weight: 600; }
+    .sources-box a:hover { text-decoration: underline; }
+
+    /* Competitor Video Feed Cards */
+    .video-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+      display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
+    }
+    .video-card.tier-mid { border-left-color: #7C3AED; }
+    .video-card.tier-small { border-left-color: #EA580C; }
+    .video-card.tier-big { border-left-color: var(--fb); }
+    .video-meta-row {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px;
+    }
+    .tier-badge {
+      font-size: 11px; font-weight: 800; padding: 3px 8px; border-radius: 999px;
+      display: inline-block;
+    }
+    .tier-badge.small { background: #FFF7ED; color: #C2410C; border: 1px solid #FED7AA; }
+    .tier-badge.mid { background: #F5F3FF; color: #6D28D9; border: 1px solid #DDD6FE; }
+    .tier-badge.big { background: var(--fb-soft); color: var(--fb); border: 1px solid var(--fb-border); }
+    .video-time { font-size: 12px; font-weight: 700; color: var(--ink-light); }
+    .video-title { font-size: 14.5px; font-weight: 800; color: var(--ink); line-height: 1.38; }
+    .video-metrics {
+      font-size: 12.2px; font-weight: 700; color: #0F766E;
+      background: #F0FDFA; border: 1px solid #CCFBF1;
+      padding: 4px 9px; border-radius: 7px; display: inline-block; align-self: flex-start;
+    }
+    .video-analysis { font-size: 13px; color: var(--ink-muted); }
+    .video-raw-url {
+      font-size: 11.8px; color: var(--fb); word-break: break-all;
+      background: var(--surface-soft); border: 1px dashed var(--border);
+      padding: 6px 9px; border-radius: 7px; text-decoration: none; display: block;
+    }
+    .video-raw-url:hover { text-decoration: underline; background: var(--fb-soft); }
+    .video-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 2px; }
+    .btn-watch {
+      background: var(--tt); color: #FFFFFF; text-decoration: none;
+      padding: 7px 13px; border-radius: 8px; font-size: 12.5px; font-weight: 700;
+      display: inline-flex; align-items: center; gap: 5px;
+    }
+    .btn-watch.fb { background: var(--fb); }
+    .btn-watch:hover { opacity: 0.9; }
+    .btn-channel {
+      background: var(--surface-soft); color: var(--ink); border: 1px solid var(--border);
+      text-decoration: none; padding: 7px 11px; border-radius: 8px; font-size: 12px; font-weight: 700;
+    }
+    .btn-channel:hover { border-color: #94A3B8; }
+
+    /* Watchlist Tier Cards */
+    .watchlist-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 16px 18px; box-shadow: var(--shadow);
+    }
+    .watchlist-card h4 { font-size: 14.5px; font-weight: 800; color: var(--navy); margin-bottom: 4px; }
+    .watchlist-card .role-note { font-size: 12.5px; color: var(--ink-light); margin-bottom: 10px; }
+    .watchlist-list { list-style: none; display: grid; gap: 8px; }
+    .watchlist-list li {
+      font-size: 13px; padding: 8px 10px; background: var(--surface-soft);
+      border: 1px solid var(--border); border-radius: 8px;
+      display: flex; align-items: flex-start; justify-content: space-between; gap: 10px;
+    }
+    .watchlist-list a { color: var(--fb); font-weight: 700; text-decoration: none; white-space: nowrap; font-size: 12px; }
+    .watchlist-list a:hover { text-decoration: underline; }
+
+    /* Toast */
+    .toast {
+      position: fixed; bottom: 24px; right: 24px;
+      background: #0F172A; color: #FFFFFF;
+      padding: 11px 18px; border-radius: 10px;
+      font-size: 13px; font-weight: 700;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.25);
+      opacity: 0; pointer-events: none; transform: translateY(10px);
+      transition: all 0.2s ease; z-index: 99;
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    .hidden { display: none !important; }
+    mark { background: #FEF08A; color: #0F172A; padding: 0 2px; border-radius: 3px; }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand-block">
+        <div class="brand-badge">HA</div>
+        <div>
+          <div class="brand-title">BẢNG TIN THỊ TRƯỜNG HÀNG NGÀY — ĐIỆN MÁY HÙNG ANH</div>
+          <div class="brand-sub">Định vị: <strong>Giải pháp trọn gói giúp giải phóng Thời gian, Công sức và Tiền bạc</strong> • 56 Nguyễn Xiển, Hà Nội</div>
+        </div>
+      </div>
+      <div class="masthead-actions">
+        <div class="control-pill">
+          <span>📅 Ngày phát hành:</span>
+          <select id="dateSelect" aria-label="Chọn ngày bản tin"></select>
+        </div>
+        <a id="sheetLink" class="btn-sheet" href="#" target="_blank" rel="noopener">📊 Mở Google Sheets</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="toolbar">
+    <div class="toolbar-inner">
+      <div class="tabs">
+        <button class="tab-btn active-overview" data-tab="overview">🧭 Tổng quan 2 luồng</button>
+        <button class="tab-btn" data-tab="videos" id="videosTabBtn">🎬 Link Video đối thủ</button>
+        <button class="tab-btn" data-tab="facebook">🔵 Luồng 1A: Facebook (08:00)</button>
+        <button class="tab-btn" data-tab="tiktok">📱 Luồng 1B: TikTok (08:15)</button>
+      </div>
+      <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input id="searchInput" type="text" placeholder="Lọc nhanh: MediaMart, LG, Funiki, kịch bản..." />
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="meta-strip">
+      <div>
+        <span>Cập nhật gần nhất: <strong id="lastUpdated">—</strong></span>
+        &nbsp;|&nbsp;
+        <span>Lịch chạy tự động: <strong>FB 08:00</strong> &amp; <strong>TikTok 08:15</strong> (GMT+7)</span>
+      </div>
+      <span class="guardrail-pill">⚠️ Quy tắc bắt buộc: Chỉ trả thẳng giá kho (không trả góp) • Giao lắp trong ngày Hà Nội</span>
+    </div>
+
+    <div id="contentRoot"></div>
+  </main>
+
+  <div id="toast" class="toast">Đã sao chép nội dung!</div>
+
+  <script src="./data/newsfeed_data.js"></script>
+  <script>
+    (async function () {
+      let feed = window.HUNG_ANH_FEED;
+      if (window.location.protocol.startsWith('http')) {
+        try {
+          const resp = await fetch('./data/newsfeed_data.json?ts=' + Date.now(), { cache: 'no-store' });
+          if (resp.ok) feed = await resp.json();
+        } catch (err) {
+          console.warn('Fallback to bundled newsfeed_data.js', err);
+        }
+      }
+      if (!feed || !feed.dates || !feed.dates.length) {
+        document.getElementById('contentRoot').innerHTML =
+          '<div class="card">Chưa có dữ liệu bản tin. Vui lòng chạy script cập nhật dữ liệu.</div>';
+        return;
+      }
+
+      let currentTab = 'overview';
+      let currentDate = feed.dates[0];
+      let searchTerm = '';
+
+      const dateSelect = document.getElementById('dateSelect');
+      const searchInput = document.getElementById('searchInput');
+      const contentRoot = document.getElementById('contentRoot');
+      const sheetLink = document.getElementById('sheetLink');
+      const lastUpdated = document.getElementById('lastUpdated');
+
+      sheetLink.href = feed.brand.google_sheet_url;
+      lastUpdated.textContent = feed.last_updated;
+
+      feed.dates.forEach((d) => {
+        const opt = document.createElement('option');
+        opt.value = d;
+        opt.textContent = d;
+        dateSelect.appendChild(opt);
+      });
+
+      function esc(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function hl(str) {
+        const safe = esc(str);
+        if (!searchTerm) return safe;
+        const re = new RegExp('(' + searchTerm.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi');
+        return safe.replace(re, '<mark>$1</mark>');
+      }
+
+      function showToast(msg) {
+        const t = document.getElementById('toast');
+        t.textContent = msg;
+        t.classList.add('show');
+        clearTimeout(window.__toastTimer);
+        window.__toastTimer = setTimeout(() => t.classList.remove('show'), 2200);
+      }
+
+      window.__copyStore = {};
+      let copySeq = 0;
+      function registerCopy(text) {
+        const id = 'cp_' + (++copySeq);
+        window.__copyStore[id] = text;
+        return id;
+      }
+
+      document.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-copy-id]');
+        if (!btn) return;
+        const text = window.__copyStore[btn.getAttribute('data-copy-id')] || '';
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(() => showToast('Đã sao chép nội dung vào bộ nhớ tạm!'));
+        } else {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          showToast('Đã sao chép nội dung!');
+        }
+      });
+
+      function tierClass(tier) {
+        const s = String(tier || '').toLowerCase();
+        if (s.includes('nhỏ') || s.includes('tổng kho')) return 'small';
+        if (s.includes('vừa')) return 'mid';
+        return 'big';
+      }
+
+      function renderVideoCards(videos, channelKind) {
+        if (!videos || !videos.length) return '';
+        const isFb = channelKind === 'fb';
+        return `
+          <section class="section">
+            <div class="section-header">
+              <div class="section-title">
+                <span class="layer-tag ${isFb ? 'fb' : 'tt'}">🎬 Video &amp; Bài đăng mới</span>
+                Link xem trực tiếp Video / Bài đăng gần nhất của đối thủ (3 cấp tại Hà Nội)
+              </div>
+            </div>
+            <div class="grid-2">
+              ${videos.map((v) => {
+                const tc = tierClass(v.tier);
+                return `
+                  <article class="video-card tier-${tc}">
+                    <div style="display:flex;flex-direction:column;gap:8px;">
+                      <div class="video-meta-row">
+                        <div>
+                          <strong style="font-size:14px;color:var(--navy);">${hl(v.competitor)}</strong>
+                          &nbsp;<span class="tier-badge ${tc}">${hl(v.tier)}</span>
+                        </div>
+                        <span class="video-time">🕒 ${hl(v.time_posted)} • ${hl(v.format)}</span>
+                      </div>
+                      <div class="video-title">${hl(v.title)}</div>
+                      <span class="video-metrics">📈 ${hl(v.metrics)}</span>
+                      <div class="video-analysis"><strong>Phân tích nhanh:</strong> ${hl(v.analysis)}</div>
+                      <a class="video-raw-url" href="${esc(v.video_url)}" target="_blank" rel="noopener">🔗 ${esc(v.video_url)}</a>
+                    </div>
+                    <div class="video-actions">
+                      <a class="btn-watch ${isFb ? 'fb' : ''}" href="${esc(v.video_url)}" target="_blank" rel="noopener">▶ Xem video / bài gốc</a>
+                      ${v.channel_url ? `<a class="btn-channel" href="${esc(v.channel_url)}" target="_blank" rel="noopener">Mở kênh đối thủ ↗</a>` : ''}
+                    </div>
+                  </article>
+                `;
+              }).join('')}
+            </div>
+          </section>
+        `;
+      }
+
+      function renderWatchlist(tiers, channelKind) {
+        if (!tiers || !tiers.length) return '';
+        const isFb = channelKind === 'fb';
+        return `
+          <section class="section">
+            <div class="section-header">
+              <div class="section-title">
+                <span class="layer-tag ${isFb ? 'fb' : 'tt'}">3 Cấp Đối Thủ</span>
+                Danh sách đối thủ theo dõi (Chuỗi lớn • Đại lý cấp vừa • Tổng kho nhỏ Hà Nội)
+              </div>
+            </div>
+            <div class="grid-3">
+              ${tiers.map((t) => `
+                <div class="watchlist-card">
+                  <h4>${hl(t.tier)}</h4>
+                  <div class="role-note">${hl(t.role)}</div>
+                  <ul class="watchlist-list">
+                    ${t.competitors.map((c) => `
+                      <li>
+                        <div><strong>${hl(c.name)}</strong><div style="font-size:12px;color:var(--ink-muted);margin-top:2px;">${hl(c.note)}</div></div>
+                        <a href="${esc(c.url)}" target="_blank" rel="noopener">Mở ↗</a>
+                      </li>
+                    `).join('')}
+                  </ul>
+                </div>
+              `).join('')}
+            </div>
+          </section>
+        `;
+      }
+
+      function renderSources(sources) {
+        if (!sources || !sources.length) return '';
+        return `
+          <div class="sources-box">
+            <strong>Nguồn dữ liệu &amp; dẫn chứng kiểm chứng hôm nay:</strong>
+            <ul>
+              ${sources.map((s) => `<li>🔗 <a href="${esc(s.url)}" target="_blank" rel="noopener">${hl(s.label)}</a></li>`).join('')}
+            </ul>
+          </div>
+        `;
+      }
+
+      function renderAllVideos(issue) {
+        const fbVids = (issue.facebook && issue.facebook.recent_competitor_videos) || [];
+        const ttVids = (issue.tiktok && issue.tiktok.recent_competitor_videos) || [];
+        return `
+          <div class="channel-hero" style="background:linear-gradient(135deg,#0F172A 0%,#C2410C 100%);">
+            <div class="kicker">🎬 TỔNG HỢP LINK VIDEO &amp; BÀI ĐĂNG MỚI NHẤT CỦA ĐỐI THỦ • ${esc(issue.date)}</div>
+            <h2>Tổng cộng ${fbVids.length + ttVids.length} link video / bài đăng thực tế từ Đại lý cấp vừa &amp; Tổng kho nhỏ Hà Nội</h2>
+            <p>Bấm trực tiếp vào nút <strong>▶ Xem video / bài gốc</strong> hoặc đường link bên dưới mỗi thẻ để mở xem ngay video đối thủ đang làm trên TikTok và Facebook.</p>
+          </div>
+          ${renderVideoCards(ttVids, 'tt')}
+          ${renderVideoCards(fbVids, 'fb')}
+        `;
+      }
+
+      function renderOverview(issue) {
+        const fb = issue.facebook;
+        const tt = issue.tiktok;
+        const fbVids = (fb && fb.recent_competitor_videos) || [];
+        const ttVids = (tt && tt.recent_competitor_videos) || [];
+        const allTopVids = [...ttVids.slice(0, 3), ...fbVids.slice(0, 3)];
+        return `
+          ${fb && fb.weather_signal ? `
+            <div class="alert-banner">
+              <div class="alert-top">
+                <span class="alert-badge">🌡️ ${hl(fb.weather_signal.status)}</span>
+                <span class="weather-stats">${hl(fb.weather_signal.temp)} • Độ ẩm: ${hl(fb.weather_signal.humidity)}</span>
+              </div>
+              <p>${hl(fb.weather_signal.trigger_insight)}</p>
+            </div>
+          ` : ''}
+
+          ${allTopVids.length ? `
+            <section class="section">
+              <div class="section-header">
+                <div class="section-title"><span class="layer-tag tt">🎬 Video đối thủ mới nhất</span> Bấm xem trực tiếp Video &amp; Bài đăng các bên vừa làm (${fbVids.length + ttVids.length} link)</div>
+                <button class="copy-btn" style="background:#EA580C;" onclick="window.__switchTab('videos')">Xem toàn bộ ${fbVids.length + ttVids.length} link Video →</button>
+              </div>
+              <div class="grid-2">
+                ${allTopVids.map((v) => {
+                  const tc = tierClass(v.tier);
+                  const isFbItem = String(v.video_url || '').includes('facebook.com');
+                  return `
+                    <article class="video-card tier-${tc}">
+                      <div style="display:flex;flex-direction:column;gap:7px;">
+                        <div class="video-meta-row">
+                          <div><strong style="font-size:14px;">${hl(v.competitor)}</strong> &nbsp;<span class="tier-badge ${tc}">${hl(v.tier)}</span></div>
+                          <span class="video-time">${hl(v.format)} • ${hl(v.time_posted)}</span>
+                        </div>
+                        <div class="video-title">${hl(v.title)}</div>
+                        <span class="video-metrics">📈 ${hl(v.metrics)}</span>
+                        <div class="video-analysis">${hl(v.analysis)}</div>
+                        <a class="video-raw-url" href="${esc(v.video_url)}" target="_blank" rel="noopener">🔗 ${esc(v.video_url)}</a>
+                      </div>
+                      <div class="video-actions">
+                        <a class="btn-watch ${isFbItem ? 'fb' : ''}" href="${esc(v.video_url)}" target="_blank" rel="noopener">▶ Xem video / bài gốc</a>
+                        ${v.channel_url ? `<a class="btn-channel" href="${esc(v.channel_url)}" target="_blank" rel="noopener">Mở kênh ↗</a>` : ''}
+                      </div>
+                    </article>
+                  `;
+                }).join('')}
+              </div>
+            </section>
+          ` : ''}
+
+          <section class="section">
+            <div class="section-header">
+              <div class="section-title"><span class="layer-tag emerald">Hành động ngay</span> Phân việc đầu ngày cho Team Hùng Anh (Mục tiêu chốt 2% → 7%)</div>
+            </div>
+            <div class="grid-3">
+              <div class="role-card">
+                <span class="role-badge role-content">📝 1 Content Full-time (Facebook)</span>
+                <ul>
+                  <li><strong>Đảo trục ngay sang Máy giặt sấy:</strong> Lên bài/Ads bắt sóng rét ẩm 13–16°C hôm nay (thay vì đăng thuần điều hòa).</li>
+                  <li><strong>Dùng 2 mẫu viết sẵn</strong> ở tab Facebook: 1 bài B2C Máy giặt sấy + 1 bài Combo Nhà mới / Chung cư mini (Funiki &amp; Casper).</li>
+                  <li><strong>Gắn bộ lọc Hà Nội &amp; trả thẳng giá kho</strong> ngay trong CTA để nâng chất lượng Inbox về Retion.</li>
+                </ul>
+              </div>
+              <div class="role-card">
+                <span class="role-badge role-mc">🎬 1 MC + 1 Quay dựng (TikTok mới)</span>
+                <ul>
+                  <li><strong>Quay ngay 2 kịch bản 45–50s</strong> ở tab TikTok: (1) MC Kiểm kho 56 Nguyễn Xiển giải mã rẻ hơn 2–3 triệu; (2) Chuyên gia thật thà gỡ lỗi nhăn &amp; tốn điện máy giặt sấy.</li>
+                  <li><strong>Khai thác ca lắp thực tế:</strong> Nhờ đội thợ riêng quay dọc 15s lúc giao lắp căn hộ/chung cư mini để MC lồng tiếng.</li>
+                  <li><strong>Ghim 3 video trụ cột</strong> khi mở kênh mới để tăng uy tín ngay khi khách vào kiểm tra.</li>
+                </ul>
+              </div>
+              <div class="role-card">
+                <span class="role-badge role-sale">💬 2 Sale Online + Chatbot (Retion)</span>
+                <ul>
+                  <li><strong>Nạp ngay 2 kịch bản gỡ từ chối</strong> ở tab Facebook: (1) Khách hỏi trả góp 0% → chuyển sang lợi ích tiết kiệm thẳng 2–3tr tiền mặt &amp; kiểm hàng lắp xong mới thanh toán; (2) Gỡ nỗi lo máy giặt sấy nhăn/tốn điện.</li>
+                  <li><strong>Hỏi đủ 3 câu trước khi báo giá:</strong> Quận Hà Nội + số người/phòng + dùng ngay hay hoàn thiện nhà mới.</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <section class="section">
+            <div class="section-header">
+              <div class="section-title"><span class="layer-tag">Tóm tắt 2 luồng</span> Điểm nhấn nổi bật ngày ${esc(issue.date)}</div>
+            </div>
+            <div class="grid-2">
+              <div class="card" style="border-top:4px solid var(--fb);">
+                <div style="font-size:12px;font-weight:800;color:var(--fb);margin-bottom:6px;">🔵 LUỒNG 1A — FACEBOOK (08:00)</div>
+                <h3 style="font-size:16px;margin-bottom:8px;">${fb ? hl(fb.headline) : 'Chưa có dữ liệu hôm nay'}</h3>
+                ${fb && fb.recent_competitor_videos && tt && tt.recent_competitor_videos ? `
+            <section class="section">
+              <div class="section-header">
+                <div class="section-title"><span class="layer-tag tt">🎬 Video đối thủ mới nhất</span> Xem nhanh video vừa đăng của Đại lý cấp vừa &amp; Tổng kho nhỏ Hà Nội</div>
+              </div>
+              <div class="grid-2">
+                ${[...fb.recent_competitor_videos.slice(0, 2), ...tt.recent_competitor_videos.slice(0, 2)].map((v) => {
+                  const tc = tierClass(v.tier);
+                  const isFbItem = String(v.video_url || '').includes('facebook.com');
+                  return `
+                    <article class="video-card tier-${tc}">
+                      <div style="display:flex;flex-direction:column;gap:7px;">
+                        <div class="video-meta-row">
+                          <div><strong style="font-size:14px;">${hl(v.competitor)}</strong> &nbsp;<span class="tier-badge ${tc}">${hl(v.tier)}</span></div>
+                          <span class="video-time">${hl(v.format)} • ${hl(v.time_posted)}</span>
+                        </div>
+                        <div class="video-title">${hl(v.title)}</div>
+                        <div class="video-analysis">${hl(v.analysis)}</div>
+                      </div>
+                      <div class="video-actions">
+                        <a class="btn-watch ${isFbItem ? 'fb' : ''}" href="${esc(v.video_url)}" target="_blank" rel="noopener">▶ Xem video / bài gốc</a>
+                      </div>
+                    </article>
+                  `;
+                }).join('')}
+              </div>
+            </section>
+          ` : ''}
+
+          ${fb ? `
+                  <p style="font-size:13.3px;color:var(--ink-muted);margin-bottom:12px;">Đã phân tích sâu <strong>${fb.competitor_content_pillars.length} tuyến nội dung đối thủ</strong>, đối chiếu <strong>${fb.competitor_products_promos.length} nhóm đối thủ &amp; khuyến mãi</strong>, đề xuất <strong>${fb.hung_anh_content_strategy.length} tuyến nội dung</strong> + <strong>${fb.ready_to_use_posts.length} bài viết sẵn</strong> + <strong>${fb.sales_retion_scripts.length} kịch bản Retion</strong>.</p>
+                  <button class="copy-btn" style="background:var(--fb);" onclick="window.__switchTab('facebook')">Xem chi tiết Luồng Facebook →</button>
+                ` : ''}
+              </div>
+              <div class="card" style="border-top:4px solid var(--tt);">
+                <div style="font-size:12px;font-weight:800;color:var(--tt);margin-bottom:6px;">🎬 LUỒNG 1B — TIKTOK (08:15)</div>
+                <h3 style="font-size:16px;margin-bottom:8px;">${tt ? hl(tt.headline) : 'Chưa có dữ liệu hôm nay'}</h3>
+                ${tt ? `
+                  <p style="font-size:13.3px;color:var(--ink-muted);margin-bottom:12px;">Đã phân tích sâu <strong>${tt.competitor_content_pillars.length} tuyến video đang thắng</strong>, tổng hợp <strong>${tt.hot_buyer_questions.length} câu hỏi 'hỏi mua' nóng</strong>, đề xuất <strong>${tt.hung_anh_content_strategy.length} tuyến xây kênh từ 0</strong> + <strong>${tt.ready_to_use_scripts.length} kịch bản quay sẵn cho MC</strong>.</p>
+                  <button class="copy-btn" style="background:var(--tt);" onclick="window.__switchTab('tiktok')">Xem chi tiết Luồng TikTok →</button>
+                ` : ''}
+              </div>
+            </div>
+          </section>
+
+          ${fb ? `
+            <section class="section">
+              <div class="section-header">
+                <div class="section-title"><span class="layer-tag">Radar Khuyến Mãi</span> Đối thủ đang đẩy Sản phẩm &amp; Khuyến mãi gì hôm nay?</div>
+              </div>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Đối thủ</th>
+                      <th>Sản phẩm tập trung</th>
+                      <th>Chương trình khuyến mãi đang chạy</th>
+                      <th>Đòn phản công cho Hùng Anh</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    ${fb.competitor_products_promos.map((r) => `
+                      <tr>
+                        <td class="td-comp">${hl(r.competitor)}</td>
+                        <td>${hl(r.focus_products)}</td>
+                        <td>${hl(r.promotions)}</td>
+                        <td class="td-counter">${hl(r.hung_anh_counter)}</td>
+                      </tr>
+                    `).join('')}
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          ` : ''}
+        `;
+      }
+
+      function renderFacebook(fb) {
+        if (!fb) return '<div class="card">Chưa có dữ liệu Facebook cho ngày này.</div>';
+        return `
+          <div class="channel-hero fb-hero">
+            <div class="kicker">🔵 Luồng 1A — Nghiên cứu Facebook hàng ngày • ${esc(fb.date)} • ${esc(fb.schedule_time)}</div>
+            <h2>${hl(fb.headline)}</h2>
+            <p>${hl(fb.weather_signal.status)} (${hl(fb.weather_signal.temp)} | Độ ẩm ${hl(fb.weather_signal.humidity)}) — ${hl(fb.weather_signal.trigger_insight)}</p>
+          </div>
+
+          ${renderVideoCards(fb.recent_competitor_videos, 'fb')}
+
+          <section class="section">
+            <div class="section-header">
+              <div class="section-title"><span class="layer-tag fb">Lớp 1 &amp; 2</span> Tuyến nội dung đối thủ đang chạy &amp; Phân tích sâu</div>
+            </div>
+            <div class="grid-2">
+              ${fb.competitor_content_pillars.map((p) => `
+                <article class="card pillar-card">
+                  <h3>${hl(p.pillar_name)}</h3>
+                  <span class="comp-line">Đối thủ áp dụng: ${hl(p.competitors)}</span>
+                  <div class="deep-grid">
+                    <div class="deep-box"><span class="lbl">Cách làm &amp; Hook đối thủ đang chạy</span>${hl(p.execution_and_hook)}</div>
+                    <div class="deep-box"><span class="lbl">Phân tích sâu: Tâm lý &amp; Cơ chế kéo tương tác / Inbox</span>${hl(p.psychology_mechanism)}</div>
+                    <div class="deep-box"><span class="lbl">Điểm mạnh đáng học</span>${hl(p.strengths_to_learn)}</div>
+                    <div class="deep-box gap"><span class="lbl">🎯 Kẽ hở để Điện máy Hùng Anh đánh vượt</span><span>${hl(p.gaps_for_hung_anh)}</span></div>
+                  </div>
+                </article>
+              `).join('')}
+            </div>
+          </section>
+
+          <section class="section">
+            <div class="section-header">
+              <div class="section-title"><span class="layer-tag fb">Lớp 3</span> Đối thủ đang tập trung Sản phẩm gì &amp; Chương trình khuyến mãi gì?</div>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Đối thủ</th>
+                    <th>Sản phẩm / Model đẩy mạnh</th>
+                    <th>Chương trình khuyến mãi &amp; Chính sách</th>
+                    <th>Đòn phản công của Hùng Anh</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  ${fb.competitor_products_promos.map((r) => `
+                    <tr>
+                      <td class="td-comp">${hl(r.competitor)}</td>
+                      <td>${hl(r.focus_products)}</td>
+                      <td>${hl(r.promotions)}</td>
+                      <td class="td-counter">${hl(r.hung_anh_counter)}</td>
+                    </tr>
+                  `).join('')}
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="section">
+            <div class="section-header">
+              <div class="section-title"><span class="layer-tag emerald">Lớp 4</span> Đề xuất Hệ thống Tuyến nội dung Facebook cho Điện máy Hùng Anh</div>
+            </div>
+            <div class="grid-2" style="margin-bottom:18px;">
+              ${fb.hung_anh_content_strategy.map((s) => `
+                <div class="strategy-card">
+                  <h4>${hl(s.pillar)}</h4>
+                  <p><strong>Mục tiêu:</strong> ${hl(s.goal)}</p>
+                  <p><strong>Góc đánh định vị Hùng Anh:</strong> ${hl(s.positioning_angle)}</p>
+                  <p><strong>Định dạng triển khai:</strong> ${hl(s.format)}</p>
+                </div>
+              `).join('')}
+            </div>
+
+            <div class="grid-2" style="margin-bottom:18px;">
+              ${fb.ready_to_use_posts.map((post) => {
+                const fullCopy = `${post.hook}\n\n${post.body}\n\n${post.cta}`;
+                const cid = registerCopy(fullCopy);
+                return `
+                  <div class="copy-card">
+                    <div class="copy-card-head">
+                      <div>
+                        <h4>${hl(post.title)}</h4>
+                        <div style="font-size:12px;color:var(--ink-light);margin-top:2px;">Tệp mục tiêu: ${hl(post.target)}</div>
+                      </div>
+                      <button class="copy-btn" data-copy-id="${cid}">📋 Copy bài / Ads</button>
+                    </div>
+                    <div class="script-block"><span class="script-tag hook">HOOK MỞ ĐẦU</span>\n${hl(post.hook)}</div>
+                    <div class="script-block"><span class="script-tag">NỘI DUNG CHÍNH</span>\n${hl(post.body)}</div>
+                    <div class="script-block"><span class="script-tag cta">CTA LỌC KHÁCH HÀ NỘI</span>\n${hl(post.cta)}</div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+
+            <div class="section-header">
+              <div class="section-title"><span class="layer-tag emerald">Sale &amp; Retion</span> Kịch bản gỡ từ chối cho 2 Sale Online &amp; Chatbot</div>
+            </div>
+            <div class="grid-2">
+              ${fb.sales_retion_scripts.map((sc) => {
+                const cid = registerCopy(sc.script);
+                return `
+                  <div class="copy-card">
+                    <div class="copy-card-head">
+                      <h4>${hl(sc.objection)}</h4>
+                      <button class="copy-btn" data-copy-id="${cid}">📋 Copy mẫu trả lời</button>
+                    </div>
+                    <div class="script-block">${hl(sc.script)}</div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </section>
+
+          ${renderWatchlist(fb.competitor_tiers_watchlist, 'fb')}
+          ${renderSources(fb.sources)}
+        `;
+      }
+
+      function renderTikTok(tt) {
+        if (!tt) return '<div class="card">Chưa có dữ liệu TikTok cho ngày này.</div>';
+        return `
+          <div class="channel-hero tt-hero">
+            <div class="kicker">🎬 Luồng 1B — Nghiên cứu TikTok hàng ngày • ${esc(tt.date)} • ${esc(tt.schedule_time)}</div>
+            <h2>${hl(tt.headline)}</h2>
+            <p>${hl(tt.channel_stage_note)}</p>
+          </div>
+
+          ${renderVideoCards(tt.recent_competitor_videos, 'tt')}
+
+          <section class="section">
+            <div class="section-header">
+              <div class="section-title"><span class="layer-tag tt">Lớp 1 &amp; 2</span> Tuyến Video đối thủ &amp; KOC đang thắng trên TikTok — Phân tích sâu</div>
+            </div>
+            <div class="grid-2">
+              ${tt.competitor_content_pillars.map((p) => `
+                <article class="card pillar-card">
+                  <h3>${hl(p.pillar_name)}</h3>
+                  <span class="comp-line tt">Kênh / Nhóm áp dụng: ${hl(p.competitors)}</span>
+                  <div class="deep-grid">
+                    <div class="deep-box"><span class="lbl">Cấu trúc Hook 3s &amp; Cách dựng</span>${hl(p.execution_and_hook)}</div>
+                    <div class="deep-box"><span class="lbl">Phân tích sâu: Tâm lý giữ chân &amp; đẩy thuật toán</span>${hl(p.psychology_mechanism)}</div>
+                    <div class="deep-box"><span class="lbl">Điểm mạnh đáng học</span>${hl(p.strengths_to_learn)}</div>
+                    <div class="deep-box gap"><span class="lbl">🎯 Kẽ hở để MC &amp; Kho 56 Nguyễn Xiển làm hay hơn</span><span>${hl(p.gaps_for_hung_anh)}</span></div>
+                  </div>
+                </article>
+              `).join('')}
+            </div>
+          </section>
+
+          <section class="section">
+            <div class="section-header">
+              <div class="section-title"><span class="layer-tag tt">Lớp 3</span> Sản phẩm &amp; Khuyến mãi đang lên sóng + Câu hỏi 'hỏi mua' nóng</div>
+            </div>
+            <div class="grid-2">
+              <div class="table-wrap">
+                <table style="min-width:100%;">
+                  <thead>
+                    <tr>
+                      <th>Nhóm sản phẩm đang nổi</th>
+                      <th>Tín hiệu thị trường &amp; Khuyến mãi trên TikTok</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    ${tt.trending_products_promos.map((item) => `
+                      <tr>
+                        <td class="td-comp" style="width:36%;">${hl(item.category)}</td>
+                        <td>
+                          <div style="margin-bottom:6px;">${hl(item.market_signal)}</div>
+                          <div style="font-size:12.5px;color:#047857;font-weight:600;">⚡ Xu hướng ưu đãi: ${hl(item.promo_trend)}</div>
+                        </td>
+                      </tr>
+                    `).join('')}
+                  </tbody>
+                </table>
+              </div>
+              <div class="card">
+                <h3 style="font-size:15px;font-weight:800;margin-bottom:12px;">💬 Top câu hỏi người mua hay tìm / bình luận trên TikTok</h3>
+                <ul class="q-list">
+                  ${tt.hot_buyer_questions.map((q) => `<li>"${hl(q)}"</li>`).join('')}
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <section class="section">
+            <div class="section-header">
+              <div class="section-title"><span class="layer-tag emerald">Lớp 4</span> Đề xuất Hệ thống Tuyến nội dung TikTok &amp; Kịch bản quay cho MC Hùng Anh</div>
+            </div>
+            <div class="grid-2" style="margin-bottom:18px;">
+              ${tt.hung_anh_content_strategy.map((s) => `
+                <div class="strategy-card" style="border-top-color:var(--tt);">
+                  <h4>${hl(s.pillar)}</h4>
+                  <p><strong>Mục tiêu kênh mới:</strong> ${hl(s.goal)}</p>
+                  <p><strong>Cách triển khai:</strong> ${hl(s.format)}</p>
+                </div>
+              `).join('')}
+            </div>
+
+            <div class="grid-2" style="margin-bottom:18px;">
+              ${tt.ready_to_use_scripts.map((sc) => {
+                const fullScript = `${sc.title}\nBối cảnh quay: ${sc.setting}\n\n[0-3s HOOK]\n${sc.hook_0_3s}\n\n[3-35s NỘI DUNG]\n${sc.body_3_35s}\n\n[35-45s CTA]\n${sc.cta_35_45s}\n\nHashtags: ${sc.hashtags}`;
+                const cid = registerCopy(fullScript);
+                return `
+                  <div class="copy-card">
+                    <div class="copy-card-head">
+                      <div>
+                        <h4>${hl(sc.title)}</h4>
+                        <div style="font-size:12px;color:var(--tt);font-weight:700;margin-top:2px;">${hl(sc.pillar)}</div>
+                      </div>
+                      <button class="copy-btn" data-copy-id="${cid}">📋 Copy kịch bản gửi MC</button>
+                    </div>
+                    <div class="script-block"><span class="script-tag setting">BỐI CẢNH &amp; ĐẠO CỤ QUAY</span>\n${hl(sc.setting)}</div>
+                    <div class="script-block"><span class="script-tag hook">0–3 GIÂY ĐẦU (HOOK)</span>\n${hl(sc.hook_0_3s)}</div>
+                    <div class="script-block"><span class="script-tag">3–35 GIÂY (THÂN BÀI)</span>\n${hl(sc.body_3_35s)}</div>
+                    <div class="script-block"><span class="script-tag cta">35–45 GIÂY (CTA LỌC KHÁCH HÀ NỘI)</span>\n${hl(sc.cta_35_45s)}</div>
+                    <div style="font-size:12px;color:var(--fb);font-weight:700;">${hl(sc.hashtags)}</div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+
+            <div class="alert-banner" style="background:linear-gradient(135deg,#ECFDF5 0%,#F0FDF4 100%);border-color:#6EE7B7;border-left-color:#059669;">
+              <div class="alert-top">
+                <span class="alert-badge" style="background:#059669;">🚀 MẸO TĂNG TRƯỞNG KÊNH TIKTOK MỚI TỪ 0</span>
+              </div>
+              <p style="color:#064E3B;">${hl(tt.growth_tip_new_channel)}</p>
+            </div>
+          </section>
+
+          ${renderWatchlist(tt.competitor_tiers_watchlist, 'tt')}
+          ${renderSources(tt.sources)}
+        `;
+      }
+
+      function render() {
+        copySeq = 0;
+        window.__copyStore = {};
+        const issue = feed.issues[currentDate];
+        if (!issue) return;
+
+        const totalVids = (((issue.facebook && issue.facebook.recent_competitor_videos) || []).length) +
+                          (((issue.tiktok && issue.tiktok.recent_competitor_videos) || []).length);
+        const vTab = document.getElementById('videosTabBtn');
+        if (vTab) vTab.textContent = `🎬 Link Video đối thủ (${totalVids})`;
+
+        document.querySelectorAll('.tab-btn').forEach((btn) => {
+          btn.classList.remove('active-overview', 'active-videos', 'active-fb', 'active-tt');
+          const t = btn.getAttribute('data-tab');
+          if (t === currentTab) {
+            btn.classList.add(
+              t === 'overview' ? 'active-overview' :
+              t === 'videos' ? 'active-videos' :
+              t === 'facebook' ? 'active-fb' : 'active-tt'
+            );
+          }
+        });
+
+        if (currentTab === 'overview') {
+          contentRoot.innerHTML = renderOverview(issue);
+        } else if (currentTab === 'videos') {
+          contentRoot.innerHTML = renderAllVideos(issue);
+        } else if (currentTab === 'facebook') {
+          contentRoot.innerHTML = renderFacebook(issue.facebook);
+        } else {
+          contentRoot.innerHTML = renderTikTok(issue.tiktok);
+        }
+      }
+
+      window.__switchTab = function (tabName) {
+        currentTab = tabName;
+        render();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      };
+
+      document.querySelectorAll('.tab-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          currentTab = btn.getAttribute('data-tab');
+          render();
+        });
+      });
+
+      dateSelect.addEventListener('change', (e) => {
+        currentDate = e.target.value;
+        render();
+      });
+
+      searchInput.addEventListener('input', (e) => {
+        searchTerm = e.target.value.trim();
+        render();
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>
