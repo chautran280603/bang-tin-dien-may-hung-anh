@@ -10,7 +10,7 @@
       "tiktok": "08:15 hàng ngày (GMT+7)"
     }
   },
-  "last_updated": "2026-12-24 08:41 GMT+7",
+  "last_updated": "2026-12-24 09:22 GMT+7",
   "dates": [
     "2026-12-24",
     "2026-12-23",
@@ -34,7 +34,63 @@
           "humidity": "Hôm nay 24/12 nhiều mây, có mưa vài nơi về đêm; gần sáng và ngày 25/12 đón đợt không khí lạnh cường độ rất mạnh gây mưa nhỏ rải rác, gió Đông Bắc cấp 2–3 rồi chuyển rét buốt diện rộng 26–30/12",
           "trigger_insight": "Thứ Năm 24/12 là ngày làm việc cuối cùng ngay trước kỳ nghỉ Giáng sinh 25/12 và chỉ còn 7 ngày nữa là Tết Dương lịch 01/01/2027. Hôm nay trời còn ở ngưỡng rét nhẹ 15–21°C khiến nhiều gia đình dễ chủ quan để qua lễ mới mua, nhưng ngay từ sáng mai 25/12 Hà Nội có mưa nhỏ rải rác và đêm 25–27/12 tụt thẳng xuống 9–12°C rét buốt kéo dài tới hết tháng. Đây là 'cửa sổ 12 giờ cuối' để Hùng Anh chốt đơn giao lắp ngay trong ngày 24/12 hoặc sáng sớm 25/12 giúp khách có máy giặt sấy trước đợt rét sâu, đồng thời giải phóng hoàn toàn lo lắng về lịch thợ ngày lễ và chi phí vật tư phát sinh."
         },
-        "recent_competitor_videos": [],
+        "recent_competitor_videos": [
+          {
+            "competitor": "Điện Máy Bảo Minh",
+            "tier": "Đại lý nhỏ / Tổng kho HN",
+            "time_posted": "2 ngày trước (22/12/2026)",
+            "format": "Facebook Reel (Video)",
+            "title": "MÁY GIẶT AQUA INVERTER 8.5KG – SANG TRỌNG, TIẾT KIỆM, GIẶT SẠCH!",
+            "metrics": "2 lượt thích · 51 lượt xem",
+            "analysis": "Tổng kho đối thủ trực diện tiếp tục quay Reel giới thiệu từng mã máy giặt giá mềm (Aqua 8.5kg), nhưng thiếu MC nói chuyện trực tiếp và chưa gắn bối cảnh mưa rét Noel 25/12. Hùng Anh có thể làm Reel 35s với MC so sánh nhanh Aqua/Funiki vs LG ngay tại kho 214 Nguyễn Xiển.",
+            "video_url": "https://www.facebook.com/reel/1760772282232320/",
+            "channel_url": "https://www.facebook.com/dienmaybaominh.vn/"
+          },
+          {
+            "competitor": "Siêu Thị Điện Máy Mạnh Nguyễn",
+            "tier": "Đại lý nhỏ / Tổng kho HN",
+            "time_posted": "Sáng 24/12/2026",
+            "format": "Facebook Post",
+            "title": "MERRY CHRISTMAS - CHÚC MỪNG GIÁNG SINH",
+            "metrics": "Mới đăng 35 phút trước",
+            "analysis": "Đăng bài chúc Giáng sinh giữ tương tác nhận diện thương hiệu, chưa cài CTA chuyển đổi. Hùng Anh nên kết hợp lời chúc Noel kèm thông điệp chốt nhanh 'Giao lắp gọn trong ngày 24/12 trước mưa rét 25/12'.",
+            "video_url": "https://www.facebook.com/dienmaymanhnguyen/posts/pfbid0k4sapKgSQ37K2ZnMXxv9SXc5NjRtNHrH7SNdMQpBrsJW1Z66ofcrUrni4MxExRfLl",
+            "channel_url": "https://www.facebook.com/dienmaymanhnguyen"
+          },
+          {
+            "competitor": "Siêu Thị Điện Máy HC",
+            "tier": "Đại lý cấp vừa HN",
+            "time_posted": "15 giờ trước (23/12/2026)",
+            "format": "Facebook Post",
+            "title": "ĐÓN GIÁNG SINH – RINH QUÀ NĂM MỚI · MÁY GIẶT CỬA TRÊN/ CỬA NGANG ĐỒNG LOẠT GIẢM SÂU ĐẾN 46%",
+            "metrics": "5 lượt thích · 1 bình luận · 1 chia sẻ",
+            "analysis": "HC đánh mạnh giỏ máy giặt cửa trên & cửa ngang với con số giảm tới 46% trên giá niêm yết. Hùng Anh phản đòn bằng giá kho trả thẳng thực tế rẻ hơn siêu thị 2–3 triệu + miễn phí lắp khi có sẵn nguồn chờ.",
+            "video_url": "https://www.facebook.com/hc.com.vn/posts/pfbid04ZkiPnjdyNDpmcB7E8oY9KVKYfPb3EUUBCzxgvonNs9zwX6iWJwakCadmWDyzu61l",
+            "channel_url": "https://www.facebook.com/hc.com.vn"
+          },
+          {
+            "competitor": "Siêu Thị Điện Máy HC",
+            "tier": "Đại lý cấp vừa HN",
+            "time_posted": "16 giờ trước (23/12/2026)",
+            "format": "Facebook Post",
+            "title": "MÙA ĐÔNG KHÔNG LẠNH VỚI ƯU ĐÃI SƯỞI ẤM CỰC HỜI!",
+            "metrics": "2 lượt thích · 1 bình luận/chia sẻ",
+            "analysis": "Bắt sóng rét mùa đông Hà Nội đẩy nhóm thiết bị sưởi & giữ ấm. Hùng Anh có thể bám cùng nhịp thời tiết để đẩy điều hòa 2 chiều Funiki/Casper và bình nóng lạnh Ariston/Rossi.",
+            "video_url": "https://www.facebook.com/hc.com.vn/posts/pfbid02csoGR7SyXPXDYKr5ERKJjHMHGyGzRznHwwMAZzVzq8W2BE79J2JVeEAx8XLGTMtul",
+            "channel_url": "https://www.facebook.com/hc.com.vn"
+          },
+          {
+            "competitor": "Siêu Thị Điện Máy HC",
+            "tier": "Đại lý cấp vừa HN",
+            "time_posted": "17 giờ trước (23/12/2026)",
+            "format": "Facebook Post",
+            "title": "GIÁNG SINH THÊM THẢNH THƠI – SẮM MÁY RỬA BÁT BOSCH, ƯU ĐÃI THÊM ĐẾN 10%!",
+            "metrics": "3 lượt thích · 1 bình luận · 1 chia sẻ",
+            "analysis": "Nhắm đúng tệp khách hoàn thiện nhà & gia đình cận Tết bằng máy rửa bát Bosch. Kho Hùng Anh cũng có sẵn Bosch SMS4ECI14E / SMS6ZCI16E giá kho cực tốt để bán kèm đơn nhà mới.",
+            "video_url": "https://www.facebook.com/hc.com.vn/posts/pfbid0cF74hUPxrun9gSPFN9oTiYNvZJxqNmn6B3TpbXo582g97az9rnv3FBVu84kJ54ywl",
+            "channel_url": "https://www.facebook.com/hc.com.vn"
+          }
+        ],
         "competitor_tiers_watchlist": [
           {
             "tier": "Cấp 1 — Chuỗi siêu thị lớn",
@@ -250,7 +306,74 @@
         "schedule_time": "08:15 GMT+7",
         "headline": "Thứ Năm 24/12 (Đêm Noel) Hà Nội rét 15–21°C & chỉ còn dưới 24 giờ trước không khí lạnh mạnh kèm mưa nhỏ, rét đậm 9–12°C ngày 25/12 — TikTok bùng nổ tuyến 'Bảo vệ áo len/áo phao Noel bằng Heatpump 50–55°C' & 'An toàn điện ELCB cho nhà tập thể/chung cư cũ'",
         "channel_stage_note": "Kênh TikTok Hùng Anh đang xây từ con số 0 với lợi thế 1 MC lên hình + 1 Quay dựng freelancer + kho hàng cách 56 Nguyễn Xiển ~1 km + đội xe và thợ lắp riêng. Lưu ý phiên 24/12: subagent browser không thể khởi chạy công cụ webview_browser để trích xuất trực tiếp recent_competitor_videos từ tiktok.com và youtube.com (lỗi hệ thống: 'conversation is not open in any Hub window; please open this conversation in a Hub window and try again'), nên mục recent_competitor_videos được để trống (không tự bịa URL); toàn bộ phân tích 4 lớp dựa trên dữ liệu tìm kiếm web thực tế về thị trường, khuyến mãi chuỗi lớn/đại lý/tổng kho, YouTube/TikTok ngành điện máy và dự báo thời tiết Hà Nội ngày 24–25/12/2026.",
-        "recent_competitor_videos": [],
+        "recent_competitor_videos": [
+          {
+            "competitor": "Siêu thị Điện Máy Eco-Mart",
+            "tier": "Đại lý cấp vừa HN",
+            "time_posted": "16 giờ trước (23/12/2026)",
+            "format": "TikTok Video",
+            "title": "ECO-MART CÓ MẶT TẠI HỘI NGHỊ ĐIỀU HÒA PANASONIC! Khám phá các dòng điều hòa thương mại & trung tâm",
+            "metrics": "132 lượt xem · 3 lượt thích",
+            "analysis": "Xây uy tín thương hiệu & năng lực cung ứng hàng dự án/thương mại bằng clip thực tế tại sự kiện hãng. Hùng Anh có thể làm clip tương tự ngay tại kho 214 Nguyễn Xiển nhập lô điều hòa Funiki nguyên công/xe tải để tăng niềm tin khách B2B & chung cư mini.",
+            "video_url": "https://www.tiktok.com/@ecomart_official/video/7722431365257366802",
+            "channel_url": "https://www.tiktok.com/@ecomart_official"
+          },
+          {
+            "competitor": "Siêu thị Điện Máy Eco-Mart",
+            "tier": "Đại lý cấp vừa HN",
+            "time_posted": "1 ngày trước (23/12/2026)",
+            "format": "TikTok Video",
+            "title": "Tivi LG QNED 2026 4K Mini LED, QNED80 QNED81 QNED86 có gì khác nhau?",
+            "metrics": "731 lượt xem · 9 lượt thích",
+            "analysis": "Format so sánh trực diện các mã gần nhau (QNED80 vs 81 vs 86) kéo lượng xem tốt gấp 5 lần clip sự kiện vì trúng từ khóa tìm mua. MC Hùng Anh nên áp dụng ngay format so sánh 'Funiki vs Casper' hoặc 'LG FX1410 vs Electrolux EWF1024'.",
+            "video_url": "https://www.tiktok.com/@ecomart_official/video/7722021014636350738",
+            "channel_url": "https://www.tiktok.com/@ecomart_official"
+          },
+          {
+            "competitor": "Điện máy XANH",
+            "tier": "Chuỗi siêu thị lớn",
+            "time_posted": "13 giờ trước (23/12/2026)",
+            "format": "TikTok Video",
+            "title": "Chọn bàn ủi sao cho chuẩn màu tiệc tùng cuối năm? #Dienmayxanh #Banui",
+            "metrics": "957 lượt xem · 18 lượt thích · 1 chia sẻ",
+            "analysis": "Lồng ghép bối cảnh tiệc cuối năm / Noel để bán đồ gia dụng mềm. Gợi ý cho MC Hùng Anh: làm clip '3 món đồ cứu cánh quần áo thơm phẳng đi chơi Noel & Tết Dương không sợ mưa nồm' (máy sấy bơm nhiệt + giặt hơi nước).",
+            "video_url": "https://www.tiktok.com/@dienmayxanh.official/video/7722429577682881812",
+            "channel_url": "https://www.tiktok.com/@dienmayxanh.official"
+          },
+          {
+            "competitor": "Điện máy XANH",
+            "tier": "Chuỗi siêu thị lớn",
+            "time_posted": "1 ngày trước (23/12/2026)",
+            "format": "TikTok Video",
+            "title": "Trải nghiệm Nồi cơm điện cao tần Sunhouse Mama 1.5L SHD8827 – hạt cơm nóng hổi, dẻo thơm",
+            "metrics": "137.3K lượt xem · 230 lượt thích",
+            "analysis": "Clip đạt 137.3K view nhờ quay cận trải nghiệm sử dụng thật (hơi nóng, hạt cơm thực tế) thay vì chỉ đứng đọc thông số. MC Hùng Anh áp dụng ngay cách quay 'trải nghiệm thật' khi lấy áo ấm tơi từ lồng máy sấy Heat Pump ra mặc luôn!",
+            "video_url": "https://www.tiktok.com/@dienmayxanh.official/video/7722060407506046260",
+            "channel_url": "https://www.tiktok.com/@dienmayxanh.official"
+          },
+          {
+            "competitor": "MediaMart",
+            "tier": "Chuỗi siêu thị lớn",
+            "time_posted": "15 giờ trước (23/12/2026)",
+            "format": "TikTok Video",
+            "title": "Ai gặp lỗi này thì sửa nha #mediamart #sieuthidienmay #tuvan #lonuong",
+            "metrics": "159 lượt xem · 1 lượt thích · 1 chia sẻ",
+            "analysis": "Tuyến video mẹo vặt & xử lý lỗi thiết bị cực dễ kéo Save/Follow cho kênh mới. Hùng Anh có sẵn đội thợ 10+ năm kinh nghiệm — quay series 30s 'Lỗi hay gặp khi dùng máy giặt/điều hòa mùa đông & cách tự xử lý tại nhà' sẽ ăn đề xuất rất tốt.",
+            "video_url": "https://www.tiktok.com/@mediamart.official/video/7722444506984893703",
+            "channel_url": "https://www.tiktok.com/@mediamart.official"
+          },
+          {
+            "competitor": "MediaMart",
+            "tier": "Chuỗi siêu thị lớn",
+            "time_posted": "1 ngày trước (23/12/2026)",
+            "format": "TikTok Video",
+            "title": "Không cần Inverter, máy giặt này vẫn rất tuyệt #mediamart #tuvan #maygiat",
+            "metrics": "210 lượt xem · 1 lượt thích",
+            "analysis": "Hook đi ngược số đông ('Không cần Inverter vẫn rất tuyệt') gây tò mò mạnh cho người xem tiết kiệm ngân sách. MC Hùng Anh nên dùng đúng kiểu Hook này cho dòng Điều hòa Cơ Funiki HSC09/12TMU & Máy giặt cửa trên giá kho 3–4 triệu!",
+            "video_url": "https://www.tiktok.com/@mediamart.official/video/7722094443813276935",
+            "channel_url": "https://www.tiktok.com/@mediamart.official"
+          }
+        ],
         "competitor_tiers_watchlist": [
           {
             "tier": "Cấp 1 — Chuỗi lớn trên TikTok",
