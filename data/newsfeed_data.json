@@ -10,8 +10,9 @@
       "tiktok": "08:15 hàng ngày (GMT+7)"
     }
   },
-  "last_updated": "2026-12-24 09:22 GMT+7",
+  "last_updated": "2026-12-25 10:36 GMT+7",
   "dates": [
+    "2026-12-25",
     "2026-12-24",
     "2026-12-23",
     "2026-12-22",
@@ -21,6 +22,412 @@
     "2026-12-18"
   ],
   "issues": {
+    "2026-12-25": {
+      "date": "2026-12-25",
+      "facebook": {
+        "date": "2026-12-25",
+        "channel": "Facebook",
+        "schedule_time": "08:00 GMT+7",
+        "headline": "Thứ Sáu 25/12 (Ngày Noel): Sáng mưa nhỏ rải rác 17–19°C, TỐI NAY nhiệt độ lao dốc 9–12°C rét đậm suốt cuối tuần 26–28/12 — Mở kho xuyên lễ tại 56 Nguyễn Xiển giao lắp trong ngày & đếm ngược 6 ngày tới Tết Dương 2027",
+        "weather_signal": {
+          "status": "NOEL 25/12 MƯA NHỎ SÁNG (17–19°C) → ĐÊM NAY TỤT 9–12°C RÉT ĐẬM KÉO DÀI TỚI 28/12",
+          "temp": "Hôm nay 25/12: Ban ngày 17–19°C, ĐÊM NAY tụt sâu 9–12°C | Cuối tuần 26–27/12 tâm điểm rét đậm: đêm/sáng 9–12°C, trưa hửng nắng rét khô 19–21°C | Từ 28/12–01/01/2027: nhiều mây âm u có lúc mưa nhỏ lác đác, ngày 19–21°C, đêm 14–16°C",
+          "humidity": "Sáng 25/12 nhiều mây có mưa nhỏ rải rác, gió Đông Bắc cấp 3; từ đêm 25–27/12 chuyển rét đậm (trưa khô hanh chênh nhiệt ngày–đêm tới 10°C, đêm rét buốt); từ 28/12 trở lại trạng thái âm u ẩm nhẹ",
+          "trigger_insight": "Đúng ngày Giáng sinh Thứ Sáu 25/12, không khí lạnh mạnh đã tràn về Hà Nội gây mưa nhỏ buổi sáng và kéo nhiệt độ đêm nay xuống thẳng 9–12°C (rét đậm kéo dài tới sáng 28/12). Rất nhiều gia đình Hà Nội dễ có hai tâm lý trì hoãn: (1) nghĩ ngày lễ 25/12 các kho nghỉ nên đợi cuối tuần 26–27/12 đi siêu thị, hoặc (2) thấy dự báo trưa 26–27/12 hửng nắng 19–21°C nên chủ quan không mua máy sấy — dù thực tế đêm/sáng sớm rét buốt 9–12°C áo phao, đồ trẻ nhỏ phơi vẫn ẩm lạnh không kịp mặc. Đồng thời chỉ còn đúng 6 ngày nữa tới Tết Dương lịch 01/01/2027 cho tệp nhà mới và chủ CHDV/chung cư mini."
+        },
+        "recent_competitor_videos": [],
+        "competitor_tiers_watchlist": [
+          {
+            "tier": "Cấp 1 — Chuỗi siêu thị lớn",
+            "role": "Làm chuẩn so sánh giá niêm yết & bắt sóng chiến dịch mùa vụ",
+            "competitors": [
+              {
+                "name": "Điện máy Xanh",
+                "note": "Hôm nay 25/12 là ngày cuối chiến dịch 'Ngàn Deal – No End Noel' (19–25/12: giảm tới 40%, trợ giá 3–7tr); tiếp tục chạy 'Đón Tết – Mua Máy giặt, Sấy giá sốc' (01/12/2026–03/01/2027: combo giặt+sấy giảm thêm tới 20% máy sấy, mua kèm tủ lạnh giảm thêm 10%, app Quà Tặng VIP tới 27/12). Mã tiêu biểu: Samsung WW10DG6U34LBSV 10kg (~9,19tr), LG FV1410S4M1 10kg (~8,99tr), sấy Heatpump Casper 9kg (~8,99tr)",
+                "url": "https://www.dienmayxanh.com"
+              },
+              {
+                "name": "MediaMart",
+                "note": "'Sale Chốt Năm – Christmas & Boxing Day' (01/12/2026–03/01/2027) & 'Lễ hội máy giặt sấy': giảm 30–50%+ Coex, Electrolux, LG, Toshiba, Aqua, Samsung; mua cặp giặt sấy giảm thêm tới 20% máy sấy; đặc quyền cuối tuần T7–CN (26–27/12) giảm thêm 5% tối đa 500K. Sấy thông hơi Coex 8.5kg (4,99–6,49tr), sấy Heatpump Toshiba 8kg (~11,99tr), lồng ngang Inverter (5,69–9,99tr)",
+                "url": "https://mediamart.vn"
+              },
+              {
+                "name": "Điện máy Pico",
+                "note": "'Hàng xịn giá hời – Siêu deal mùa lễ hội' (01–31/12/2026): giảm 10–70% máy giặt, máy sấy, tháp giặt sấy & máy dung tích lớn 10.5–13kg giặt chăn mền mùa đông + Flash Sale cuối tuần & voucher",
+                "url": "https://pico.vn"
+              }
+            ]
+          },
+          {
+            "tier": "Cấp 2 — Đại lý / Siêu thị cấp vừa Hà Nội & Miền Bắc",
+            "role": "Đối thủ cực đáng học về tốc độ làm Video tư vấn, Social & khuyến mãi cuối tuần",
+            "competitors": [
+              {
+                "name": "Siêu thị Điện máy HC",
+                "note": "Chiến dịch 'Mưa - Nồm - Ấm Khởi Lo - Giặt Sấy Sale To': giảm sâu kèm quà phụ kiện 300K–2tr+ cho LG WashTower, Samsung AI EcoBubble, Electrolux, Toshiba, Hitachi; hỗ trợ giao lắp Hà Nội",
+                "url": "https://www.facebook.com/hc.com.vn"
+              },
+              {
+                "name": "Siêu thị Điện máy Eco-Mart",
+                "note": "Đông Anh/Mê Linh HN — giữ ưu đãi LG tới 31/12/2026 (còn 6 ngày cuối) tặng bộ phụ kiện xếp chồng 3 triệu khi mua combo Giặt+Sấy; đẩy Aqua AQD-DH1300J.PS, Hitachi BD-D1054HVOS, Electrolux EWW9024P5WB, LG F2515RTGB, Samsung WD21B6400KV/SV + lỗi 1 đổi 1 30 ngày",
+                "url": "https://eco-mart.vn"
+              },
+              {
+                "name": "Điện máy Người Việt",
+                "note": "Hoàng Mai HN — đẩy mạnh giá kho trực tuyến cho lồng ngang LG, Electrolux, Samsung, Casper & máy sấy độc lập, kích hoạt bảo hành điện tử tại nhà",
+                "url": "https://www.facebook.com/dienmaynguoiviet"
+              },
+              {
+                "name": "Điện máy SAMNEC",
+                "note": "'Đón Giáng Sinh – Rinh Quà Đỉnh' (01–31/12/2026): quà theo bậc hóa đơn (mũ BH, sạc dự phòng Xiaomi, đồng hồ) & ưu đãi riêng máy giặt/sấy Panasonic tới 1 triệu (NA-FJ105X1BV, NA-FJ100X1DV, NA-20VDG1BVT)",
+                "url": "https://samnec.com.vn"
+              }
+            ]
+          },
+          {
+            "tier": "Cấp 3 — Đại lý nhỏ & Tổng kho bán tại kho Hà Nội",
+            "role": "Đối thủ trực diện cùng mô hình với 56 Nguyễn Xiển của Hùng Anh",
+            "competitors": [
+              {
+                "name": "Tổng kho Điện máy Bảo Minh",
+                "note": "Nam Từ Liêm HN — đẩy mạnh bán tại kho các dòng LG, Electrolux, Samsung, Casper, Funiki nguyên đai nguyên kiện, bảo hành điện tử chính hãng tại nhà HN",
+                "url": "https://www.facebook.com/dienmaybaominh.vn/"
+              },
+              {
+                "name": "Điện máy Mạnh Nguyễn",
+                "note": "Hoàng Mai/Đống Đa HN — bán lẻ giá kho cắt chi phí mặt bằng trưng bày, tập trung Electrolux, LG, Samsung, Toshiba giao lắp tại Hà Nội",
+                "url": "https://www.facebook.com/dienmaymanhnguyen"
+              },
+              {
+                "name": "Điện máy Thịnh Phát",
+                "note": "Thanh Trì HN — phủ rộng các mã bán chạy: LG (FV1410D4W1, FX1412R3KA, FV1414H3BA), Electrolux (EWW9024P3WC 9/6kg, EWW1123P5WC 11/7kg, EWW1343R7WC 13/9kg), Samsung WD10HG4U04BBSV 10/6kg, Casper WF-D95VGR1 & Funiki",
+                "url": "https://www.facebook.com/dienlanhthinhphat1"
+              },
+              {
+                "name": "Điện máy Phúc Khánh",
+                "note": "Thanh Xuân HN (sát khu Hùng Anh) — đẩy hàng nguyên đai Casper, Electrolux, LG, Funiki với tốc độ giao lắp nhanh nội thành Hà Nội",
+                "url": "https://dienmayphuckhanh.vn"
+              },
+              {
+                "name": "Tổng kho BestBuys & Thành Đô",
+                "note": "Hà Đông/Hoàng Mai HN — bán tại kho dòng LG AI DD, Electrolux, Casper & Funiki phục vụ hộ gia đình và công trình cuối năm",
+                "url": "https://muahangtaikho.vn"
+              }
+            ]
+          }
+        ],
+        "competitor_content_pillars": [
+          {
+            "pillar_name": "Tuyến 1: Chốt Sổ Ngày Cuối Noel (25/12) & Kéo Sóng Cuối Tuần Boxing Day (ĐMX, MediaMart, Pico, SAMNEC)",
+            "competitors": "Điện máy Xanh, MediaMart, Điện máy Pico, SAMNEC",
+            "execution_and_hook": "ĐMX đánh tâm lý ngày cuối cùng 'Ngàn Deal – No End Noel' (kết thúc 25/12) kèm app Quà Tặng VIP tới 27/12; MediaMart chuyển tiếp ngay sang sóng 'Christmas & Boxing Day' với đặc quyền cuối tuần Thứ 7–CN giảm thêm 5% (tối đa 500K); Pico và SAMNEC chạy xuyên hết 31/12 với voucher & quà theo bậc hóa đơn.",
+            "psychology_mechanism": "Dùng chuỗi deadline nối tiếp nhau (hết Noel tới cuối tuần Boxing Day rồi chốt năm 31/12) để giữ khách hàng luôn trong trạng thái 'nếu mua hôm nay/cuối tuần này mới được ưu đãi thêm'.",
+            "strengths_to_learn": "Biết nối nhịp sự kiện liên hoàn không bị hụt hơi sau ngày 25/12, đặc biệt MediaMart tận dụng tốt nhịp cuối tuần 26–27/12.",
+            "gaps_for_hung_anh": "Phần 'giảm thêm 5% tối đa 500K' hay voucher cuối tuần vẫn cộng vào mặt bằng giá niêm yết siêu thị cao hơn giá kho 2–3 triệu đồng, và khách mua cuối tuần 26–27/12 tại siêu thị thường phải chờ sang tuần sau mới có thợ lắp. Hùng Anh đánh thẳng: mở kho xuyên lễ 25/12 và cuối tuần, trả thẳng giá gốc kho rẻ hơn sẵn 2–3 triệu tiền mặt + đội thợ riêng 56 Nguyễn Xiển lắp xong ngay trong ngày!"
+          },
+          {
+            "pillar_name": "Tuyến 2: Giải Bài Toán 'Mưa – Rét – Nồm Ẩm' Bằng Combo Giặt Sấy & Máy Sấy Bơm Nhiệt/Thông Hơi (HC, Eco-Mart, MediaMart)",
+            "competitors": "Siêu thị Điện máy HC, Siêu thị Điện máy Eco-Mart, MediaMart",
+            "execution_and_hook": "HC chạy thông điệp trực diện 'Mưa - Nồm - Ấm Khởi Lo - Giặt Sấy Sale To' tặng phụ kiện 300K–2tr+; Eco-Mart nhấn mạnh 6 ngày cuối tặng bộ phụ kiện xếp chồng LG 3 triệu (hết 31/12); MediaMart tung giá mồi máy sấy thông hơi Coex từ 4,99–6,49tr và Heatpump Toshiba ~11,99tr, giảm thêm 20% máy sấy khi mua cặp.",
+            "psychology_mechanism": "Kích hoạt nỗi sợ quần áo ẩm hôi vào mùa mưa rét Hà Nội và đưa ra giải pháp 'cặp đôi giặt + sấy' như một khoản đầu tư cho sức khỏe và không gian logia.",
+            "strengths_to_learn": "Đặt tên chiến dịch gắn thẳng với cảm giác thời tiết ('Mưa - Nồm - Ấm') và tách phân khúc rõ ràng: thông hơi giá mềm (5–7tr) vs bơm nhiệt Heatpump tiết kiệm điện (~9–12tr+).",
+            "gaps_for_hung_anh": "Chuỗi lớn chỉ đẩy combo cả cặp 15–25 triệu trở lên hoặc đẩy nhãn riêng (Coex) để lấy giá mồi, chưa tư vấn kỹ cho nhóm nhà đã có máy giặt muốn ghép thêm máy sấy rời hoặc nhà chật chỉ đặt vừa 1 máy giặt sấy 2-trong-1. Hùng Anh giải phóng công sức bằng tư vấn 1-1 trung thực theo đúng ảnh góc logia khách gửi: giữ máy cũ nếu còn tốt hoặc chọn chuẩn máy giặt sấy / sấy rời Funiki, Casper, Electrolux, LG giá kho."
+          },
+          {
+            "pillar_name": "Tuyến 3: Phủ Mã Máy Giặt Sấy 'Quốc Dân' Giá Kho & Định Vị Hàng Nguyên Đai Bảo Hành Điện Tử (Thịnh Phát, Bảo Minh, Mạnh Nguyễn, Phúc Khánh, Người Việt)",
+            "competitors": "Thịnh Phát, Bảo Minh, Mạnh Nguyễn, Phúc Khánh, Người Việt, BestBuys",
+            "execution_and_hook": "Nhóm tổng kho Hà Nội đánh mạnh SEO & bài tổng hợp model bán chạy theo đúng nhu cầu tìm mã của khách: Electrolux UltimateCare 9/6kg–13/9kg (EWW9024P3WC, EWW1123P5WC), LG (FV1410D4W1, FX1412R3KA), Samsung WD10HG4U04BBSV, Casper WF-D95VGR1 và Funiki; cam kết cắt chi phí mặt bằng, hàng nguyên đai, kích hoạt BH điện tử tại nhà.",
+            "psychology_mechanism": "Đánh vào khách hàng lý trí đã tìm hiểu sẵn model trên mạng hoặc siêu thị và chỉ muốn tìm đúng tổng kho tại Hà Nội có sẵn hàng giao nhanh, giá mềm hơn 10–20%.",
+            "strengths_to_learn": "Lên sẵn danh sách model cụ thể theo từng phân khúc tải trọng (9kg, 10kg, 11–13kg) giúp khách chốt mã cực nhanh.",
+            "gaps_for_hung_anh": "Hầu hết tổng kho vẫn để giá web cố định và bán kiểu 'đưa hàng đến cửa', khiến khách B2C ngại phát sinh chi phí lắp đặt/vật tư và khách B2B (CHDV/nhà mới) lo khâu đồng bộ tiến độ, hóa đơn VAT. Hùng Anh khóa chặt định vị 'Giải pháp trọn gói 1 đầu mối' tại 56 Nguyễn Xiển: giá kho theo ngày cực sâu (đặc biệt Funiki & Casper), minh bạch trước vật tư, đủ VAT 100%, thợ riêng lắp xong chạy thử êm mới thanh toán."
+          }
+        ],
+        "competitor_products_promos": [
+          {
+            "competitor": "Điện máy Xanh, MediaMart & Pico (Chuỗi lớn)",
+            "focus_products": "ĐMX: Samsung WW10DG6U34LBSV 10kg (~9,19tr), LG FV1410S4M1 10kg (~8,99tr), sấy Heatpump Casper 9kg (~8,99tr), sấy thông hơi Electrolux/Aqua (5,7–8,7tr); MediaMart: Sấy Coex 8.5kg (4,99–6,49tr), Heatpump Toshiba 8kg (~11,99tr), lồng ngang Inverter (5,69–9,99tr); Pico: Máy >=10.5–13kg & tháp giặt sấy",
+            "promotions": "ĐMX: Ngày cuối 'Ngàn Deal – No End Noel' (19–25/12) giảm 40% + combo giặt sấy giảm thêm 20% máy sấy (tới 03/01); MediaMart: 'Sale Chốt Năm – Boxing Day' giảm 30–50%+ & cuối tuần T7–CN giảm thêm 5% (tối đa 500K); Pico: 'Siêu deal lễ hội' giảm 10–70% tới 31/12.",
+            "hung_anh_counter": "Không cần đợi cuối tuần mới giảm thêm 500K trên nền giá niêm yết cao: tại kho 56 Nguyễn Xiển, khách trả thẳng được trừ sẵn 2–3 triệu tiền mặt/máy mọi ngày trong tuần, mở kho xuyên lễ 25/12 và giao lắp ngay trong ngày trước đêm rét đậm 9–12°C."
+          },
+          {
+            "competitor": "HC, Eco-Mart, Người Việt & SAMNEC (Đại lý cấp vừa HN & Miền Bắc)",
+            "focus_products": "HC: LG WashTower, Samsung AI EcoBubble, Electrolux, Toshiba, Hitachi; Eco-Mart: Combo LG F2515RTGB, Aqua AQD-DH1300J.PS, Electrolux EWW9024P5WB, Samsung WD21B6400KV/SV; SAMNEC: Panasonic (NA-FJ105X1BV, NA-FJ100X1DV, NA-20VDG1BVT); Người Việt: LG, Electrolux, Casper",
+            "promotions": "HC: 'Mưa - Nồm - Ấm Khởi Lo' tặng phụ kiện 300K–2tr+; Eco-Mart: 6 ngày cuối (tới 31/12) tặng kit xếp chồng LG 3tr + 1 đổi 1 30 ngày; SAMNEC: giảm Panasonic tới 1tr + quà bậc hóa đơn tới 31/12.",
+            "hung_anh_counter": "Cùng hàng chính hãng nguyên đai nguyên kiện, giá kho trả thẳng của Hùng Anh rẻ hơn mặt bằng đại lý lớn 2–3 triệu; kèm đội kỹ thuật riêng kiểm tra trước logia qua ảnh, tư vấn chọn đúng máy sấy rời hoặc 2-in-1 và minh bạch vật tư trước khi xuất kho."
+          },
+          {
+            "competitor": "Tổng kho HN (Bảo Minh, Mạnh Nguyễn, Thịnh Phát, Phúc Khánh, BestBuys)",
+            "focus_products": "Electrolux UltimateCare (EWW9024P3WC 9/6kg, EWW1123P5WC 11/7kg, EWW1343R7WC 13/9kg), LG (FV1410D4W1, FX1412R3KA, FV1414H3BA), Samsung WD10HG4U04BBSV 10/6kg, Casper WF-D95VGR1 9.5kg & Funiki 9–12kg+",
+            "promotions": "Bán tại kho cắt chi phí mặt bằng trưng bày, giá mềm hơn siêu thị 10–20%, hàng nguyên đai kích hoạt bảo hành điện tử chính hãng tại nhà và giao lắp khu vực Hà Nội.",
+            "hung_anh_counter": "Cạnh tranh trực diện bằng nguồn nhập thẳng Funiki (Hòa Phát) và Casper giá gốc kho sâu nhất Hà Nội + quy trình 1 đầu mối tại 56 Nguyễn Xiển: báo giá trọn gói minh bạch từ đầu, xuất đủ VAT 100% cho CHDV/nhà mới & lắp xong chạy thử mới thanh toán."
+          }
+        ],
+        "hung_anh_content_strategy": [
+          {
+            "pillar": "Tuyến 1 (35%): Mở Kho Xuyên Lễ Noel 25/12 — 'Đêm Nay Hà Nội Tụt 9–12°C Rét Đậm, Chốt Hôm Nay Lắp Ngay Trong Ngày'",
+            "goal": "Phá tâm lý 'ngày lễ 25/12 kho nghỉ, để cuối tuần mới đi mua' và chốt ngay nhóm khách B2C Hà Nội đang gặp mưa lạnh sáng Noel",
+            "positioning_angle": "Giải phóng Thời gian & Tiền bạc: Đội xe và thợ riêng tại kho cách 56 Nguyễn Xiển 1km chạy xuyên lễ 25/12 trong bán kính 15–20km Hà Nội, trả thẳng giá kho rẻ hơn siêu thị 2–3 triệu đồng.",
+            "format": "Ảnh đội thợ & xe tải Hùng Anh bốc máy giặt sấy sáng 25/12 kèm khung cảnh báo 'Đêm 25/12 Hà Nội 9–12°C'."
+          },
+          {
+            "pillar": "Tuyến 2 (25%): Phá Ngộ Nhận 'Cuối Tuần 26–27/12 Trưa Nắng Hửng 19–21°C Không Cần Máy Sấy' — Tư Vấn Thật Giữa Sấy Rời Và 2-in-1",
+            "goal": "Giáo dục đúng nhu cầu thực tế (đêm 9–12°C & sang 28/12–01/01 âm u mưa nhỏ trở lại) và kéo khách gửi ảnh logia vào Inbox để Sale Retion tư vấn chọn máy chuẩn",
+            "positioning_angle": "Giải phóng Công sức: Khách không phải tự mò thông số thông hơi/bơm nhiệt/2-trong-1 — chỉ cần gửi ảnh góc đặt máy, kỹ thuật Hùng Anh gợi ý phương án gọn và tiết kiệm nhất.",
+            "format": "Bài phân tích ngắn 3 gạch đầu dòng + kêu gọi bình luận/nhắn ảnh góc ban công."
+          },
+          {
+            "pillar": "Tuyến 3 (20%): Đếm Ngược 6 Ngày Tới Tết Dương 2027 (01/01/2027) — Gói B2B Funiki/Casper Giá Kho & VAT 100% Cho CHDV, Chung Cư Mini & Nhà Mới",
+            "goal": "Chốt các đơn hàng số lượng 2–10+ máy cho chủ CHDV, nhà nghỉ, nhà trọ và hộ vừa nhận bàn giao căn hộ muốn hoàn thiện trước kỳ nghỉ Tết Dương 2027",
+            "positioning_angle": "Giải phóng Tiền bạc & Thời gian: Lợi thế nhập thẳng Funiki (Hòa Phát) và Casper giá kho sâu nhất Hà Nội, xuất đủ hóa đơn VAT 100%, 1 đầu mối giao lắp đồng bộ hoàn thiện trong 1 ngày.",
+            "format": "Bài B2B/Nhà mới nhấn mạnh 3 tiêu chuẩn: Giá gốc kho + VAT chuẩn + Thợ riêng lắp 1 ngày."
+          },
+          {
+            "pillar": "Tuyến 4 (20%): Hậu Noel — 'Đừng Bị Đánh Lừa Bởi Voucher Cuối Tuần 500K Trên Giá Niêm Yết Cao, Trả Thẳng Tại Kho Lời Ngay 2–3 Triệu Tiền Mặt'",
+            "goal": "Phản công chiến dịch 'Boxing Day cuối tuần giảm thêm 5% tối đa 500K' của siêu thị và khẳng định giá trị thực của mô hình chỉ bán trả thẳng",
+            "positioning_angle": "Giải phóng Tiền bạc minh bạch: Không gánh chi phí mặt bằng hay lãi ẩn trả chậm — khách tự kiểm tra máy nguyên đai nguyên kiện, chạy thử êm mới thanh toán.",
+            "format": "Post so sánh nhanh bài toán tiền mặt thực tế và CTA lọc khách Hà Nội xin báo giá kho theo ngày."
+          }
+        ],
+        "ready_to_use_posts": [
+          {
+            "title": "Mẫu Bài / Facebook Ads 1 (B2C — Mở kho xuyên lễ Noel 25/12, giao lắp trong ngày trước đêm rét đậm 9–12°C)",
+            "target": "Gia đình có trẻ nhỏ, người cao tuổi & hộ chung cư tại nội thành Hà Nội (bán kính 15–20km) cần máy giặt sấy / máy sấy dùng ngay cuối tuần 26–28/12",
+            "hook": "Sáng Noel 25/12 Hà Nội mưa rét 17–19°C, và ĐÊM NAY nhiệt độ tụt thẳng xuống 9–12°C rét đậm suốt cuối tuần — Nhà mình đã kịp có máy sấy quần áo chưa?",
+            "body": "Đừng đợi cuối tuần 26–27/12 mới ra siêu thị chen chúc rồi chờ sang tuần sau thợ mới qua lắp — lúc đó đợt rét đậm 9–12°C đã làm cả đống áo khoác, đồ trẻ nhỏ ẩm lạnh suốt mấy ngày!\n\nHôm nay Thứ Sáu 25/12, Tổng Kho Điện Máy Hùng Anh (56 Nguyễn Xiển, Thanh Xuân — kho cách 1km) vẫn MỞ KHO & CHẠY ĐỘI XE RIÊNG XUYÊN LỄ phục vụ khách Hà Nội:\n✅ GIẢI PHÓNG TIỀN BẠC: Chỉ bán trả thẳng giá gốc tại kho — không gánh chi phí mặt bằng siêu thị, không cộng lãi ẩn — tiết kiệm ngay 2 – 3 triệu đồng/sản phẩm (từ Funiki, Casper tiết kiệm đến LG, Electrolux, Samsung chính hãng).\n✅ GIẢI PHÓNG THỜI GIAN: Chốt đơn hôm nay, đội thợ riêng Hùng Anh giao lắp hoàn thiện NGAY TRONG NGÀY tại nội thành Hà Nội (bán kính 15–20km) kịp dùng suốt đợt rét đậm cuối tuần.\n✅ GIẢI PHÓNG CÔNG SỨC: Một đầu mối lo trọn gói từ tư vấn đúng tải, minh bạch công lắp & vật tư, kích hoạt bảo hành điện tử chính hãng tận nhà — kiểm tra nguyên đai nguyên kiện & chạy thử êm mới thanh toán!\n\n⚠️ Giá trên website chỉ để tham khảo chung — kho luôn cập nhật giá xả tốt hơn theo ngày khi anh/chị nhắn trực tiếp.",
+            "cta": "Anh/chị đang ở quận nào Hà Nội và muốn tìm máy giặt sấy hay máy sấy rời cho nhà mấy người? Nhắn ngay [QUẬN + NHU CẦU] vào Inbox để kho 56 Nguyễn Xiển gửi báo giá kho tốt nhất hôm nay & giữ suất xe lắp trong ngày!"
+          },
+          {
+            "title": "Mẫu Bài / Facebook Ads 2 (B2B CHDV & Nhà mới — Đếm ngược 6 ngày tới Tết Dương 2027, chọn chuẩn Sấy Rời hay 2-in-1 + VAT 100%)",
+            "target": "Hộ gia đình vừa nhận căn hộ mới và chủ đầu tư chung cư mini, CHDV, nhà nghỉ tại Hà Nội cần lắp đặt gấp trước 01/01/2027",
+            "hook": "Còn đúng 6 ngày tới Tết Dương lịch 2027 (01/01/2027): Đừng để logia chật hay thiếu hóa đơn VAT làm chậm tiến độ dọn về nhà mới & bàn giao phòng CHDV tại Hà Nội!",
+            "body": "Dù ngày 26–27/12 trưa có hửng nắng nhưng đêm vẫn rét đậm 9–12°C, và từ 28/12–01/01 Hà Nội quay lại chuỗi ngày âm u mưa nhỏ — cả nhà mới dọn về lẫn khách thuê CHDV đều cực kỳ cần máy giặt sấy hoặc máy sấy ổn định.\n\nTại Tổng Kho Điện Máy Hùng Anh (56 Nguyễn Xiển, Thanh Xuân), anh/chị chỉ cần làm việc qua 1 ĐẦU MỐI DUY NHẤT để giải phóng trọn vẹn Thời gian – Công sức – Tiền bạc:\n1️⃣ CHỌN ĐÚNG MODEL – KHÔNG MUA THỪA: Gửi 1 tấm ảnh góc đặt máy, kỹ thuật tư vấn thật nên giữ máy giặt cũ để xếp chồng máy sấy rời (tiết kiệm nhất) hay lắp máy giặt sấy 2-in-1 gọn logia.\n2️⃣ LỢI THẾ GIÁ KHO SÂU NHẤT HÀ NỘI: Nhập thẳng số lượng lớn Funiki (Hòa Phát) và Casper tối ưu chi phí cho CHDV/nhà cho thuê, cùng đầy đủ Electrolux, LG, Samsung, Aqua nguyên đai — trả thẳng tiết kiệm 2–3 triệu/máy so với siêu thị.\n3️⃣ ĐỦ HÓA ĐƠN VAT 100% & LẮP TRONG 1 NGÀY: Xuất đủ chứng từ hãng, VAT chuẩn cho công trình/doanh nghiệp; đội xe & thợ riêng lắp đồng bộ trong bán kính 15–20km Hà Nội, minh bạch trước mọi hạng mục vật tư.\n\n⚠️ Không áp dụng giá web làm giá chốt cứng — báo giá kho chuẩn theo số lượng thực tế trong ngày.",
+            "cta": "Inbox ngay [NHÀ MỚI / CHDV + SỐ LƯỢNG MÁY + QUẬN HÀ NỘI] (kèm ảnh góc đặt máy nếu có) để nhận báo giá kho trọn gói & giữ lịch thợ hoàn thiện trước Tết Dương 2027!"
+          }
+        ],
+        "sales_retion_scripts": [
+          {
+            "objection": "Khách ngại ngày lễ 25/12 hoặc định đợi cuối tuần 26–27/12 trời hửng nắng rồi ra siêu thị xem: 'Hôm nay 25/12 Noel chắc bên kho nghỉ lễ hả em? Mà thấy dự báo mai 26/12 có nắng hanh 20 độ, hay để cuối tuần anh/chị ra siêu thị xem trực tiếp rồi săn thêm giảm 5% cuối tuần luôn?'",
+            "script": "Dạ kho 56 Nguyễn Xiển bên em hôm nay 25/12 vẫn mở bán và chạy đội xe, đội thợ riêng giao lắp bình thường xuyên lễ luôn anh/chị ạ! Em chia sẻ thật để mình cân nhắc kẻo mất công: đúng là trưa 26–27/12 có nắng nhẹ 19–21°C nhưng ĐÊM NAY và sáng mai nhiệt độ Hà Nội tụt sâu xuống 9–12°C rét đậm, sang 28/12–01/01 trời lại âm u có lúc mưa nhỏ nên đồ dày phơi ban công vẫn ẩm và có mùi rất khó chịu. Còn nếu mình đợi cuối tuần mới ra siêu thị xem, vừa đông khách mà thợ siêu thị thường dồn đơn sang đầu tuần sau mới lắp được; chưa kể 'giảm thêm 5% cuối tuần' (tối đa vài trăm nghìn) trên giá niêm yết siêu thị thì tổng tiền vẫn cao hơn giá gốc kho trả thẳng bên em từ 2 đến 3 triệu đồng/máy ạ. Hôm nay anh/chị chỉ cần nhắn em tầm tiền hoặc mã đang thích, thợ bên em giao hàng nguyên đai nguyên kiện tận nhà Hà Nội trong ngày, kiểm tra chạy thử êm ru mới thanh toán luôn ạ!"
+          },
+          {
+            "objection": "Khách nhà mới hoặc chủ CHDV phân vân giải pháp gọn chỗ & chứng từ: 'Nhà anh (hoặc khu CHDV của anh) đang có máy giặt cũ rồi nhưng logia hơi chật, giờ nên mua thêm máy sấy rời đặt chồng lên hay mua máy giặt sấy 2-trong-1, với bên em có xuất VAT đầy đủ và lắp kịp trước 01/01/2027 không?'",
+            "script": "Dạ bên em xử lý ca này cho chung cư với CHDV Hà Nội rất nhiều ạ! Trước tiên về kỹ thuật để tối ưu tiền bạc cho anh: nếu máy giặt cửa ngang nhà mình đang dùng còn chạy tốt và bề ngang chuẩn ~60cm, anh chụp giúp em 1 tấm ảnh góc đặt máy với kích thước logia để kỹ thuật bên em kiểm tra — nếu xếp chồng được thì mình chỉ cần mua thêm 1 chiếc máy sấy rời (giá kho chỉ từ vài triệu) là tiết kiệm hơn hẳn mà sấy lại nhanh và tơi đồ hơn. Còn nếu anh muốn làm gọn 1 máy cho phòng CHDV hoặc căn hộ mới bàn giao, bên em có sẵn dòng Funiki (Hòa Phát), Casper giá gốc kho cực tốt và các mã Electrolux, LG giặt sấy 2-in-1 nguyên đai. Mọi đơn hàng bên em đều xuất đủ hóa đơn VAT 100%, minh bạch rõ ràng công lắp & vật tư trước khi xuất kho và có đội thợ riêng cách 56 Nguyễn Xiển 1km lắp hoàn thiện trong 1 ngày tại Hà Nội — chắc chắn kịp trước Tết Dương 2027 (01/01) ạ. Anh gửi giúp em ảnh góc đặt máy hoặc số lượng phòng để em lên báo giá kho trọn gói tối ưu nhất cho mình nhé!"
+          }
+        ],
+        "sources": [
+          {
+            "label": "NCHMF / VietNamNet / Dân Trí / VTV / Dân Việt — Dự báo thời tiết Hà Nội sáng 25/12 mưa nhỏ rải rác 17–19°C, đêm 25/12 chuyển rét đậm 9–12°C kéo dài tới sáng 28/12 (cuối tuần 26–27/12 ngày nắng rét khô 19–21°C, đêm 9–12°C; 28/12–01/01 nhiều mây 14–21°C)",
+            "url": "https://nchmf.gov.vn"
+          },
+          {
+            "label": "Điện máy Xanh — Ngày cuối 'Ngàn Deal – No End Noel' (19–25/12/2026) & 'Đón Tết – Mua Máy giặt, Sấy giá sốc' (01/12/2026–03/01/2027: giảm thêm tới 20% máy sấy khi mua combo, app Quà Tặng VIP tới 27/12)",
+            "url": "https://www.dienmayxanh.com"
+          },
+          {
+            "label": "MediaMart — 'Sale Chốt Năm – Christmas & Boxing Day' (01/12/2026–03/01/2027) giảm 30–50%+ & cuối tuần T7–CN giảm thêm 5% tối đa 500K, sấy Coex 4,99–6,49tr, Heatpump Toshiba ~11,99tr",
+            "url": "https://mediamart.vn"
+          },
+          {
+            "label": "Điện máy Pico — 'Hàng xịn giá hời – Siêu deal mùa lễ hội' (01–31/12/2026) giảm 10–70% máy giặt, sấy, tháp giặt sấy & máy >=10.5–13kg",
+            "url": "https://pico.vn"
+          },
+          {
+            "label": "Siêu thị Điện máy HC, Eco-Mart & SAMNEC — HC 'Mưa - Nồm - Ấm Khởi Lo - Giặt Sấy Sale To'; Eco-Mart tặng kit xếp chồng LG 3tr (tới 31/12); SAMNEC 'Đón Giáng Sinh – Rinh Quà Đỉnh' giảm Panasonic tới 1tr (tới 31/12)",
+            "url": "https://hc.com.vn"
+          },
+          {
+            "label": "Tổng kho HN (Bảo Minh / Thịnh Phát / Mạnh Nguyễn / Phúc Khánh / BestBuys / Người Việt) — Giá kho tháng 12/2026 LG, Electrolux, Samsung, Casper & Funiki (webview_browser báo lỗi conversation is not open in any Hub window nên giữ recent_competitor_videos=[])",
+            "url": "https://dienlanhthinhphat.com.vn"
+          }
+        ]
+      },
+      "tiktok": {
+        "date": "2026-12-25",
+        "channel": "TikTok",
+        "schedule_time": "08:15 GMT+7",
+        "headline": "Thứ Sáu 25/12 (Giáng Sinh / Boxing Day) không khí lạnh mạnh tràn về Hà Nội gây mưa nhỏ, ban ngày 17–19°C & đêm chính thức rét đậm 9–12°C kéo dài tới 28/12 — TikTok bùng nổ tuyến 'Cứu đồ ẩm mùa mưa rét' & 'Bóc tách deal Boxing Day 50% vs Giá kho trả thẳng'",
+        "channel_stage_note": "Kênh TikTok Hùng Anh đang xây từ con số 0 với lợi thế 1 MC lên hình + 1 Quay dựng freelancer + kho hàng cách 56 Nguyễn Xiển ~1 km + đội xe và thợ lắp riêng. Lưu ý phiên 25/12: subagent browser bị chặn khởi chạy webview_browser do lỗi hệ thống ('conversation is not open in any Hub window; please open this conversation in a Hub window and try again'), nên mục recent_competitor_videos được để trống (tuyệt đối không tự bịa URL hay lượt xem); toàn bộ phân tích 4 lớp dựa trên dữ liệu tìm kiếm web thực tế ngày 25/12/2026 về thời tiết Hà Nội, chiến dịch Christmas & Boxing Day của chuỗi lớn/đại lý/tổng kho và xu hướng tìm mua máy giặt sấy – bình nóng lạnh ELCB.",
+        "recent_competitor_videos": [],
+        "competitor_tiers_watchlist": [
+          {
+            "tier": "Cấp 1 — Chuỗi lớn trên TikTok",
+            "role": "Quan sát chiến dịch 'Christmas & Boxing Day 24–27/12', giảm online, hậu mãi 1 đổi 1 & giỏ hàng TikTok Shop",
+            "competitors": [
+              {
+                "name": "Điện máy Xanh / MediaMart / Pico",
+                "note": "MediaMart đẩy mạnh 'Christmas & Boxing Day: 4 ngày giá sốc' (24–27/12) giảm tới 50–70% cho tủ lạnh, máy giặt, máy sấy, điều hòa 2 chiều kèm quà gia dụng & giảm thêm combo; Điện máy Xanh chạy flash sale khung giờ cho máy giặt phổ thông và nhấn đặc quyền 1 đổi 1 tới 180 ngày (tùy hãng như Aqua, Hisense...).",
+                "url": "https://mediamart.vn"
+              }
+            ]
+          },
+          {
+            "tier": "Cấp 2 — Đại lý cấp vừa Hà Nội làm TikTok & Video mạnh",
+            "role": "Theo dõi video/Shorts review máy sấy Heatpump mùa nồm ẩm, combo LG Stacking Kit & tư vấn kỹ thuật logia",
+            "competitors": [
+              {
+                "name": "Eco-Mart (@ecomart_official)",
+                "note": "Đông Anh/Mê Linh HN — đẩy mạnh video Shorts/TikTok review máy giặt sấy LG (FV1414H3BA), máy sấy bơm nhiệt LG 12kg (RX12VHP5G) và Electrolux kèm ưu đãi phụ kiện xếp chồng LG đến hết 31/12.",
+                "url": "https://www.tiktok.com/@ecomart_official"
+              },
+              {
+                "name": "Điện máy HC (@dienmayhc.official)",
+                "note": "Tập trung chiến dịch 'Sắm sửa đón Tết', giảm trực tiếp trên hóa đơn, tặng kèm quạt sưởi/đồ gia dụng bếp hoặc hỗ trợ công lắp đặt điều hòa khi mua đơn điện lạnh lớn.",
+                "url": "https://www.tiktok.com/@dienmayhc.official"
+              },
+              {
+                "name": "Điện máy Người Việt (YouTube/Video)",
+                "note": "Hoàng Mai HN — duy trì tuyến video phân tích kỹ thuật máy sấy tách rời vs 2-trong-1, đo dung tích và lắp đặt cho chung cư Hà Nội.",
+                "url": "https://www.youtube.com/channel/UCRVWFSZs8k81B61_hwmkMIA"
+              }
+            ]
+          },
+          {
+            "tier": "Cấp 3 — Đại lý nhỏ & Tổng kho Hà Nội (Đối thủ trực diện)",
+            "role": "Theo sát báo giá kho Funiki/Casper/LG/Electrolux/Ariston ELCB & tạo khác biệt nhờ MC thực chiến tại kho 56 Nguyễn Xiển",
+            "competitors": [
+              {
+                "name": "Điện máy Bảo Minh (@dienmaybaominh.vn)",
+                "note": "Nam Từ Liêm HN — đẩy mạnh giá kho máy giặt, máy sấy, điều hòa và gia dụng mùa rét, cạnh tranh bằng giao lắp nội thành và quà tặng theo đơn lớn.",
+                "url": "https://www.tiktok.com/@dienmaybaominh.vn"
+              },
+              {
+                "name": "Điện máy Thịnh Phát (YouTube/Video)",
+                "note": "Thanh Trì HN — mạnh video kho hàng & lắp đặt thực tế Casper, Funiki, LG Heatpump (DVHP09W/DVHP50W) và bình nóng lạnh Ariston ELCB xuất hóa đơn VAT.",
+                "url": "https://www.youtube.com/channel/UC3LZFzidGIFuUdUqfbWgOOw"
+              },
+              {
+                "name": "Điện máy Mạnh Nguyễn / Phúc Khánh",
+                "note": "Hoàng Mai & Thanh Xuân HN — bán giá kho phân khúc phổ thông/trung cấp rẻ hơn siêu thị 15–25%, nhưng thiếu tuyến video MC giải quyết sai lầm phơi đồ & soi chi phí ẩn.",
+                "url": "https://manhnguyen.com.vn"
+              }
+            ]
+          }
+        ],
+        "competitor_content_pillars": [
+          {
+            "pillar_name": "Tuyến 1: 'Giải Cứu Đồ Ẩm Mùa Mưa Rét & Rét Đậm 9–12°C' (Reality Check tại chung cư Hà Nội)",
+            "competitors": "Eco-Mart, KOC Cư dân Vinhomes/Smart City/Ecopark",
+            "execution_and_hook": "0–3s quay cận cảnh ban công logia chung cư ẩm ướt, quần áo phơi nhiều ngày không khô trong mưa rét Hà Nội rồi chuyển nhanh sang cảnh lồng sấy bơm nhiệt Heatpump lấy ra áo khô ấm, thơm tho.",
+            "psychology_mechanism": "Đúng sáng 25/12 trời mưa nhỏ và đêm xuống rét đậm 9–12°C kéo dài tới 28/12 — đánh thẳng vào sự khó chịu tức thời (quần áo ẩm mốc, có mùi hôi, thiếu đồ mặc cho trẻ nhỏ) để kích thích Lưu (Save) và Bình luận hỏi giao gấp.",
+            "strengths_to_learn": "Bối cảnh thật tại căn hộ chung cư Việt Nam tạo cảm giác 'giống hệt nhà mình', không màu mè studio.",
+            "gaps_for_hung_anh": "KOC ít nhắc sai lầm phổ biến như hong đồ trong phòng điều hòa hay dùng quạt sưởi gây bí ẩm/tốn điện. MC Hùng Anh khai thác góc cảnh báo thói quen sai rồi dẫn sang máy sấy Heatpump & thông hơi tại kho 56 Nguyễn Xiển giao lắp ngay trong ngày."
+          },
+          {
+            "pillar_name": "Tuyến 2: 'Bóc Giá Deal Giáng Sinh / Boxing Day 50%' vs 'Bài Toán Giá Kho Thực Trả'",
+            "competitors": "MediaMart, Điện máy Xanh, Tổng kho Bảo Minh",
+            "execution_and_hook": "Siêu thị quay quầy hàng treo biển 'Christmas & Boxing Day -50%' kèm quà tặng gia dụng; trong khi các kênh tổng kho nhấn vào chênh lệch 15–25% khi cắt bỏ chi phí mặt bằng showroom.",
+            "psychology_mechanism": "Ngày 25/12 người tiêu dùng thấy tràn ngập banner giảm 50–70% nên dễ bị nhiễu giữa 'giá niêm yết ảo' và 'giá thực trả'. Nội dung bóc tách rõ ràng giúp kéo Share cho người thân và Comment xin báo giá chuẩn.",
+            "strengths_to_learn": "Chữ lớn trên màn hình (50%, quà tặng, trả thẳng) giúp người lướt dừng lại ngay ở 2 giây đầu.",
+            "gaps_for_hung_anh": "Tổng kho truyền thống thường chỉ đọc báo giá khô khan chứ chưa dạy khách cách kiểm tra 'chi phí phát sinh' (ống nước, khung xếp chồng, công leo tầng). MC Hùng Anh dùng bảng đối chiếu trực quan ngay tại kho, chốt trả thẳng rẻ hơn siêu thị 2–3 triệu tiền mặt."
+          },
+          {
+            "pillar_name": "Tuyến 3: 'Review So Sánh Thực Dụng: Heatpump Cao Cấp vs Sấy Thông Hơi/Giặt Sấy Phổ Thông'",
+            "competitors": "Eco-Mart, Điện máy Người Việt, KOC Review",
+            "execution_and_hook": "So sánh trực diện bài toán kinh tế ('Đừng vội mua Heatpump nếu chưa xem hết clip này'): mổ xẻ chênh lệch tiền điện, nhiệt độ bảo vệ sợi vải và chi phí đầu tư giữa Heatpump LG/Electrolux và sấy thông hơi Casper.",
+            "psychology_mechanism": "Người mua cuối năm chia 2 tệp rõ rệt: gia đình chung cư kín ưu tiên Heatpump không cần đục ống & giữ áo len, và hộ nhà thoáng/thuê trọ muốn tối ưu ngân sách. Video trung thực xây uy tín chuyên gia cực nhanh cho kênh mới.",
+            "strengths_to_learn": "Không thần thánh hóa 1 dòng máy mà chia đúng nhu cầu & ngân sách từng nhà.",
+            "gaps_for_hung_anh": "Hùng Anh có lợi thế phân phối mạnh cả Funiki, Casper (giá mềm) lẫn LG, Electrolux (trung-cao cấp) nên MC có thể tư vấn khách quan hoàn toàn mà không bị ép đẩy 1 hãng."
+          },
+          {
+            "pillar_name": "Tuyến 4: 'Hướng Dẫn Lắp Đặt & Mẹo Bảo Trì Thiết Bị Mùa Đông' (Màng lọc xơ vải, Ống thoát nước ngưng, ELCB)",
+            "competitors": "Điện máy Thịnh Phát, KOC Kỹ Thuật, MediaMart",
+            "execution_and_hook": "Quay cận tay kỹ thuật viên tháo vệ sinh màng lọc xơ vải máy sấy Heatpump hoặc chỉ cách nối ống nước ngưng ra sàn logia để không phải đổ bình chứa nước.",
+            "psychology_mechanism": "Giải tỏa nỗi lo 'dùng máy sấy phức tạp/sấy không khô' và kéo tỷ lệ Lưu (Save) + Theo dõi (Follow) tự nhiên từ cả người sắp mua lẫn người đã mua.",
+            "strengths_to_learn": "Thao tác tay trực diện cận cảnh, thời lượng ngắn 30–40s dễ xem lại nhiều lần.",
+            "gaps_for_hung_anh": "Hùng Anh có đội thợ riêng đi công trình Hà Nội mỗi ngày — tận dụng cảnh thật tại ban công khách hàng để vừa dạy mẹo kỹ thuật vừa chèn CTA đặt lịch lắp đặt tận nơi."
+          }
+        ],
+        "trending_products_promos": [
+          {
+            "category": "Máy sấy Bơm nhiệt (Heatpump) 9–12kg & Bộ đôi xếp chồng (LG DVHP09W/DVHP50W/RX12VHP5G, Electrolux EDH903R7WC)",
+            "market_signal": "Hà Nội hôm nay 25/12 mưa nhỏ rải rác (17–19°C), đêm nay chuyển rét đậm 9–12°C kéo dài tới 28/12 — nhu cầu sấy áo khoác dày, chăn ga và đồ trẻ nhỏ tại chung cư tăng cao đột biến.",
+            "promo_trend": "LG triển khai chương trình đến hết 31/12 tặng bộ phụ kiện xếp chồng (Stacking Kit) khi mua cặp Giặt-Sấy AI; Eco-Mart & MediaMart giảm sâu dòng Heatpump LG/Electrolux/Coex trong 4 ngày Boxing Day (24–27/12). Giá kho Hà Nội giữ lợi thế rẻ hơn siêu thị 2–3 triệu tiền mặt khi mua trả thẳng."
+          },
+          {
+            "category": "Máy giặt / Máy sấy phổ thông & Giặt-Sấy gọn ban công (Casper, Funiki, Electrolux P5/EWF9023P5WC)",
+            "market_signal": "Phân khúc hộ gia đình trẻ, chung cư mini và nhà cho thuê tại Hà Nội săn mạnh các mã sấy thông hơi Casper (quanh 4,5–4,8tr tham khảo kho), máy giặt cửa trên Casper/Funiki (3,3–4,5tr) và cửa ngang Electrolux/LG (7,5–11,5tr).",
+            "promo_trend": "MediaMart đẩy Boxing Day giá sốc; Điện máy Xanh chạy flash sale theo khung giờ & bảo hành 1 đổi 1 tới 180 ngày (một số hãng). Tổng kho Hà Nội (Hùng Anh, Bảo Minh, Thịnh Phát) cạnh tranh bằng hàng nguyên đai xuất đủ VAT 100% và giao lắp ngay trong ngày."
+          },
+          {
+            "category": "Bình nóng lạnh gián tiếp 15L–30L có ELCB (Ariston, Rossi, Casper) & Điều hòa 2 chiều sưởi ấm",
+            "market_signal": "Đợt rét đậm 9–12°C từ đêm 25/12 đến 28/12 đẩy vọt đơn hỏi mua bình nóng lạnh gián tiếp tích hợp cầu dao chống rò điện ELCB (15–30L) và điều hòa 2 chiều cho phòng ngủ có người già, trẻ nhỏ.",
+            "promo_trend": "Chuỗi lớn và đại lý tặng quà gia dụng bếp/quạt sưởi hoặc hỗ trợ công lắp điều hòa; tổng kho Hùng Anh 56 Nguyễn Xiển tối ưu trực tiếp bằng tiền mặt (trả thẳng rẻ hơn 2–3 triệu trên máy lớn), kiểm tra áp lực nước – ELCB chạy ổn định mới thanh toán."
+          }
+        ],
+        "hot_buyer_questions": [
+          "Hà Nội mưa rét 9–12 độ kéo dài đến 28/12, nhà không có chỗ lắp máy sấy Heatpump đắt tiền thì dùng máy sấy thông hơi Casper có ổn và đỡ mùi ẩm không?",
+          "Thấy siêu thị chạy Boxing Day giảm tới 50% thì giá thực tế cuối cùng khi mua trả thẳng có rẻ hơn tổng kho Hà Nội không, hay vẫn phát sinh tiền ống nước và khung xếp chồng?",
+          "Lắp cặp máy giặt + máy sấy chồng tầng ở ban công chung cư cần ổ cắm riêng và đường thoát nước ngưng thế nào để không quá tải điện mùa đông?",
+          "Gia đình 3–4 người dùng máy giặt sấy 9–10.5kg của LG, Electrolux hay Casper thì sấy nổi chăn ga mùa rét không?",
+          "Mua máy giặt, máy sấy hoặc bình nóng lạnh ELCB tại kho 56 Nguyễn Xiển hôm nay 25/12 có kịp giao lắp trong ngày không và kiểm tra hàng nguyên đai thế nào?"
+        ],
+        "hung_anh_content_strategy": [
+          {
+            "pillar": "Tuyến 1 (35%): MC 'Giải Cứu Đồ Ẩm Mùa Mưa Rét 9–12°C' — Sai Lầm Thường Gặp & Chọn Đúng Máy Sấy",
+            "goal": "Bắt trúng lưu lượng tìm kiếm đột biến ngày 25–28/12 khi Hà Nội mưa lạnh và rét đậm, chuyển đổi đơn giao lắp ngay trong ngày",
+            "format": "MC quay ngay trước cửa kho cách 56 Nguyễn Xiển ~1 km dưới trời mưa lạnh, chỉ thẳng sai lầm hong đồ trong phòng kín rồi test nhanh lồng máy sấy Casper/Electrolux/LG."
+          },
+          {
+            "pillar": "Tuyến 2 (25%): Bóc Tách 'Deal Boxing Day 50%' vs 'Giá Kho Trả Thẳng Tiết Kiệm 2–3 Triệu'",
+            "goal": "Đánh chặn khách hàng đang so sánh giữa khuyến mãi cuối năm của chuỗi siêu thị và tổng kho trả thẳng",
+            "format": "MC dùng bảng so sánh giá thực trả + liệt kê vật tư không phát sinh, chứng minh mua trả thẳng hàng nguyên đai tại kho lợi tiền mặt hơn quà tặng."
+          },
+          {
+            "pillar": "Tuyến 3 (25%): MC 'Chuyên Gia Kỹ Thuật Ngắn 40s' — Xếp Chồng Chung Cư, Đường Điện & Chọn Dung Tích",
+            "goal": "Xây uy tín chuyên gia cho kênh mới từ 0, kéo tỷ lệ Lưu (Save) và Bình luận hỏi tư vấn thực tế từ cư dân chung cư Hà Nội",
+            "format": "Quay cận ổ cắm tải lớn, đường thoát nước ngưng và bộ Stacking Kit trên cặp máy LG/Electrolux/Casper cùng thợ kỹ thuật Hùng Anh."
+          },
+          {
+            "pillar": "Tuyến 4 (15%): Nhật Ký Giao Lắp Kho 56 Nguyễn Xiển (Khui Đai — Chạy Thử — Thu Tiền)",
+            "goal": "Xây dựng Brand Trust tuyệt đối để khách yên tâm mua trả thẳng không cọc rủi ro",
+            "format": "Clip nhịp nhanh 30–40s ghi lại xe tải xuất kho, cắt đai niêm phong tại nhà khách và bàn giao hóa đơn VAT 100%."
+          }
+        ],
+        "ready_to_use_scripts": [
+          {
+            "title": "Kịch bản MC 1 (45 giây — 'Đừng hong quần áo trong phòng kín sáng 25/12': Giải pháp sấy khô mùa mưa rét 9–12°C kéo dài tới 28/12)",
+            "pillar": "Tuyến 1 & 3: Đánh thẳng thời tiết mưa nhỏ + rét đậm 9–12°C từ 25/12 đến 28/12 tại Hà Nội",
+            "setting": "0–3s MC đứng cạnh giàn phơi đồ ẩm ngoài cửa kho cách 56 Nguyễn Xiển ~1 km dưới trời lạnh 25/12, tay cầm chiếc áo len chưa khô hẳn; 12–28s chuyển vào trong kho cạnh máy sấy bơm nhiệt Heatpump LG/Electrolux và máy sấy thông hơi Casper nguyên đai; 28–40s quay đội thợ riêng bốc máy lên xe tải giao nội thành.",
+            "hook_0_3s": "[MC sờ vào chiếc áo len còn ẩm trên giàn phơi trước camera]: 'Sáng nay 25/12 Hà Nội vừa mưa rét, tối nay xuống 9 độ — bác nào đang đem cả giàn quần áo vào phòng điều hòa hay bật quạt sưởi hong cho khô thì dừng ngay lại 3 giây nhé!'",
+            "body_3_35s": "1) Đợt rét đậm này kéo dài tận 28/12, hong đồ ẩm trong phòng kín vừa tốn điện, bí mùi hôi mốc sợi vải mà dùng quạt sưởi còn cực kỳ dễ quên gây mất an toàn.\n2) Muốn quần áo khô tơi, mặc ấm ngay thì chọn đúng theo nhà mình: chung cư logia kín lấy máy sấy Bơm nhiệt Heatpump LG hoặc Electrolux — sấy nhiệt thấp bảo vệ áo len áo phao và tiết kiệm khoảng 50% điện; còn nhà thoáng muốn tối ưu chi phí thì chọn máy sấy thông hơi Casper giá kho chỉ vài triệu đồng. Tại Tổng kho Hùng Anh 56 Nguyễn Xiển, đội xe thợ riêng giao lắp ngay trong ngày hôm nay, kiểm tra nguyên đai chạy êm mới thanh toán trả thẳng, rẻ hơn siêu thị 2 đến 3 triệu tiền mặt!",
+            "cta_35_45s": "'Nhà mình mấy người và ở quận nào Hà Nội? Comment [SỐ NGƯỜI + QUẬN] bên dưới để Hùng Anh chọn đúng dung tích và check lịch giao kịp trong hôm nay 25/12 nhé!'",
+            "hashtags": "#dienmayhunganh #maysayquanao #retdamhanoi #casper #lgheatpump #56nguyenxien"
+          },
+          {
+            "title": "Kịch bản MC 2 (50 giây — 'Sự thật sau biển Boxing Day giảm 50%': Soi giá cuối trả thẳng cho combo Casper, Funiki & LG)",
+            "pillar": "Tuyến 2 & 4: Đánh chặn chiến dịch Boxing Day 24–27/12 của siêu thị bằng bài toán giá kho trả thẳng & VAT 100%",
+            "setting": "Góc kiểm hàng nguyên đai tại kho Hùng Anh với thùng máy giặt/máy sấy Casper, Funiki (Hòa Phát) và Electrolux xếp ngay ngắn; MC cầm bảng viết 2 cột 'Giá niêm yết giảm % + Quà' vs 'Giá kho trả thẳng'; giây 28–42s quay cận thợ kỹ thuật chuẩn bị bộ ống nước, dây nguồn chuẩn giao cho khách.",
+            "hook_0_3s": "[MC giơ tờ giấy ghi chữ lớn 'BOXING DAY GIẢM TỚI 50%' rồi đặt xuống bàn đối chiếu kho]: 'Thấy siêu thị treo biển Boxing Day 25/12 giảm tới 50% là chốt đơn ngay? Khoan đã, soi đúng 2 khoản này kẻo mất oan 2 đến 3 triệu tiền mặt!'",
+            "body_3_35s": "1) Thứ nhất, chữ giảm tới 50% thường tính trên giá niêm yết rất cao hoặc áp cho số ít mã trưng bày — khoản quyết định túi tiền khi anh chị trả thẳng là giá cuối cùng sau khi trừ hết quà tặng ít dùng và phí vật tư phát sinh như ống cấp thoát nước hay công vận chuyển tầng cao.\n2) Thứ hai, nếu đang sắm máy giặt sấy Casper, Funiki Hòa Phát hay LG, Electrolux cho gia đình và chung cư mini dịp cận Tết Dương: mua trả thẳng tại Tổng kho Hùng Anh 56 Nguyễn Xiển luôn tiết kiệm thẳng 2 đến 3 triệu tiền mặt mỗi máy lớn so với mặt bằng siêu thị, cam kết 100% hàng mới nguyên đai nguyên kiện, xuất đủ hóa đơn VAT, thợ riêng lắp chạy thử đạt chuẩn mới thu tiền!",
+            "cta_35_45s": "'Đừng nhìn phần trăm giảm ảo — hãy soi giá cuối trọn gói! Bình luận [TÊN HÃNG + DUNG TÍCH] anh chị đang tìm, Hùng Anh báo thẳng giá kho hôm nay 25/12 để mình tự so sánh nhé!'",
+            "hashtags": "#boxingday2026 #tongkhodienmay #funiki #casper #giakho #dienmayhunganh"
+          }
+        ],
+        "growth_tip_new_channel": "Mẹo tăng trưởng kênh TikTok mới từ 0 ngày 25/12 (Tối ưu Reply Video bằng Comment & SEO Câu hỏi): Khi 2 video hôm nay bắt đầu có người bình luận hỏi '[Quận + Số người]' hoặc '[Tên hãng + Dung tích]', tuyệt đối KHÔNG chỉ nhắn tin trả lời riêng mà hãy dùng ngay tính năng 'Trả lời bình luận bằng Video' (Reply with Video) để quay 25s đứng cạnh đúng mã máy Casper/Funiki/LG tại kho 56 Nguyễn Xiển báo giá khoảng chênh lệch và hẹn giờ xe tải xuất bến — thuật toán TikTok đẩy rất mạnh video trả lời bình luận và tạo bằng chứng tin cậy cho khách mua trả thẳng.",
+        "sources": [
+          {
+            "label": "Báo Nhân Dân / Báo Mới / Ngôi Sao — Dự báo thời tiết Hà Nội 25/12/2026: không khí lạnh mạnh gây mưa nhỏ rải rác, ngày 17–19°C, đêm chuyển rét đậm 9–12°C kéo dài đến 28/12",
+            "url": "https://nhandan.vn"
+          },
+          {
+            "label": "MediaMart / Điện máy XANH / VietNamNet — Chiến dịch 'Christmas & Boxing Day: 4 ngày giá sốc' (24–27/12/2026) giảm tới 50–70%, flash sale khung giờ & chính sách 1 đổi 1 tới 180 ngày",
+            "url": "https://mediamart.vn"
+          },
+          {
+            "label": "Eco-Mart / Điện máy HC / Điện máy XANH — Chương trình 'Bộ đôi Giặt Sấy AI - Xếp chồng hiện đại' tặng Stacking Kit LG đến 31/12 & review Heatpump (DVHP09W, DVHP50W, RX12VHP5G, EDH903R7WC)",
+            "url": "https://eco-mart.vn"
+          },
+          {
+            "label": "Tổng kho Hà Nội (Điện lạnh Thịnh Phát / Bán Hàng Tại Kho / Điện máy Phúc Khánh) — Tham khảo giá kho Casper, Funiki, Electrolux, LG & bình nóng lạnh ELCB tháng 12/2026",
+            "url": "https://dienlanhthinhphat.com.vn"
+          },
+          {
+            "label": "Watchlist TikTok & YouTube đối thủ (@ecomart_official, @dienmayhc.official, @dienmaybaominh.vn, @dienmayxanh.official, @mediamart.official, Người Việt, Thịnh Phát) — Chưa trích xuất được link video trực tiếp trong phiên 25/12 do webview_browser lỗi 'conversation is not open in any Hub window'",
+            "url": "https://www.tiktok.com/@ecomart_official"
+          }
+        ]
+      }
+    },
     "2026-12-24": {
       "date": "2026-12-24",
       "facebook": {
