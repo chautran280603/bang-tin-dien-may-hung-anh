@@ -10,7 +10,7 @@
       "tiktok": "08:15 hàng ngày (GMT+7)"
     }
   },
-  "last_updated": "2026-12-31 10:34 GMT+7",
+  "last_updated": "2026-12-31 10:45 GMT+7",
   "dates": [
     "2026-12-31",
     "2026-12-30",
@@ -89,23 +89,33 @@
             ]
           },
           {
-            "tier": "Cấp 3 — Đại lý nhỏ & Tổng kho bán tại kho Hà Nội",
-            "role": "Đối thủ trực diện cùng mô hình tại kho 56 Nguyễn Xiển của Hùng Anh",
+            "tier": "Cấp 3 — Đại lý nhỏ & Tổng kho Hà Nội (Tách riêng từng đối thủ trực diện)",
+            "role": "Soi sát từng đối thủ cùng mô hình kho 56 & 214 Nguyễn Xiển để ra đòn phản công riêng",
             "competitors": [
               {
-                "name": "Tổng kho Điện máy Bảo Minh",
-                "note": "Nam Từ Liêm HN — phân phối giá kho Electrolux, LG, Casper, Funiki nguyên đai nguyên kiện, xuất VAT & giao lắp tại Hà Nội",
+                "name": "① Tổng kho Điện máy Bảo Minh (Nam Từ Liêm)",
+                "note": "Địa bàn: 246 Nguyễn Văn Giáp (Cầu Diễn) & kho KCN Từ Liêm (phía Tây HN). Đẩy mạnh điều hòa (Daikin, Panasonic, LG, Casper, Funiki), bình nóng lạnh (Ariston, Rossi, Picenza, Casper) & máy giặt sấy LG/Electrolux/Panasonic đủ CO/CQ. Vẫn đều tay đăng Facebook Reels ngắn (Ferroli 50L, Tủ đông VH-3699W4K) nhưng thiếu MC đứng hình & chưa rõ cam kết đổi trả trong ngày.",
                 "url": "https://www.facebook.com/dienmaybaominh.vn/"
               },
               {
-                "name": "Điện máy Mạnh Nguyễn",
-                "note": "Hoàng Mai/Đống Đa HN — cạnh tranh trực diện tệp khách tìm mua online giá kho khu vực nội thành cho LG, Electrolux, Samsung, Casper",
+                "name": "② Điện máy Phúc Khánh (Thanh Xuân — sát sườn Hùng Anh <1km)",
+                "note": "Địa bàn: Kho 57 Phố Hạ Đình, Thanh Xuân Trung (ngay sát 56 Nguyễn Xiển!) + kho Phan Trọng Tuệ (Thanh Trì) & Kim Chung (Hoài Đức). Trùng 100% thế mạnh Funiki & Casper (điều hòa dân dụng/thương mại, máy giặt cửa ngang/trên, bình nóng lạnh) và cam kết giao lắp siêu tốc 2–4h. Điểm yếu: rất yếu mảng Video/Reels MC trên Facebook/TikTok và thiếu gói combo nhà mới cao cấp.",
+                "url": "https://dienmayphuckhanh.vn"
+              },
+              {
+                "name": "③ Điện máy Thịnh Phát (Thanh Trì + 5 kho vệ tinh HN)",
+                "note": "Địa bàn: Phủ 5 kho vệ tinh (Nguyễn Trãi – Thanh Xuân, Văn Phú – Hà Đông, Xuân Thủy – Cầu Giấy, Cảng HN, Thạch Cầu – Long Biên). Mạnh SEO model cụ thể: Casper (3,7–9tr+ nhập Thái), Electrolux UltimateCare, LG AI DD 9–14kg, Funiki; xuất đủ VAT. Điểm yếu: dàn trải nhiều kho vệ tinh nên khó kiểm soát đồng nhất trải nghiệm chăm sóc 1-1 & lắp đặt trọn gói như 1 đầu mối duy nhất.",
+                "url": "https://www.facebook.com/dienlanhthinhphat1"
+              },
+              {
+                "name": "④ Điện máy Mạnh Nguyễn (Hoàng Mai / Đống Đa — 19K follow)",
+                "note": "Địa bàn: Hoàng Mai/Đống Đa HN. Mạnh nhóm Tivi, Tủ lạnh Multi Door/Side by Side (Panasonic, Hitachi, LG, Samsung) và máy giặt cửa ngang LG/Electrolux; đánh mạnh bài giải trí phòng khách (Sony Bravia) nhưng chững nhịp đăng Facebook từ sau 24/12 và yếu phân khúc dự án Funiki/Casper giá sỉ CHDV.",
                 "url": "https://www.facebook.com/dienmaymanhnguyen"
               },
               {
-                "name": "Điện máy Thịnh Phát, Phúc Khánh & BestBuys",
-                "note": "Thanh Trì & Thanh Xuân HN — giữ mặt bằng giá kho tham khảo tháng 12/2026: Casper lồng đứng 3,35–4,5tr & lồng ngang 5,5–7tr; Funiki lồng đứng 3,51–4,46tr, lồng ngang 4,96–8,09tr & sấy thông hơi 4,66–6,66tr; LG lồng ngang 7,5–14,8tr & giặt sấy 9,9–15,9tr; Electrolux 6,99–18tr",
-                "url": "https://dienlanhthinhphat.com.vn"
+                "name": "⑤ Tổng kho BestBuys / muahangtaikho.vn (Hà Nội)",
+                "note": "Định vị bán tại kho rẻ hơn siêu thị 25–40%, tập trung Electrolux UltimateCare 300/500/700 (9–13kg), LG AI DD & Heatpump, Casper (8–9,5kg); đẩy thêm thông điệp trả góp 0% và quà tặng thời điểm. Điểm yếu: không có lợi thế nhập thẳng nhà phân phối Funiki như Hùng Anh và thông điệp trả góp dễ kèm phí chuyển đổi.",
+                "url": "https://muahangtaikho.vn"
               }
             ]
           }
@@ -150,10 +160,34 @@
             "hung_anh_counter": "Khách không cần chạy theo điều kiện thẻ ngân hàng hay hạn chót quà tặng hãng: kho Hùng Anh giữ giá gốc ổn định quanh kỳ nghỉ lễ, tư vấn đúng mã theo logia & nguồn điện, minh bạch công vật tư và bảo hành công lắp 6 tháng."
           },
           {
-            "competitor": "Bảo Minh, Mạnh Nguyễn, Thịnh Phát, Phúc Khánh & BestBuys (Tổng kho HN)",
-            "focus_products": "Casper (lồng đứng 3,35–4,5tr; lồng ngang 5,5–7tr; sấy ~8–9,5tr); Funiki (lồng đứng 3,51–4,46tr; lồng ngang 4,96–8,09tr; sấy thông hơi 4,66–6,66tr); LG (lồng ngang 7,5–14,8tr; giặt sấy 9,9–15,9tr); Electrolux (6,99–18tr)",
-            "promotions": "Bán giá tại kho thấp hơn siêu thị, nguyên đai nguyên kiện, có VAT & giao nội thành Hà Nội.",
-            "hung_anh_counter": "Tập trung mũi nhọn vào nguồn nhập trực tiếp Funiki (Hòa Phát) & Casper giá sâu cho CHDV/nhà mới + giải pháp máy sấy rời thông hơi giá mềm lắp nhanh 30 phút chiều 31/12 + xuất đủ VAT năm 2026 ngay hôm nay."
+            "competitor": "[Đại lý nhỏ 1] Tổng kho Điện máy Bảo Minh (Nam Từ Liêm)",
+            "focus_products": "Bình nóng lạnh Ariston/Rossi/Ferroli (mới lên Reel Ferroli Aqua 50SEH 50L), Tủ đông trữ Tết (Reel VH-3699W4K), Máy giặt sấy LG/Electrolux/Panasonic & Điều hòa Daikin/Panasonic/Casper/Funiki.",
+            "promotions": "Bán giá gốc tại kho (246 Nguyễn Văn Giáp & KCN Từ Liêm), nhấn hàng nguyên đai đủ CO/CQ, kích hoạt BH điện tử chính hãng & giao lắp HN.",
+            "hung_anh_counter": "Hùng Anh lợi thế tuyệt đối ở trục Nam/Tây Nam HN (56 & 214 Nguyễn Xiển) giao nhanh hơn khu Thanh Xuân–Hoàng Mai–Hà Đông; vượt trội hơn ở Video có MC lên hình tư vấn trực diện + cam kết rõ 'lỗi đổi trả luôn trong ngày' & 'bảo hành công lắp 6 tháng'."
+          },
+          {
+            "competitor": "[Đại lý nhỏ 2] Điện máy Phúc Khánh (57 Hạ Đình, Thanh Xuân — sát sườn <1km)",
+            "focus_products": "Trùng trực diện mũi nhọn Funiki & Casper (điều hòa treo tường/thương mại, máy giặt cửa ngang/trên, bình nóng lạnh) cùng LG/Toshiba/Samsung.",
+            "promotions": "Giá kho + cam kết giao lắp siêu tốc 2–4 giờ tại Hà Nội nhờ kho ngay Thanh Xuân Trung, Phan Trọng Tuệ và Hoài Đức; hỗ trợ kỹ thuật trọn đời.",
+            "hung_anh_counter": "Đối thủ nguy hiểm nhất ngay sát kho! Hùng Anh phải giữ tốc độ giao lắp Thanh Xuân ngang ngửa (<=2–4h), dùng lợi thế ký thẳng nhà phân phối Funiki để chốt giá gốc sâu nhất, và đánh vượt ở mảng Video MC thực chiến + Combo hoàn thiện nhà mới trọn gói 1 đầu mối (mảng Phúc Khánh đang bỏ trống)."
+          },
+          {
+            "competitor": "[Đại lý nhỏ 3] Điện máy Thịnh Phát (Thanh Trì + 5 kho vệ tinh HN)",
+            "focus_products": "Casper nhập Thái (3,7–9tr+ lồng đứng/ngang Steam Wash), Electrolux UltimateCare HygienicCare, LG AI DD 9–14kg & Funiki phổ thông.",
+            "promotions": "Phủ 5 kho vệ tinh (Nguyễn Trãi, Văn Phú, Xuân Thủy, Cảng HN, Long Biên), bán giá kho, kích hoạt BH điện tử toàn quốc & xuất đủ hóa đơn VAT.",
+            "hung_anh_counter": "Thịnh Phát mạnh SEO mã lẻ nhưng dàn trải nhiều kho vệ tinh; Hùng Anh đánh mạnh trải nghiệm 'xem máy trực tiếp tại kho 214 Nguyễn Xiển + 1 đội thợ riêng đồng bộ', minh bạch trước bảng công/vật tư và chốt nhanh qua Retion bằng chính sách đổi mới ngay trong ngày nếu lỗi."
+          },
+          {
+            "competitor": "[Đại lý nhỏ 4] Điện máy Mạnh Nguyễn (Hoàng Mai / Đống Đa — 19K follow)",
+            "focus_products": "Tủ lạnh Multi Door/Side by Side (Panasonic, Hitachi, LG, Samsung), Tivi & loa giải trí (Sony Bravia Theatre Trio), Máy giặt lồng ngang LG/Electrolux/Toshiba.",
+            "promotions": "Giá kho cắt chi phí mặt bằng, chiết khấu trực tiếp giá niêm yết, giảm thêm khi mua combo Tủ lạnh + Máy giặt hoặc Giặt + Sấy & quà gia dụng.",
+            "hung_anh_counter": "Mạnh Nguyễn đang chững nhịp đăng Facebook cuối năm và yếu hẳn phân khúc Funiki/Casper cho CHDV/chung cư mini. Hùng Anh chiếm sóng ngay dịp đầu năm 2027 bằng bài so sánh combo nhà mới giá kho trả thẳng (không cộng chi phí quà tặng) + gói Funiki/Casper giá dự án đủ VAT."
+          },
+          {
+            "competitor": "[Đại lý nhỏ 5] Tổng kho BestBuys (muahangtaikho.vn — Hà Nội)",
+            "focus_products": "Electrolux UltimateCare 300/500/700 (9–13kg), LG AI DD & máy sấy bơm nhiệt Heatpump, Casper cửa trên/ngang 8–9,5kg.",
+            "promotions": "Truyền thông giá kho rẻ hơn siêu thị 25–40%, giao lắp trọn gói HN, kèm quà tặng thời điểm và hỗ trợ trả góp 0%.",
+            "hung_anh_counter": "Hùng Anh phản đòn trực diện vào điểm yếu 'trả góp 0% thường ẩn phí chuyển đổi': khẳng định mô hình CHỈ BÁN TRẢ THẲNG tại 56 Nguyễn Xiển cắt sạch mọi chi phí ẩn để giá cuối thực trả luôn rẻ nhất, đồng thời vượt trội ở nguồn hàng Funiki ký thẳng nhà phân phối."
           }
         ],
         "hung_anh_content_strategy": [
@@ -363,13 +397,33 @@
             ]
           },
           {
-            "tier": "Cấp 3 — Đại lý nhỏ & Tổng kho Hà Nội (Đối thủ trực diện)",
-            "role": "Chiếm lĩnh khoảng trống video ngắn dọc & lịch giao lắp ngày 31/12 tại Hà Nội",
+            "tier": "Cấp 3 — Đại lý nhỏ & Tổng kho Hà Nội (Tách riêng từng đối thủ trực diện)",
+            "role": "Soi chi tiết kênh Video/TikTok của từng tổng kho HN để MC Hùng Anh đánh chiếm khoảng trống",
             "competitors": [
               {
-                "name": "Bảo Minh (@dienmaybaominh.vn), Thịnh Phát, Mạnh Nguyễn & Phúc Khánh",
-                "note": "TikTok Bảo Minh vẫn dừng ở 77 followers / 51 video và chưa có video mới từ 12/12; Thịnh Phát, Phúc Khánh, Mạnh Nguyễn tập trung báo giá web, bỏ trống hoàn toàn video MC kho thật ngày Giao thừa 31/12.",
+                "name": "① Tổng kho Điện máy Bảo Minh (@dienmaybaominh.vn)",
+                "note": "Nam Từ Liêm HN — đang bỏ trống TikTok từ trước 25/12 (chỉ đẩy Facebook Reels quay lướt sản phẩm không có MC nói trực tiếp). Khoảng trống: MC Hùng Anh đứng hình giải thích trực tiếp tại kho 214 Nguyễn Xiển sẽ dễ tạo niềm tin gấp nhiều lần.",
                 "url": "https://www.tiktok.com/@dienmaybaominh.vn"
+              },
+              {
+                "name": "② Điện máy Phúc Khánh (Thanh Xuân — sát kho Hùng Anh <1km)",
+                "note": "Kho 57 Hạ Đình, Thanh Xuân — trùng y hệt thế mạnh Funiki & Casper và giao nhanh 2–4h, nhưng gần như KHÔNG có kênh TikTok/video MC chủ lực. Khoảng trống: Hùng Anh làm loạt clip 'Ở Thanh Xuân – Nguyễn Xiển giao lắp Funiki/Casper trong 2 giờ' để chiếm trọn tệp khách quanh khu vực.",
+                "url": "https://dienmayphuckhanh.vn"
+              },
+              {
+                "name": "③ Điện máy Thịnh Phát (YouTube/Video kỹ thuật)",
+                "note": "Phủ 5 kho vệ tinh HN, mạnh YouTube giới thiệu model Casper (3,7–9tr+), Electrolux UltimateCare, LG AI DD 9–14kg & Funiki, nhưng nhịp dựng video dài và chậm kiểu cũ, chưa tối ưu Hook 3 giây TikTok. Khoảng trống: Hùng Anh cắt gọn thành clip 40–45s so sánh trực diện 2 mã.",
+                "url": "https://www.youtube.com/channel/UC3LZFzidGIFuUdUqfbWgOOw"
+              },
+              {
+                "name": "④ Điện máy Mạnh Nguyễn (Hoàng Mai / Đống Đa)",
+                "note": "Mạnh Tivi, Tủ lạnh Multi Door & máy giặt LG/Electrolux trên web/FB, chưa đẩy mạnh kênh TikTok ngắn mùa rét và chững bài từ sau 24/12. Khoảng trống: Hùng Anh phủ sóng clip 'Combo nhà mới 4 món trả thẳng tiết kiệm 10 triệu' đúng dịp Tết Dương 2027.",
+                "url": "https://manhnguyen.com.vn"
+              },
+              {
+                "name": "⑤ Tổng kho BestBuys (muahangtaikho.vn)",
+                "note": "Mạnh SEO bán tại kho Electrolux UltimateCare 300/500/700, LG AI DD & Casper rẻ hơn siêu thị 25–40% nhưng gần như bỏ trắng mặt trận video ngắn TikTok. Khoảng trống: MC Hùng Anh quay thực tế khui thùng nguyên đai, test chạy êm & minh bạch không phí ẩn trả thẳng.",
+                "url": "https://muahangtaikho.vn"
               }
             ]
           }
