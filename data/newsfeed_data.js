@@ -11,8 +11,9 @@ window.HUNG_ANH_FEED = {
       "tiktok": "08:15 hàng ngày (GMT+7)"
     }
   },
-  "last_updated": "2026-12-31 10:45 GMT+7",
+  "last_updated": "2027-01-01 16:07 GMT+7",
   "dates": [
+    "2027-01-01",
     "2026-12-31",
     "2026-12-30",
     "2026-12-29",
@@ -27,6 +28,511 @@ window.HUNG_ANH_FEED = {
     "2026-12-18"
   ],
   "issues": {
+    "2027-01-01": {
+      "date": "2027-01-01",
+      "facebook": {
+        "date": "2027-01-01",
+        "channel": "Facebook",
+        "schedule_time": "09:00 GMT+7",
+        "headline": "Mùng 1 Tết Dương 01/01/2027: Hà Nội chuyển mưa ẩm 16–20°C và RÉT ĐẬM 12–16°C kéo dài 02–07/01 — Khai xuân mở kho xuyên lễ 56 Nguyễn Xiển, lì xì trừ thẳng tiền mặt 2–3tr (không quà ảo) & đón sóng sắm sửa 5 tuần tới Tết Âm!",
+        "weather_signal": {
+          "status": "MÙNG 1/01 MƯA NHỎ CHUYỂN LẠNH 16–20°C → TUẦN LỄ 02–07/01 RÉT ĐẬM 12–16°C KÈM MƯA PHÙN ẨM KÉO DÀI",
+          "temp": "Hôm nay Thứ Sáu 01/01/2027 (Tết Dương lịch): Nhiều mây u ám, có lúc có mưa nhỏ vài nơi, nhiệt độ 16–20°C, gió Đông Bắc cấp 2–3 | Cuối tuần nghỉ lễ 02–03/01: Trời chuyển rét đậm rõ rệt, Thứ Bảy 13–16°C (có thể mưa nhỏ), Chủ Nhật rét buốt 13–15°C | Tuần 04–08/01/2027: Duy trì rét & ẩm (04/01: 14–16°C mưa phùn; 05/01: 15–18°C mưa nhẹ; 06/01: 13–16°C; 07/01: 12–18°C; 08/01: 14–20°C hửng nhẹ)",
+          "humidity": "Độ ẩm hôm nay 01/01 khoảng ~70% và tăng cao kèm mưa nhỏ/mưa phùn rải rác từ 01/01 đến 05/01, khiến quần áo giặt xong phơi ngoài trời nhiều ngày không khô và dễ ám mùi ẩm mốc.",
+          "trigger_insight": "Ngày đầu năm mới 01/01/2027 kích hoạt 3 điểm bùng phát nhu cầu tức thì: (1) Khách nghỉ lễ ở nhà 01–03/01 cảm nhận rõ cái rét 13–16°C và mưa ẩm nên nảy sinh nhu cầu chốt mua Máy giặt sấy hoặc Máy sấy rời giao lắp luôn trong ngày nghỉ mà không phải xin nghỉ làm; (2) Các deal 'hết hạn 31/12' của Pico, Eco-Mart, HC (VNPAY-QR) vừa kết thúc, ĐMX & MediaMart chỉ còn 3 ngày cuối 01–03/01 trong khi SAMNEC vừa mở mới 'Mua 1 tặng 1' quà hiện vật (01–31/01) — tạo cơ hội để Hùng Anh nổi bật với thông điệp mở kho xuyên lễ, trừ thẳng tiền mặt 2–3 triệu; (3) Chỉ còn hơn 1 tháng tới Tết Nguyên Đán 2027, khách hoàn thiện nhà mới & chủ CHDV tranh thủ 3 ngày nghỉ đi chốt danh sách thiết bị."
+        },
+        "recent_competitor_videos": [],
+        "competitor_tiers_watchlist": [
+          {
+            "tier": "Cấp 1 — Chuỗi siêu thị lớn",
+            "role": "Làm chuẩn so sánh giá niêm yết & bắt sóng cao điểm nghỉ lễ 01–03/01/2027",
+            "competitors": [
+              {
+                "name": "Điện máy Xanh",
+                "note": "Tiếp tục cao điểm 'Chào 2027 – Đón Big Deal' tới 03/01/2027: giảm tới 50% + giảm thêm 300–500K mua online giờ vàng, combo mua kèm Tủ lạnh giảm thêm 10% cho Máy giặt–Sấy/Máy nước nóng, LG combo giặt+sấy 11kg tặng kit xếp chồng, Samsung AI giảm tới 30%, Panasonic 9kg từ 7,69tr tặng nồi inox.",
+                "url": "https://www.dienmayxanh.com"
+              },
+              {
+                "name": "MediaMart",
+                "note": "3 ngày cuối 'Tết Dương lịch – Giảm lớn đến 70%' (chốt năm 2026 mừng 2027, kéo dài hết 03/01/2027): trợ giá sâu tới 3 triệu cho TV/Tủ lạnh/Máy giặt, tặng quà gia dụng tới 2 triệu + PMH Tết 500K & cam kết 1 đổi 1 tới 12 tháng.",
+                "url": "https://mediamart.vn"
+              },
+              {
+                "name": "Điện máy Pico",
+                "note": "Chuyển nhịp sau hạn chót 31/12 sang 'Hàng xịn giá hời – Siêu deal mùa lễ hội' đầu năm 2027: giảm 20% đến 50–70% các mẫu máy giặt lồng ngang, máy giặt sấy & máy sấy xả kho (Toshiba, Aqua, LG, Casper, Electrolux), 'Ngày vàng giá sốc' cho máy >=10kg & tháp giặt sấy.",
+                "url": "https://pico.vn"
+              }
+            ]
+          },
+          {
+            "tier": "Cấp 2 — Đại lý / Siêu thị cấp vừa Hà Nội & Miền Bắc",
+            "role": "Đối thủ khu vực bám sát Hà Nội bằng bốc thăm xe máy, quà tặng theo bậc hóa đơn & chính sách giao lắp đầu năm",
+            "competitors": [
+              {
+                "name": "Siêu thị Điện máy HC",
+                "note": "Duy trì xuyên kỳ nghỉ 'Sắm Tết chuẩn Nhật, chọn Panasonic – Trúng quà chuẩn Nhật' (01/12/2026–05/02/2027) quay thưởng xe máy điện Honda ICON-e & máy giặt cửa ngang Panasonic; kết hợp giảm trực tiếp qua cổng VNPAY-QR và tập trung máy giặt/sấy mùa đông.",
+                "url": "https://www.facebook.com/hc.com.vn"
+              },
+              {
+                "name": "Điện máy SAMNEC",
+                "note": "CHÍNH THỨC KHỞI ĐỘNG 01/01–31/01/2027 chương trình 'Mua 1 tặng 1' đầu năm: đơn >=8tr tặng Mũ bảo hiểm, 20–35tr tặng Sạc dự phòng Xiaomi, >=35tr tặng Đồng hồ Samnec; kèm giảm sâu máy giặt sấy Samsung/Toshiba/Panasonic/Hisense & +1 năm BH tùy model.",
+                "url": "https://samnec.com.vn"
+              },
+              {
+                "name": "Siêu thị Điện máy Eco-Mart",
+                "note": "Đông Anh/Mê Linh HN — duy trì miễn phí vận chuyển & lắp đặt nội thành đầu năm 2027, 1 đổi 1 theo quy định, đẩy mạnh combo máy giặt + máy sấy Electrolux, LG, Samsung, Aqua kèm phụ kiện hãng.",
+                "url": "https://eco-mart.vn"
+              },
+              {
+                "name": "Điện máy Người Việt",
+                "note": "Hoàng Mai HN (Công ty TNHH TM Phú Tiến — vừa bán lẻ vừa phân phối miền Bắc) — giữ kênh giá kho trực tuyến cho Electrolux, LG, Casper, Funiki & giao lắp nội thành HN trong ngày.",
+                "url": "https://www.facebook.com/dienmaynguoiviet"
+              }
+            ]
+          },
+          {
+            "tier": "Cấp 3 — Đại lý nhỏ & Tổng kho Hà Nội (Tách riêng từng đối thủ trực diện)",
+            "role": "Soi sát từng đối thủ cùng mô hình kho quanh trục Nguyễn Xiển – Thanh Xuân – Hoàng Mai – Hà Đông – Nam Từ Liêm",
+            "competitors": [
+              {
+                "name": "① Tổng kho Điện máy Bảo Minh (Nam Từ Liêm)",
+                "note": "Địa bàn: 246 Nguyễn Văn Giáp (Cầu Diễn) & Lô TT3-32 CN9 KCN Vừa và Nhỏ Từ Liêm (phía Tây HN) + CN Hải Phòng. Đẩy mạnh máy giặt cửa trên Toshiba 10–12kg (5,35–6,51tr), lồng ngang & giặt sấy LG AI DD 12–14kg (chiết khấu 16–21%), máy sấy Electrolux/LG và bình nóng lạnh Ariston/Rossi/Ferroli/Picenza. Hoạt động FB: vẫn đều tay lên Reels ngắn (Ferroli 50L, tủ đông VH-3699W4K) nhưng thiếu MC đứng hình tư vấn và không rõ lịch thợ trực kỳ nghỉ 01–03/01.",
+                "url": "https://www.facebook.com/dienmaybaominh.vn/"
+              },
+              {
+                "name": "② Điện máy Phúc Khánh (57 Hạ Đình, Thanh Xuân — sát sườn <1km)",
+                "note": "Địa bàn: 57 Phố Hạ Đình, Thanh Xuân Trung (sát VPGD 56 Nguyễn Xiển!) + kho Phan Trọng Tuệ (Thanh Trì) & Thôn Yên Bệ, Kim Chung (Hoài Đức). Trùng 100% mũi nhọn Funiki (lồng đứng 8.5–10.5kg ~3,5–4,85tr; lồng ngang 8.5–12.5kg ~4,9–9tr; sấy thông hơi 8–10kg ~4,6–6,9tr) & Casper (WT-75NG1 ~3,35tr, WT-9NB3 ~3,9tr, lồng ngang 5–7tr+) + bình nóng lạnh Rossi/Ariston (1,45–4tr+). Cam kết giao lắp 2–4h. Điểm yếu: bỏ trống Video MC trên Facebook & chưa đóng gói combo nhà mới/CHDV trọn gói.",
+                "url": "https://dienmayphuckhanh.vn"
+              },
+              {
+                "name": "③ Điện máy Thịnh Phát (Thanh Trì + 5 kho vệ tinh HN)",
+                "note": "Địa bàn: Thanh Trì & 5 kho vệ tinh (Nguyễn Trãi, Văn Phú, Xuân Thủy, Cảng HN, Thạch Cầu). Mạnh SEO model cụ thể: Casper nhập Thái (3,74–9,3tr+, nổi bật WF-D95VGR1), Funiki (Smart Sensor/Fine AI), LG AI DD 10–15kg (7–15tr+) & Heatpump, Electrolux UltimateCare & sấy (7,85–20,9tr+); đủ VAT. Điểm yếu: vận hành phân tán nhiều kho vệ tinh nên khó kiểm soát đồng nhất trải nghiệm thợ riêng & ít video tương tác mới trên FB.",
+                "url": "https://www.facebook.com/dienlanhthinhphat1"
+              },
+              {
+                "name": "④ Điện máy Mạnh Nguyễn (Đống Đa / Hoàng Mai — 19K follow)",
+                "note": "Địa bàn: Số 22 ngách 64 ngõ 49 Huỳnh Thúc Kháng / Hoàng Cầu (Đống Đa) & Hoàng Mai HN. Mạnh nhóm Tivi (Sony, Samsung, LG, TCL, Casper 32–65\"+), Tủ lạnh Multi Door/Side by Side (Hitachi, Panasonic, Samsung, LG) và máy giặt sấy Electrolux, LG, Samsung, Toshiba. Chững nhịp đăng bài Facebook dịp chuyển giao năm mới và yếu phân khúc Funiki/Casper giá sỉ cho dự án CHDV/chung cư mini.",
+                "url": "https://www.facebook.com/dienmaymanhnguyen"
+              },
+              {
+                "name": "⑤ Tổng kho BestBuys / muahangtaikho.vn (Mộ Lao, Hà Đông)",
+                "note": "Địa bàn: Số 11 Phố Mộ Lao, Hà Đông HN (mở cửa 8:30–21:30 cả Chủ Nhật). Đẩy mạnh Electrolux UltimateCare, máy giặt sấy 2-in-1 (dưới 10tr – >16tr), LG AI DD & Heatpump, Casper; truyền thông rẻ hơn siêu thị 20–40%, đủ VAT/CO-CQ & hỗ trợ trả góp 0%. Điểm yếu: quảng bá trả góp 0% dễ vướng phí chuyển đổi/hồ sơ và không có lợi thế ký thẳng nhà phân phối Funiki Hòa Phát như Hùng Anh.",
+                "url": "https://muahangtaikho.vn"
+              }
+            ]
+          }
+        ],
+        "competitor_content_pillars": [
+          {
+            "pillar_name": "Tuyến 1: Đại Tiệc 'Chào 2027 / Tết Dương Lịch 01–03/01' Kèm Quà Hiện Vật & Phiếu Mua Hàng (ĐMX, MediaMart, SAMNEC)",
+            "competitors": "Điện máy Xanh, MediaMart, Điện máy SAMNEC",
+            "execution_and_hook": "ĐMX giữ nhiệt 'Chào 2027' giảm 50% + 300–500K online tới 03/01; MediaMart chạy 3 ngày cuối 'Tết Dương lịch giảm tới 70%' + trợ giá 3tr + PMH Tết 500K + quà 2tr; SAMNEC mở mới từ 01/01 'Mua 1 tặng 1' tặng Mũ bảo hiểm (>=8tr), Sạc Xiaomi (20–35tr), Đồng hồ (>=35tr).",
+            "psychology_mechanism": "Đánh vào tâm lý đầu năm 'mua sắm lấy lộc, được tặng thêm quà' trong 3 ngày nghỉ lễ 01–03/01 khi cả gia đình có thời gian rảnh xem deal.",
+            "strengths_to_learn": "Chuyển đổi thông điệp cực nhanh sang mốc 01/01/2027 ('Chào 2027', 'Mở màn tháng 1') để tạo cảm giác tươi mới đúng ngày đầu năm.",
+            "gaps_for_hung_anh": "Khách mua máy giặt sấy 10–15 triệu thực chất không cần mũ bảo hiểm hay phiếu mua hàng có điều kiện đi kèm giá niêm yết cao. Hùng Anh tung thông điệp 'Lì xì đầu năm 2027 = Trừ thẳng 2–3 triệu tiền mặt tại kho 56 Nguyễn Xiển' — thực tế hơn gấp nhiều lần quà tặng hình thức."
+          },
+          {
+            "pillar_name": "Tuyến 2: Quay Thưởng Lớn & Combo Nhà Mới Đầu Năm (HC, ĐMX, Pico)",
+            "competitors": "Siêu thị Điện máy HC, Điện máy Xanh, Điện máy Pico",
+            "execution_and_hook": "HC giữ sức nóng quay thưởng xe máy điện Honda ICON-e khi mua Panasonic tới 05/02/2027 + giảm qua VNPAY-QR; ĐMX đẩy mua kèm Tủ lạnh giảm thêm 10% cho Máy giặt–Sấy; Pico kéo 'Ngày vàng giá sốc' cho máy >=10kg và tháp giặt sấy.",
+            "psychology_mechanism": "Kích thích ước mơ trúng thưởng đầu năm và đánh vào tệp khách mua nhiều món chuẩn bị dọn nhà mới trước Tết Âm lịch 2027.",
+            "strengths_to_learn": "Kéo dài chiến dịch xuyên qua Tết Âm lịch (như HC tới 05/02/2027) và nhóm sẵn combo thiết bị gia đình lớn.",
+            "gaps_for_hung_anh": "Xác suất trúng xe máy rất thấp và giảm 10% mua kèm trên giá siêu thị vẫn đắt hơn mua lẻ từng món tại kho 2–3 triệu/máy (cả combo 3–4 món chênh tới 8–12 triệu). Ngoài ra, ngày nghỉ lễ 01–03/01 siêu thị rất dễ dồn đơn sang tuần sau mới giao lắp — Hùng Anh thắng nhờ đội xe & thợ riêng mở kho lắp ngay trong ngày nghỉ."
+          },
+          {
+            "pillar_name": "Tuyến 3: Phủ Giá Kho Theo Mã & Trả Góp 0% Quanh Năm (Bảo Minh, Phúc Khánh, Thịnh Phát, Mạnh Nguyễn, BestBuys)",
+            "competitors": "Bảo Minh, Phúc Khánh, Thịnh Phát, Mạnh Nguyễn, BestBuys",
+            "execution_and_hook": "Đẩy dày danh sách mã Funiki, Casper, LG AI DD, Electrolux UltimateCare với mức chiết khấu kho 20–40% và một số kho cài thêm trả góp 0% (BestBuys).",
+            "psychology_mechanism": "Bắt nhóm khách đã có sẵn mã cần mua và tìm nơi giá mềm nhất quanh Hà Nội.",
+            "strengths_to_learn": "Hiển thị dải giá rất rõ theo từng kg và công nghệ (thông hơi vs bơm nhiệt Heatpump, AI DD, Inverter).",
+            "gaps_for_hung_anh": "Ngày mùng 1–3 Tết Dương 01–03/01 nhiều tổng kho thiếu lịch trực thợ rõ ràng, yếu Video MC tư vấn thật và ít kho nào minh bạch bảng vật tư + cam kết 'lỗi đổi trả luôn trong ngày' & 'bảo hành công lắp 6 tháng'. Hùng Anh lấy sự an tâm trọn gói và nguồn Funiki/Casper nhà phân phối làm mũi nhọn đánh bật đối thủ cùng phân khúc."
+          }
+        ],
+        "competitor_products_promos": [
+          {
+            "competitor": "Điện máy Xanh, MediaMart & Pico (Chuỗi lớn)",
+            "focus_products": "ĐMX: Combo giặt+sấy LG 11kg, Panasonic 9kg (~7,69tr), Samsung AI, combo mua kèm Tủ lạnh + Máy giặt–Sấy; MediaMart: TV, Tủ lạnh, Máy giặt lồng ngang & sấy Heatpump; Pico: Máy giặt >=10kg, tháp giặt sấy & lồng ngang Toshiba/Aqua/LG/Electrolux.",
+            "promotions": "ĐMX 'Chào 2027' (tới 03/01): giảm 50% + 300–500K online + giảm thêm 10% mua kèm Tủ lạnh + kit LG; MediaMart 'Tết Dương lịch' (hết 03/01): giảm tới 70% + trợ giá 3tr + PMH 500K + quà 2tr + 1 đổi 1 12 tháng; Pico: xả kho 20–70% + Ngày vàng giá sốc.",
+            "hung_anh_counter": "Cắt bỏ quà hiện vật & PMH có điều kiện: mua trả thẳng hàng mới 100% nguyên đai tại kho 56 Nguyễn Xiển rẻ hơn siêu thị 2–3 triệu/máy (combo nhà mới tiết kiệm 8–15tr), mở kho giao lắp ngay trong kỳ nghỉ 01–03/01 không hẹn qua lễ."
+          },
+          {
+            "competitor": "HC, SAMNEC, Eco-Mart & Người Việt (Đại lý cấp vừa HN)",
+            "focus_products": "HC: Panasonic, LG, gia dụng mùa lạnh; SAMNEC: Samsung, Toshiba, Panasonic, Hisense; Eco-Mart: Combo Giặt+Sấy LG/Electrolux/Samsung/Aqua; Người Việt: Electrolux, LG, Casper, Funiki.",
+            "promotions": "HC: Quay thưởng Honda ICON-e mua Panasonic (tới 05/02/2027) + giảm VNPAY-QR; SAMNEC (01–31/01/2027): 'Mua 1 tặng 1' mũ BH (>=8tr)/sạc Xiaomi (20–35tr)/đồng hồ (>=35tr); Eco-Mart: miễn phí vận chuyển lắp đặt nội thành + 1 đổi 1.",
+            "hung_anh_counter": "Thay vì tặng mũ bảo hiểm hay chờ bốc thăm may rủi, Hùng Anh trừ thẳng tiền mặt vào giá kho trả thẳng, báo minh bạch bảng công/vật tư trước khi đi lắp và bảo hành công lắp 6 tháng cho khách Hà Nội (15–20km)."
+          },
+          {
+            "competitor": "[Đại lý nhỏ 1] Tổng kho Điện máy Bảo Minh (Nam Từ Liêm)",
+            "focus_products": "Máy giặt Toshiba cửa trên 10–12kg (5,35–6,51tr), Lồng ngang & giặt sấy LG AI DD 12–14kg (chiết khấu 16–21%), Máy sấy Electrolux/LG & Bình nóng lạnh Ariston/Rossi/Ferroli/Picenza.",
+            "promotions": "Bán giá gốc tại kho 246 Nguyễn Văn Giáp & KCN Từ Liêm (phía Tây HN), hàng nguyên đai CO/CQ, kích hoạt BH điện tử chính hãng.",
+            "hung_anh_counter": "Hùng Anh chiếm ưu thế tuyệt đối cụm Thanh Xuân – Hoàng Mai – Hà Đông – Cầu Giấy từ kho sát 56 Nguyễn Xiển (~1km), mở lịch thợ xuyên nghỉ lễ 01–03/01, có Video MC tư vấn trực diện và cam kết lỗi đổi trả luôn trong ngày."
+          },
+          {
+            "competitor": "[Đại lý nhỏ 2] Điện máy Phúc Khánh (57 Hạ Đình, Thanh Xuân — sát sườn <1km)",
+            "focus_products": "Trùng 100% mũi nhọn Funiki (lồng đứng 8.5–10.5kg ~3,5–4,85tr; lồng ngang 8.5–12.5kg ~4,9–9tr; sấy thông hơi 8–10kg ~4,6–6,9tr), Casper (3,35–7tr+) & Bình nóng lạnh Rossi/Ariston (1,45–4tr+).",
+            "promotions": "Giá kho tại Hạ Đình/Thanh Trì/Hoài Đức + cam kết giao lắp nhanh 2–4h tại Hà Nội, hỗ trợ kỹ thuật trọn đời.",
+            "hung_anh_counter": "Giữ tốc độ giao lắp Thanh Xuân <=2–4h ngay cả trong 3 ngày nghỉ lễ 01–03/01; tận dụng vị thế ký thẳng nhà phân phối Funiki để đánh sâu gói B2B CHDV/nhà mới + phủ Video MC chuyên nghiệp mà Phúc Khánh đang bỏ ngỏ."
+          },
+          {
+            "competitor": "[Đại lý nhỏ 3] Điện máy Thịnh Phát (Thanh Trì + 5 kho vệ tinh HN)",
+            "focus_products": "Casper nhập Thái (3,74–9,3tr+, WF-D95VGR1), Funiki Smart Sensor/Fine AI, LG AI DD 10–15kg (7–15tr+) & Heatpump, Electrolux UltimateCare & sấy (7,85–20,9tr+).",
+            "promotions": "Phủ 5 kho vệ tinh (Nguyễn Trãi, Văn Phú, Xuân Thủy, Cảng HN, Thạch Cầu), giá tổng kho, đủ VAT & giao lắp HN.",
+            "hung_anh_counter": "Khắc phục nỗi lo dịch vụ không đồng đều ở mô hình nhiều kho vệ tinh: Hùng Anh điều phối 1 đầu mối tập trung tại 56 Nguyễn Xiển với đội thợ riêng, báo trước công/vật tư và bảo hành công lắp 6 tháng."
+          },
+          {
+            "competitor": "[Đại lý nhỏ 4] Điện máy Mạnh Nguyễn (Đống Đa / Hoàng Mai — 19K follow)",
+            "focus_products": "Tivi Sony/Samsung/LG/TCL 32–65\"+, Tủ lạnh Multi Door/Side by Side (Hitachi, Panasonic, Samsung, LG) và máy giặt sấy Electrolux, LG, Samsung, Toshiba.",
+            "promotions": "Kho online cắt mặt bằng, ưu đãi theo combo giải trí/gia dụng và giao lắp nội thành HN.",
+            "hung_anh_counter": "Đánh vào đúng điểm yếu của Mạnh Nguyễn là thiếu thế mạnh Funiki/Casper dự án CHDV và đang chững nhịp FB đầu năm: Hùng Anh chiếm sóng Tết Dương bằng combo nhà mới trọn gói + gói Funiki/Casper giá sỉ VAT 2027."
+          },
+          {
+            "competitor": "[Đại lý nhỏ 5] Tổng kho BestBuys (11 Phố Mộ Lao, Hà Đông)",
+            "focus_products": "Electrolux UltimateCare, máy giặt sấy 2-in-1 (dưới 10tr – >16tr), LG AI DD & Heatpump, máy giặt Casper.",
+            "promotions": "Giá kho rẻ hơn siêu thị 20–40%, mở cửa 8:30–21:30 cả CN, đủ VAT/CO-CQ, hỗ trợ trả góp 0% và quà thời điểm.",
+            "hung_anh_counter": "Phản đòn trực diện vào 'trả góp 0% dễ kèm phí chuyển đổi': khẳng định Hùng Anh CHỈ BÁN TRẢ THẲNG tại kho 56 Nguyễn Xiển để cắt sạch chi phí ẩn, giúp giá cuối thực trả luôn rẻ nhất, kèm lợi thế nguồn Funiki nhà phân phối."
+          }
+        ],
+        "hung_anh_content_strategy": [
+          {
+            "pillar": "Tuyến 1 (35%): Khai Xuân Mở Kho Xuyên Kỳ Nghỉ 01–03/01/2027 — Đón Tuần Mưa Rét 12–16°C (02–07/01)",
+            "goal": "Tận dụng 3 ngày nghỉ Tết Dương khách ở nhà rảnh rỗi & thời tiết chuyển mưa lạnh 13–16°C để chốt đơn giao lắp ngay trong ngày nghỉ",
+            "positioning_angle": "Giải phóng Thời gian: Nghỉ lễ ở nhà không cần đội mưa đi siêu thị hay xin nghỉ làm ngày thường — kho 56 Nguyễn Xiển mở cửa xuyên 01–03/01, đội xe & thợ riêng giao lắp tận nhà trong ngày tại nội thành HN (15–20km).",
+            "format": "Post thông báo mở kho xuyên Tết Dương 01–03/01 + dự báo tuần rét đậm mưa phùn 02–07/01."
+          },
+          {
+            "pillar": "Tuyến 2 (25%): 'Lì Xì Đầu Năm 2027 = Trừ Thẳng 2–3 Triệu Tiền Mặt Giá Kho' (Bóc Quà Ảo Đầu Năm Siêu Thị)",
+            "goal": "Đánh chặn loạt deal quà tặng đầu năm của SAMNEC (mũ BH/sạc dự phòng), MediaMart (PMH 500K) & ĐMX (tới 03/01)",
+            "positioning_angle": "Giải phóng Tiền bạc: Không cộng chi phí quà tặng hình thức hay lãi ẩn vào giá niêm yết — trả thẳng 1 lần hàng mới 100% nguyên đai tại kho Hùng Anh tiết kiệm ngay 2–3 triệu tiền mặt/máy.",
+            "format": "Bài so sánh ngắn 'Đầu năm nên chọn Quà tặng kèm / PMH siêu thị hay Trừ thẳng 2–3 triệu tiền mặt tại kho?'."
+          },
+          {
+            "pillar": "Tuyến 3 (25%): Đếm Ngược 5 Tuần Tới Tết Nguyên Đán 2027 — Chốt Sớm Combo Nhà Mới & Dự Án CHDV/Nhà Nghỉ (VAT 2027)",
+            "goal": "Hút tệp khách hoàn thiện căn hộ trước Tết Âm & chủ đầu tư chung cư mini/CHDV tranh thủ kỳ nghỉ 01–03/01 chốt danh sách thiết bị",
+            "positioning_angle": "Giải phóng Công sức & Tiền bạc: 1 đầu mối duy nhất cấp Funiki (Hòa Phát) & Casper giá nhà phân phối + LG/Electrolux cho gia đình, xuất đủ VAT 2027, 1 đội thợ riêng lắp đồng bộ.",
+            "format": "Post lộ trình B2B & Nhà mới: 'Còn hơn 1 tháng tới Tết Âm 2027 — Tranh thủ 3 ngày nghỉ chốt trọn bộ thiết bị tránh kẹt thợ cận Tết'."
+          },
+          {
+            "pillar": "Tuyến 4 (15%): Hướng Dẫn Chọn Tải & Phân Biệt Sấy Thông Hơi vs Sấy Bơm Nhiệt (Chốt Khách Retion 2% → 7%)",
+            "goal": "Giải tỏa băn khoăn kỹ thuật (mua sấy riêng xếp chồng hay 2-in-1, tải 8–10kg hay 11–12kg) để sale Retion chốt đơn mượt ngay trên khung chat",
+            "positioning_angle": "Giải phóng Công sức chọn máy: Tư vấn thật theo diện tích logia, số thành viên và ngân sách (Funiki/Casper tiết kiệm vs LG/Electrolux cao cấp), minh bạch công lắp & bảo hành công lắp 6 tháng.",
+            "format": "Checklist 3 bước chọn máy giặt sấy/máy sấy đúng nhu cầu nhà Hà Nội mùa mưa ẩm."
+          }
+        ],
+        "ready_to_use_posts": [
+          {
+            "title": "Mẫu Bài / Facebook Ads 1 (B2C — Khai xuân mở kho xuyên lễ 01–03/01/2027 đón tuần rét đậm mưa phùn 12–16°C)",
+            "target": "Hộ gia đình tại Hà Nội (bán kính 15–20km quanh Nguyễn Xiển) đang nghỉ lễ ở nhà và cần máy giặt sấy / máy sấy ngay cho tuần mưa rét 02–07/01",
+            "hook": "KHAI XUÂN MỞ KHO XUYÊN LỄ 01–03/01/2027: Hà Nội bắt đầu mưa lạnh & tuần tới RÉT ĐẬM 12–16°C liên tục — Lắp ngay Máy giặt sấy / Máy sấy trong ngày nghỉ để cả tuần có đồ ấm khô!",
+            "body": "Chào năm mới 2027! Hôm nay mùng 1 Tết Dương (01/01) Hà Nội đã bắt đầu nhiều mây mưa nhẹ 16–20°C, và dự báo suốt tuần 02–07/01 sẽ duy trì rét đậm 12–16°C kèm mưa phùn ẩm ướt kéo dài — quần áo phơi ngoài trời gần như không thể khô.\n\nTranh thủ 3 ngày nghỉ lễ ở nhà (không phải xin nghỉ làm ngày thường), anh/chị nhắn ngay cho Tổng Kho Điện Máy Hùng Anh (56 Nguyễn Xiển — kho cách ~1km) để giải phóng trọn vẹn:\n✅ GIẢI PHÓNG THỜI GIAN: Kho vẫn mở cửa phục vụ XUYÊN KỲ NGHỈ 01–03/01/2027! Đội xe & đội thợ riêng giao lắp hoàn thiện ngay trong ngày tại nội thành Hà Nội (15–20km) — không hẹn sang tuần sau.\n✅ GIẢI PHÓNG TIỀN BẠC: Đầu năm không bày vẽ quà tặng hình thức hay cộng lãi ẩn — Hùng Anh chỉ bán trả thẳng giá gốc tại kho, tiết kiệm thẳng 2 đến 3 TRIỆU ĐỒNG/máy so với siêu thị (sẵn Funiki, Casper, LG, Electrolux, Samsung).\n✅ GIẢI PHÓNG CÔNG SỨC & RỦI RO: Hàng mới 100% nguyên đai nguyên kiện, báo trước rõ bảng công & vật tư (kệ/kit xếp chồng nếu lắp máy sấy rời trên máy giặt cũ), lắp xong chạy thử êm mới thanh toán, lỗi đổi trả luôn trong ngày & bảo hành công lắp 6 tháng.\n\n⚠️ Giá trên website chỉ để tham khảo — Inbox trực tiếp để nhận báo giá kho khai xuân tốt nhất hôm nay 01/01!",
+            "cta": "Anh/chị ở quận nào Hà Nội và cần [MÁY GIẶT SẤY 2-IN-1] hay [MÁY SẤY RỜI]? Nhắn ngay vào Inbox để kho Hùng Anh giữ chuyến xe lắp ngay trong hôm nay 01/01!"
+          },
+          {
+            "title": "Mẫu Bài / Facebook Ads 2 (B2B & Nhà mới — Khởi động 5 tuần nước rút tới Tết Âm lịch 2027: Combo Nhà Mới & CHDV giá kho + VAT 2027)",
+            "target": "Chủ căn hộ nhận nhà hoàn thiện trước Tết Nguyên Đán 2027 và Chủ đầu tư chung cư mini, CHDV, nhà nghỉ tại Hà Nội",
+            "hook": "CÒN HƠN 1 THÁNG TỚI TẾT ÂM LỊCH 2027: Tranh thủ 3 ngày nghỉ lễ 01–03/01 chốt sớm trọn bộ Thiết bị Nhà mới & CHDV — Giá gốc nhà phân phối Funiki / Casper, đủ VAT 2027!",
+            "body": "Bước sang năm mới 2027 chỉ còn khoảng 5 tuần nữa là tới Tết Nguyên Đán! Càng sát Tết Âm lịch, lịch thợ lắp đặt càng dễ quá tải và một số mã bán chạy dễ khan hàng.\n\nNếu anh/chị đang hoàn thiện căn hộ mới về ở đón Tết hoặc setup phòng chung cư mini, CHDV, nhà nghỉ tại Hà Nội, hãy gửi ngay danh sách về Tổng Kho Điện Máy Hùng Anh (56 Nguyễn Xiển, Thanh Xuân):\n1️⃣ TIẾT KIỆM THẲNG TIỀN MẶT: Lợi thế ký trực tiếp nhà phân phối Funiki (Hòa Phát) và Casper cho dự án CHDV/nhà nghỉ; đồng thời đủ mã LG, Electrolux, Ariston cho căn hộ gia đình — trả thẳng giá kho rẻ hơn siêu thị 2–3 triệu/máy (combo 4–5 món tiết kiệm 8–15 triệu).\n2️⃣ 1 ĐẦU MỐI TRỌN GÓI — ĐỦ VAT NĂM 2027: Từ Máy giặt sấy, Máy sấy, Bình nóng lạnh đến Điều hòa 2 chiều, Tủ lạnh, Tivi — xuất đủ hóa đơn VAT 2027 & chứng từ bảo hành điện tử chính hãng.\n3️⃣ ĐỘI XE & THỢ RIÊNG LẮP ĐỒNG BỘ (15–20KM): Minh bạch trước từng hạng mục công & vật tư, nghiệm thu chạy thử từng máy mới thanh toán, lỗi đổi trả trong ngày & bảo hành công lắp 6 tháng.\n\n⚠️ Không lấy giá web làm giá chốt cứng — báo giá kho riêng theo số lượng thực tế trong ngày 01/01/2027.",
+            "cta": "Nhắn ngay [DANH SÁCH THIẾT BỊ / SỐ PHÒNG + QUẬN HÀ NỘI] vào Inbox để nhận bảng báo giá kho trọn gói ngay trong kỳ nghỉ lễ 01–03/01!"
+          }
+        ],
+        "sales_retion_scripts": [
+          {
+            "objection": "Khách hỏi về lịch làm việc ngày lễ & quà tặng đầu năm: 'Hôm nay mùng 1 Tết Dương (01/01) kho em có mở giao lắp luôn trong ngày không hay nghỉ hết mùng 3? Với lại bên SAMNEC hôm nay mở Mua 1 tặng 1 mũ bảo hiểm/sạc dự phòng, MediaMart tặng PMH 500K, bên kho khai xuân có quà gì không?'",
+            "script": "Dạ hôm nay mùng 1/1 và suốt cả 3 ngày nghỉ lễ 01–03/01 kho Hùng Anh vẫn mở cửa giao lắp bình thường anh/chị nhé! Kho bên em ngay gần 56 Nguyễn Xiển, có đội xe và đội thợ riêng chạy nội thành Hà Nội (15–20km) nên anh/chị tranh thủ ngày nghỉ ở nhà đặt là thợ qua lắp xong luôn trong ngày, không phải chờ hết lễ đâu ạ. Còn về ưu đãi khai xuân 2027 thì bên em làm thực tế luôn: thay vì tặng mũ bảo hiểm, sạc dự phòng hay phiếu mua hàng có điều kiện rồi tính vào giá niêm yết, kho Hùng Anh 'lì xì' bằng cách TRỪ THẲNG 2 đến 3 TRIỆU tiền mặt so với giá siêu thị ngay vào giá bán trả thẳng! Hàng mới 100% nguyên đai, lắp xong chạy thử êm mới thanh toán, lỗi đổi trả luôn trong ngày. Anh/chị đang nhắm mẫu nào hoặc dùng cho mấy người để em gửi giá kho thực tế hôm nay mình so thẳng luôn ạ?"
+          },
+          {
+            "objection": "Khách hỏi về biến động giá đầu năm 2027 & giá chốt cứng trên website: 'Sang năm mới 2027 giá máy giặt sấy Funiki/Casper/LG có tăng không em, với giá trên website của mình có phải giá chốt cứng luôn chưa hay để sát Tết Âm mới mua?'",
+            "script": "Dạ giá máy đầu năm 2027 tại kho hiện vẫn đang giữ nhịp rất tốt anh/chị ạ, nhưng riêng giá trên website chỉ mang tính chất tham khảo theo khung thôi chứ chưa phải giá chốt cứng trong ngày đâu ạ — nhiều mã bên em có thể chốt sâu hơn khi báo giá kho trực tiếp tùy thời điểm xuất hàng và số lượng! Đặc biệt dự báo từ mai 02/01 đến hết tuần sau Hà Nội chuyển rét đậm 12–16°C kèm mưa phùn liên tục, nhu cầu máy giặt sấy tăng vọt và chỉ còn hơn 1 tháng tới Tết Âm lịch nên càng để sát Tết thợ càng dễ kín lịch hoặc mã đẹp hết sớm. Mình lấy ngay trong kỳ nghỉ 01–03/01 này vừa có máy dùng luôn qua tuần mưa rét, vừa được thợ riêng lắp kỹ càng (bảo hành công lắp 6 tháng). Anh/chị đang quan tâm dòng máy giặt sấy 2-in-1 hay máy sấy rời, tầm ngân sách khoảng bao nhiêu và nhà ở quận nào để em báo giá kho tốt nhất hôm nay 01/01 ạ?"
+          }
+        ],
+        "sources": [
+          {
+            "label": "thoitiet.online / dubaothoitiet.edu.vn / accuweather / thoitiet.vn — Dự báo thời tiết Hà Nội 01–08/01/2027 (01/01 nhiều mây mưa nhẹ 16–20°C; 02–07/01 rét đậm 12–16°C kèm mưa phùn rải rác)",
+            "url": "https://thoitiet.vn"
+          },
+          {
+            "label": "Điện máy Xanh, MediaMart & Pico — ĐMX 'Chào 2027' (tới 03/01) giảm 50% + 300–500K online + mua kèm Tủ lạnh giảm 10%; MediaMart 'Tết Dương lịch' (hết 03/01) giảm tới 70% + trợ giá 3tr + PMH 500K; Pico 'Siêu deal mùa lễ hội'",
+            "url": "https://www.dienmayxanh.com"
+          },
+          {
+            "label": "SAMNEC, HC, Eco-Mart & Người Việt — SAMNEC 'Mua 1 tặng 1' (01–31/01/2027) theo mốc 8/20/35tr; HC quay thưởng Honda ICON-e mua Panasonic (01/12/2026–05/02/2027); Eco-Mart & Người Việt HN",
+            "url": "https://samnec.com.vn"
+          },
+          {
+            "label": "5 Đại lý nhỏ / Tổng kho HN tách riêng — Bảo Minh (banhangtaikho.com.vn), Phúc Khánh (dienmayphuckhanh.vn), Thịnh Phát (dienlanhthinhphat.com.vn), Mạnh Nguyễn (manhnguyen.com.vn), BestBuys (muahangtaikho.vn). Lưu ý: subagent browser bị lỗi WEBVIEW_NOT_OPEN_IN_HUB_WINDOW nên không mở được Fanpage trực tiếp và Google không index bài FB 24–72h gần nhất, giữ recent_competitor_videos=[] đúng quy tắc không bịa URL.",
+            "url": "https://banhangtaikho.com.vn"
+          }
+        ]
+      },
+      "tiktok": {
+        "date": "2027-01-01",
+        "channel": "TikTok",
+        "schedule_time": "09:15 GMT+7",
+        "headline": "Mùng 1 Tết Dương 01/01/2027 (Hà Nội mưa nhỏ 15–19°C → Tuần 02–07/01 rét đậm 12–16°C): HC nổ 1.4K view với skit 'Ngược đời'; MediaMart lên sóng Máy giặt sấy Electrolux 10/7kg; Bảo Minh nhích thêm video TikTok thứ 52",
+        "channel_stage_note": "Kênh TikTok Hùng Anh đang xây mới từ con số 0 với lợi thế 1 MC lên hình + 1 Quay dựng freelancer + kho xem máy 214 Nguyễn Xiển (cách VPGD 56 Nguyễn Xiển ~1 km) + đội xe và thợ lắp riêng mở kho xuyên lễ 01–03/01/2027. Lưu ý kỹ thuật: subagent browser gặp lỗi hệ thống 'conversation is not open in any Hub window', nên dữ liệu video ngày 31/12/2026 được thu thập trực tiếp từ nguồn công khai YouTube RSS chính thức của các kênh đối thủ kết hợp kiểm tra số liệu hồ sơ công khai 5 kênh TikTok (@dienmayxanh.official, @mediamart.official, @dienmayhc.official, @ecomart_official, @dienmaybaominh.vn) — hoàn toàn không đăng nhập, không vượt CAPTCHA.",
+        "recent_competitor_videos": [
+          {
+            "competitor": "Điện máy HC (@sieuthidienmayhc / @dienmayhc.official)",
+            "tier": "Đại lý cấp vừa HN",
+            "time_posted": "31/12/2026 (19:00 GMT+7)",
+            "format": "YouTube Shorts (Skit tình huống 'Ngược đời')",
+            "title": "Nhân viên có hiếu với công ty (Ngược đời) #dienmayhc #shorts",
+            "metrics": "1,414 lượt xem (TikTok kênh giữ 85.3K followers / 678 video)",
+            "analysis": "Video tăng view nhanh nhất trong nhóm đối thủ tối 31/12 nhờ mô-típ tiểu phẩm 'ngược đời' gây tò mò ngay 2 giây đầu. Hùng Anh chuyển thể mô-típ 'ngược đời' này sang đúng bối cảnh Mùng 1 Tết Dương 01/01: 'Ngày lễ người ta đóng cửa nghỉ, sao kho Nguyễn Xiển vẫn nổ máy xe tải đi lắp máy giặt sấy?' để đánh bật ưu thế mở kho xuyên lễ.",
+            "video_url": "https://www.youtube.com/shorts/PUtpIxt3KhU",
+            "channel_url": "https://www.tiktok.com/@dienmayhc.official"
+          },
+          {
+            "competitor": "Điện máy HC (@sieuthidienmayhc / @dienmayhc.official)",
+            "tier": "Đại lý cấp vừa HN",
+            "time_posted": "31/12/2026 (20:00 GMT+7)",
+            "format": "YouTube Shorts (Hội thoại nhanh tại điểm bán)",
+            "title": "Nói chuyện kiểu trên trời! #dienmayhc #shorts #j4f",
+            "metrics": "1,196 lượt xem",
+            "analysis": "HC giữ nhịp đăng 2 Shorts giải trí/tình huống liền trong tối 31/12 đều vượt mốc 1.1K view, chứng minh format đối thoại 2 người tại cửa hàng vẫn kéo Completion Rate rất tốt. Ngoài ra HC còn đăng video dài review Máy giặt LG 19kg T2519SX5G (17:34 GMT+7).",
+            "video_url": "https://www.youtube.com/shorts/tfNkkvRAijI",
+            "channel_url": "https://www.tiktok.com/@dienmayhc.official"
+          },
+          {
+            "competitor": "MediaMart (@thegioidienmaymediamart / @mediamart.official)",
+            "tier": "Chuỗi siêu thị lớn",
+            "time_posted": "31/12/2026 (16:30 GMT+7)",
+            "format": "Video Review Máy Giặt Sấy 2-in-1",
+            "title": "Máy giặt sấy Electrolux Inverter 10/7Kg: Giải pháp giặt sấy trọn vẹn (EWW1023P5SC) - Điện máy MediaMart",
+            "metrics": "208 lượt xem (TikTok kênh tăng lên 1,534 video / 25K followers)",
+            "analysis": "MediaMart chốt chiều 31/12 bằng model máy giặt sấy Electrolux 10/7kg EWW1023P5SC rất sát nhu cầu Hà Nội mưa rét. Kẽ hở cho MC Hùng Anh: khách rất hay hiểu nhầm thông số '10/7kg' nên nhồi đủ 10kg quần áo vào sấy gây bí hơi và ẩm đồ — làm ngay clip giải mã 10/7kg và khi nào nên chọn sấy rời 9–10.5kg.",
+            "video_url": "https://www.youtube.com/watch?v=GVpCf-sB-Ek",
+            "channel_url": "https://www.tiktok.com/@mediamart.official"
+          },
+          {
+            "competitor": "MediaMart (@thegioidienmaymediamart / @mediamart.official)",
+            "tier": "Chuỗi siêu thị lớn",
+            "time_posted": "31/12/2026 (12:31 GMT+7)",
+            "format": "YouTube Shorts (Tò mò / Review)",
+            "title": "Lý do là đây mọi người ơi #mediamart #sieuthidienmay #review #dienthoai",
+            "metrics": "953 lượt xem",
+            "analysis": "Shorts dùng hook mở đầu dạng hé lộ lý do ('Lý do là đây mọi người ơi') đạt gần 1K view trong ngày 31/12. Cấu trúc mở đầu lửng câu này áp dụng tốt cho tuyến clip giải thích lý do giá kho trả thẳng rẻ hơn siêu thị 2–3 triệu tiền mặt.",
+            "video_url": "https://www.youtube.com/shorts/lT5RiO-CZ74",
+            "channel_url": "https://www.tiktok.com/@mediamart.official"
+          },
+          {
+            "competitor": "Điện máy XANH (@dienmay / @dienmayxanh.official)",
+            "tier": "Chuỗi siêu thị lớn",
+            "time_posted": "31/12/2026 (15:55 GMT+7)",
+            "format": "YouTube Shorts (Neo giá thấp)",
+            "title": "Chỉ 165.000đ rinh ngay BÌNH ĐUN SIÊU TỐC Sunhouse 1.8 lít",
+            "metrics": "380 lượt xem (TikTok kênh tăng mạnh +7 video lên 985 video / 193.1K followers)",
+            "analysis": "ĐMX đẩy tần suất cực dày ngày 31/12 (+7 video trên TikTok) và dùng mồi giá thấp trên Shorts (cùng với nồi chiên từ 1.390K, đèn năng lượng 770K) để kéo lưu lượng vào chiến dịch 'Chào 2027' (kéo dài tới 03/01). Hùng Anh không đấu hàng gia dụng nhỏ mà tập trung vào giá trị tiết kiệm 2–3 triệu/máy ở phân khúc máy giặt sấy & combo nhà mới.",
+            "video_url": "https://www.youtube.com/shorts/zdllJDa_Wl0",
+            "channel_url": "https://www.tiktok.com/@dienmayxanh.official"
+          },
+          {
+            "competitor": "Eco-Mart (@HETHONGIENMAYECOMART / @ecomart_official)",
+            "tier": "Đại lý cấp vừa HN",
+            "time_posted": "31/12/2026 (17:40 GMT+7)",
+            "format": "Video Review Tủ Lạnh Hoàn Thiện Bếp",
+            "title": "Review Tủ Lạnh Samsung RS80F65J2BSV 634L: Mặt Gương Sang Trọng, Mở Cửa Tự Động 1 Chạm Cực Đỉnh!",
+            "metrics": "74 lượt xem (TikTok kênh tăng lên 1,092 video / 14.2K followers)",
+            "analysis": "Eco-Mart đều đặn lên cả YouTube lẫn TikTok (1,092 video) nhắm nhóm khách hoàn thiện nhà mới đón Tết Âm lịch 2027 (chỉ còn ~5 tuần). Hùng Anh tận dụng tệp khách nhà mới này để chào trọn gói combo máy giặt sấy + tủ lạnh + điều hòa Funiki/Casper/LG giá kho.",
+            "video_url": "https://www.youtube.com/watch?v=rRC6nAAVcts",
+            "channel_url": "https://www.tiktok.com/@ecomart_official"
+          },
+          {
+            "competitor": "Điện máy Bảo Minh (@dienmaybaominh246 / @dienmaybaominh.vn)",
+            "tier": "Đại lý nhỏ & Tổng kho HN (Đối thủ trực diện)",
+            "time_posted": "12/12/2026 YouTube / TikTok nhích lên 52 video",
+            "format": "Video Tổng hợp Phân khúc (YouTube) & TikTok ngắn",
+            "title": "🔥 DƯỚI 9 TRIỆU NÊN MUA MÁY GIẶT NÀO? TOP 3 MÁY GIẶT ĐÁNG MUA NHẤT HIỆN NAY!",
+            "metrics": "353 lượt xem YouTube (TikTok @dienmaybaominh.vn tăng từ 51 → 52 video / 77 followers)",
+            "analysis": "Bảo Minh là tổng kho hiếm hoi vừa nhích thêm video lên TikTok (52 video), nhưng lượng theo dõi vẫn rất thấp (77 followers) do quay lướt sản phẩm, thiếu MC giải đáp nỗi đau thực tế và chưa rõ lịch giao lắp xuyên kỳ nghỉ 01–03/01.",
+            "video_url": "https://www.youtube.com/watch?v=AqcCcrDCwK0",
+            "channel_url": "https://www.tiktok.com/@dienmaybaominh.vn"
+          }
+        ],
+        "competitor_tiers_watchlist": [
+          {
+            "tier": "Cấp 1 — Chuỗi siêu thị lớn trên TikTok & Shorts",
+            "role": "Theo dõi tần suất phủ sóng 'Chào 2027' tới 03/01, máy giặt sấy Electrolux 10/7kg & quà tặng đầu năm",
+            "competitors": [
+              {
+                "name": "Điện máy XANH (@dienmayxanh.official) & MediaMart (@mediamart.official)",
+                "note": "ĐMX tăng vọt 7 video trong ngày 31/12 lên 985 video (193.1K followers), giữ sóng 'Chào 2027 – Đón Big Deal' tới 03/01 và giảm thêm 300–500K mua online; MediaMart đạt 25K followers / 1,534 video trên TikTok, vừa đăng video Máy giặt sấy Electrolux 10/7kg EWW1023P5SC và chạy 3 ngày cuối 'Tết Dương lịch giảm tới 70%' + PMH 500K hết 03/01.",
+                "url": "https://www.tiktok.com/@dienmayxanh.official"
+              }
+            ]
+          },
+          {
+            "tier": "Cấp 2 — Đại lý cấp vừa Hà Nội làm Video ngắn mạnh",
+            "role": "Học cấu trúc tiểu phẩm 'Ngược đời' (1.4K view) của HC & theo sát sóng nhà mới/combo của Eco-Mart, SAMNEC",
+            "competitors": [
+              {
+                "name": "Điện máy HC (@dienmayhc.official)",
+                "note": "85.3K followers / 678 video trên TikTok; tối 31/12 bứt lên 1.4K và 1.2K view trên Shorts nhờ 2 clip tiểu phẩm 'Ngược đời' và hội thoại 2 người tại điểm bán, đồng thời đẩy máy giặt LG dung tích lớn và chương trình quay thưởng xe máy điện Honda ICON-e tới 05/02/2027.",
+                "url": "https://www.tiktok.com/@dienmayhc.official"
+              },
+              {
+                "name": "Eco-Mart (@ecomart_official), SAMNEC & Điện máy Người Việt",
+                "note": "Eco-Mart đạt 14.2K followers / 1,092 video (vừa đẩy review tủ lạnh Samsung 634L cho nhà mới); SAMNEC chính thức chạy từ 01/01–31/01/2027 chương trình 'Mua 1 tặng 1' quà hiện vật (mũ bảo hiểm, sạc Xiaomi, đồng hồ); Điện máy Người Việt (Hoàng Mai) vẫn giữ kênh YouTube hướng dẫn sử dụng lâu nay chưa có clip mới.",
+                "url": "https://www.tiktok.com/@ecomart_official"
+              }
+            ]
+          },
+          {
+            "tier": "Cấp 3 — Đại lý nhỏ & Tổng kho Hà Nội (Tách riêng từng đối thủ trực diện)",
+            "role": "Tách riêng từng tổng kho HN để soi rõ mặt trận TikTok/Video ngắn và đánh chiếm khoảng trống ngay kỳ nghỉ 01–03/01/2027",
+            "competitors": [
+              {
+                "name": "① Tổng kho Điện máy Bảo Minh (@dienmaybaominh.vn — Nam Từ Liêm)",
+                "note": "Địa bàn 246 Nguyễn Văn Giáp & KCN Từ Liêm (phía Tây HN). TikTok vừa nhích từ 51 → 52 video nhưng vẫn chỉ 77 followers (YouTube dừng từ 12/12 với clip máy giặt dưới 9tr đạt 353 views). Mạnh Toshiba 10–12kg, LG AI DD 12–14kg, sấy Electrolux/LG và bình nóng lạnh, nhưng video quay lướt sản phẩm không có MC đứng hình và không truyền thông lịch thợ trực kỳ nghỉ 01–03/01. Khoảng trống cho Hùng Anh: MC quay thật tại kho 214 Nguyễn Xiển kèm lịch xe chạy xuyên lễ 01–03/01.",
+                "url": "https://www.tiktok.com/@dienmaybaominh.vn"
+              },
+              {
+                "name": "② Điện máy Phúc Khánh (57 Hạ Đình, Thanh Xuân — sát sườn <1km)",
+                "note": "Kho 57 Hạ Đình (Thanh Xuân) + Phan Trọng Tuệ + Hoài Đức; trùng 100% mũi nhọn Funiki (máy giặt 8.5–12.5kg, sấy thông hơi 8–10kg), Casper & bình nóng lạnh Rossi/Ariston với cam kết giao 2–4h, NHƯNG gần như bỏ trắng hoàn toàn mặt trận TikTok/Shorts có MC tư vấn. Khoảng trống cho Hùng Anh: làm ngay series MC 'Ở Thanh Xuân – Nguyễn Xiển giao lắp Funiki/Casper xuyên Tết Dương trong 2–4 giờ' để hớt khách khu vực.",
+                "url": "https://dienmayphuckhanh.vn"
+              },
+              {
+                "name": "③ Điện máy Thịnh Phát (Thanh Trì + 5 kho vệ tinh HN)",
+                "note": "Kênh YouTube (UC3LZFzidGIFuUdUqfbWgOOw) đã ngừng cập nhật từ 2022, hầu như không đầu tư TikTok ngắn dù trên web phủ SEO mạnh Casper nhập Thái (WF-D95VGR1), Funiki, LG AI DD 10–15kg & Electrolux UltimateCare qua 5 kho vệ tinh. Khoảng trống cho Hùng Anh: đóng gói câu trả lời 45s cho các model hot (như giải mã 10/7kg hay chọn tải cho nhà 4–5 người) kết hợp 1 đầu mối thợ riêng đồng nhất từ 56 Nguyễn Xiển.",
+                "url": "https://www.youtube.com/channel/UC3LZFzidGIFuUdUqfbWgOOw"
+              },
+              {
+                "name": "④ Điện máy Mạnh Nguyễn (Đống Đa / Hoàng Mai)",
+                "note": "Mạnh Tivi cỡ lớn, Tủ lạnh Multi Door và máy giặt sấy LG/Electrolux/Samsung/Toshiba cho phân khúc gia đình, nhưng yếu hẳn ở mặt trận video ngắn TikTok đầu năm 2027 và thiếu lợi thế hàng dự án Funiki/Casper cho chung cư mini. Khoảng trống cho Hùng Anh: đẩy clip '5 tuần tới Tết Âm lịch — chốt combo nhà mới & CHDV Funiki/Casper đủ VAT 2027 tiết kiệm 8–15 triệu'.",
+                "url": "https://manhnguyen.com.vn"
+              },
+              {
+                "name": "⑤ Tổng kho BestBuys (11 Mộ Lao, Hà Đông — muahangtaikho.vn)",
+                "note": "Mở cửa cả cuối tuần 8:30–21:30, SEO tốt Electrolux UltimateCare, LG AI DD/Heatpump và máy giặt sấy 2-in-1 giá kho rẻ hơn siêu thị 20–40%, nhưng hầu như không xuất hiện trên bảng tin TikTok ngắn có MC kiểm hàng. Khoảng trống cho Hùng Anh: nhấn mạnh CHỈ BÁN TRẢ THẲNG giá gốc không kèm chi phí ẩn, tự tay cắt đai thùng nguyên kiện & bảo hành công lắp 6 tháng.",
+                "url": "https://muahangtaikho.vn"
+              }
+            ]
+          }
+        ],
+        "competitor_content_pillars": [
+          {
+            "pillar_name": "Tuyến 1: Tiểu Phẩm 'Ngược Đời' & Hội Thoại 2 Người Tại Cửa Hàng (Điện máy HC — 1.4K & 1.2K views)",
+            "competitors": "Điện máy HC",
+            "execution_and_hook": "Mở đầu bằng câu thoại hoặc hành động nghịch lý ('Nhân viên có hiếu với công ty — Ngược đời', 'Nói chuyện kiểu trên trời') khiến người xem dừng ngón tay ngay 2 giây đầu, nhịp cắt gọn giữa 2 nhân vật.",
+            "psychology_mechanism": "Tạo bất ngờ nhận thức (Pattern Interrupt) và tính giải trí nhẹ nhàng vào ngày nghỉ lễ 01/01, kéo người xem ở lại hết video để xem 'cái kết' và bình luận trêu đùa.",
+            "strengths_to_learn": "Không cần kịch bản cầu kỳ hay máy móc đắt tiền — chỉ cần MC + Quay dựng tung hứng 1 tình huống ngược đời dưới 45 giây ngay tại kho.",
+            "gaps_for_hung_anh": "HC làm hài thuần túy không gắn chặt với nỗi đau mưa rét hay lợi ích mua hàng tại kho. Hùng Anh giữ đúng hook 'ngược đời' nhưng bẻ thẳng về giá trị thật: 'Mùng 1 Tết Dương người ta đóng cửa nghỉ, sao kho 56 Nguyễn Xiển vẫn chất máy giặt sấy lên xe tải?' — vừa giải trí vừa chốt ngay đơn giao lắp xuyên lễ 01–03/01."
+          },
+          {
+            "pillar_name": "Tuyến 2: Review Chuyên Sâu Máy Giặt Sấy 2-in-1 & Đẩy Sóng 'Chào 2027' (MediaMart, ĐMX, Eco-Mart, SAMNEC)",
+            "competitors": "MediaMart, Điện máy XANH, Eco-Mart, Điện máy SAMNEC",
+            "execution_and_hook": "MediaMart tung video Máy giặt sấy Electrolux 10/7kg EWW1023P5SC đúng chiều 31/12; ĐMX tăng tốc +7 video TikTok & dùng mồi giá thấp trên Shorts giữ sóng 'Chào 2027' tới 03/01; SAMNEC mở quà 'Mua 1 tặng 1' từ 01/01; Eco-Mart đánh vào hoàn thiện bếp/nhà mới.",
+            "psychology_mechanism": "Khách nghỉ lễ 01–03/01 có thời gian rảnh lướt tìm mẫu máy giặt sấy cho tuần rét đậm và so sánh ưu đãi đầu năm 2027.",
+            "strengths_to_learn": "Đọc đúng tên model phổ biến (như Electrolux 10/7kg) để đón lưu lượng tìm kiếm TikTok Search ngay lúc nhu cầu bùng phát.",
+            "gaps_for_hung_anh": "Siêu thị chỉ đọc tính năng mượt mà của máy 10/7kg chứ không cảnh báo khách lỗi nhồi 10kg quần áo vào sấy khiến máy báo lâu khô và dễ nhăn; đồng thời quà 'Mua 1 tặng 1' mũ bảo hiểm hay PMH 500K không hấp dẫn bằng trừ thẳng 2–3 triệu tiền mặt tại kho 56 Nguyễn Xiển."
+          },
+          {
+            "pillar_name": "Tuyến 3: Khoảng Trống Video Ngắn MC Của Nhóm Tổng Kho Hà Nội (Bảo Minh, Phúc Khánh, Thịnh Phát, Mạnh Nguyễn, BestBuys)",
+            "competitors": "Bảo Minh, Phúc Khánh, Thịnh Phát, Mạnh Nguyễn, BestBuys",
+            "execution_and_hook": "Bảo Minh mới nhích lên 52 video TikTok dạng quay lướt nhưng chỉ đạt 77 followers; Thịnh Phát dừng YouTube từ 2022; Phúc Khánh, Mạnh Nguyễn và BestBuys gần như bỏ trống kênh video ngắn có MC đứng kho.",
+            "psychology_mechanism": "Khách mua giá kho rất sợ 'giá rẻ nhưng không biết kho ở đâu, thợ có làm ẩu không, nghỉ lễ có ai lắp không' — nếu chỉ thấy web chữ mà không thấy người thật việc thật sẽ rất ngại chuyển tiền hoặc đặt lịch.",
+            "strengths_to_learn": "Cấu trúc tách rõ phân khúc giá (ví dụ Top máy giặt dưới 9tr của Bảo Minh hay dải mã Funiki/Casper/LG/Electrolux của Thịnh Phát, Phúc Khánh).",
+            "gaps_for_hung_anh": "Khi cả 5 tổng kho đối thủ trực diện (Bảo Minh, Phúc Khánh, Thịnh Phát, Mạnh Nguyễn, BestBuys) đều thiếu MC xuất hiện thường xuyên và thiếu lịch giao lắp xuyên nghỉ lễ 01–03/01 rõ ràng, MC Hùng Anh chỉ cần quay đều mỗi ngày tại kho 214 Nguyễn Xiển và bàn giao tại công trình Hà Nội là chiếm trọn niềm tin khách khu vực."
+          }
+        ],
+        "trending_products_promos": [
+          {
+            "category": "Máy giặt sấy 2-in-1 (Electrolux 10/7kg, LG AI DD, Casper) vs Máy sấy rời xếp chồng (Funiki, Casper, LG/Electrolux Heatpump)",
+            "market_signal": "Hôm nay Mùng 1/01 Hà Nội có mưa nhỏ 15–19°C và từ mai 02/01 đến 07/01 chuyển RÉT ĐẬM 12–16°C kèm mưa phùn kéo dài; MediaMart vừa lên video Electrolux 10/7kg EWW1023P5SC đúng chiều 31/12.",
+            "promo_trend": "ĐMX 'Chào 2027' (tới 03/01) giảm tới 50% + 300–500K online + tặng kit xếp chồng LG; MediaMart (hết 03/01) giảm tới 70% + PMH 500K; SAMNEC (01–31/01) 'Mua 1 tặng 1' mũ bảo hiểm/sạc Xiaomi/đồng hồ. Hùng Anh không tặng quà ảo: lì xì đầu năm trừ thẳng 2–3 triệu tiền mặt, mở kho giao lắp xuyên 01–03/01."
+          },
+          {
+            "category": "Combo Thiết bị Nhà Mới & Chung cư mini chạy nước rút 5 tuần tới Tết Âm lịch 2027 (Funiki, Casper, LG, Tủ lạnh, Bình nóng lạnh)",
+            "market_signal": "Eco-Mart đẩy review Tủ lạnh Samsung 634L cho nhà mới; từ hôm nay 01/01/2027 chỉ còn ~5 tuần nữa tới Tết Nguyên Đán nên chủ căn hộ & chủ CHDV tranh thủ 3 ngày nghỉ lễ đi chốt đơn.",
+            "promo_trend": "Lợi thế ký trực tiếp nhà phân phối Funiki (Hòa Phát) & Casper giúp Hùng Anh ôm trọn gói B2B/nhà mới giá kho xuất đủ VAT 2027 và bảo hành công lắp 6 tháng."
+          },
+          {
+            "category": "Máy giặt lồng đứng & lồng ngang tải lớn 10.5–19kg cho đại gia đình đón Tết (LG, Panasonic, Funiki)",
+            "market_signal": "HC lên clip review máy giặt LG 19kg T2519SX5G và MediaMart đẩy Panasonic 10.5kg phục vụ nhu cầu giặt chăn ga rèm cửa dọn nhà đón Tết Âm 2027.",
+            "promo_trend": "Siêu thị tập trung giảm qua ví/ngân hàng & bốc thăm trúng thưởng (HC tới 05/02); Hùng Anh tư vấn thẳng bài toán công suất giặt vs sấy để khách không mua sai tải."
+          }
+        ],
+        "hot_buyer_questions": [
+          "Hôm nay Mùng 1 Tết Dương 01/01 và 2 ngày nghỉ cuối tuần 02–03/01, tổng kho Hùng Anh ở 56 Nguyễn Xiển có mở cửa giao lắp luôn trong ngày không?",
+          "Máy giặt sấy 2-trong-1 ghi 10/7kg (như Electrolux hay LG) có sấy khô hết 10kg quần áo một lần được không hay phải chia bớt đồ?",
+          "Tuần tới Hà Nội rét đậm 12–16°C kèm mưa phùn kéo dài từ 02–07/01, nên chọn máy sấy thông hơi Funiki/Casper cho tiết kiệm hay lên thẳng máy sấy bơm nhiệt Heatpump?",
+          "Nhà chung cư ban công kín hoặc góc bếp hẹp không đục ống thoát hơi thì lắp máy sấy loại nào để không bị hấp hơi nóng và chảy nước ra sàn?",
+          "Mua đầu năm mới 2027 trả thẳng tại kho Hùng Anh rẻ hơn siêu thị 2–3 triệu có phải hàng trưng bày xả kho không và được xuất hóa đơn VAT 2027 đầy đủ chứ?"
+        ],
+        "hung_anh_content_strategy": [
+          {
+            "pillar": "Tuyến 1 (35%): Skit 'Ngược Đời' & Thực Chiến Mở Kho Xuyên Lễ Hà Nội (Học mô-típ 1.4K view của HC)",
+            "goal": "Tạo điểm dừng ngón tay 3 giây đầu cho kênh mới 0 follower và chốt nóng khách nghỉ lễ 01–03/01 cần giao lắp ngay trước tuần rét đậm 12–16°C",
+            "format": "MC + Quay dựng tung hứng tình huống ngược đời 45s cạnh xe tải đang bốc hàng tại kho 214 Nguyễn Xiển."
+          },
+          {
+            "pillar": "Tuyến 2 (30%): Giải Mã Thông Số & Phản Biện Lỗi Mua Nhầm (VD: Giải mã 10/7kg, Sấy rời vs 2-in-1)",
+            "goal": "Bắt lưu lượng TikTok Search khi khách xem review siêu thị (Electrolux 10/7kg, LG AI DD) và kéo lượt Lưu (Save) video",
+            "format": "MC đứng cạnh máy có tem 10/7kg + giỏ đồ thật minh họa trực quan lỗi nhồi quá tải sấy."
+          },
+          {
+            "pillar": "Tuyến 3 (20%): Lì Xì Đầu Năm 2027 = Trừ Thẳng 2–3 Triệu Tiền Mặt (Đánh Bại Quà Tặng Ảo & Hàng Trưng Bày)",
+            "goal": "Xây dựng Brand Trust tuyệt đối khi trả thẳng tại kho: hàng mới 100% nguyên đai, không mũ bảo hiểm/PMH hình thức, chạy thử êm mới thu tiền",
+            "format": "MC đối chiếu phiếu quà tặng đầu năm vs tiền mặt tiết kiệm thực tế + cắt đai niêm phong thùng mới."
+          },
+          {
+            "pillar": "Tuyến 4 (15%): Đếm Ngược 5 Tuần Tới Tết Âm 2027 — Combo Nhà Mới & CHDV Funiki/Casper (VAT 2027)",
+            "goal": "Khai thác tệp khách hoàn thiện nhà trước Tết Nguyên Đán & chủ chung cư mini quanh trục Thanh Xuân – Hà Đông – Hoàng Mai",
+            "format": "Vlog giao lắp trọn bộ tại công trình + kiểm tra hóa đơn VAT 2027 và phiếu bảo hành công lắp 6 tháng."
+          }
+        ],
+        "ready_to_use_scripts": [
+          {
+            "title": "Kịch bản MC 1 (47 giây — Skit 'Ngược Đời' Mùng 1/01: 'Ngày lễ người ta nghỉ sao kho Nguyễn Xiển vẫn nổ máy xe tải?' + Lì xì trừ thẳng 2–3 triệu)",
+            "pillar": "Tuyến 1 & 3: Học format tiểu phẩm 'Ngược đời' (1.4K view HC) + Khai xuân mở kho xuyên 01–03/01 đón tuần rét đậm 12–16°C",
+            "setting": "Sân xuất hàng kho 214 Nguyễn Xiển sáng 01/01/2027 trời âm u mưa nhẹ; xe tải kho đang mở thùng bốc máy giặt sấy LG/Electrolux/Casper/Funiki nguyên đai; MC mặc áo polo/khoác gọn lịch sự.",
+            "hook_0_3s": "[Chữ to: 'NGƯỢC ĐỜI MÙNG 1/01 TẾT DƯƠNG!'] Quay dựng (chạy ra trước xe tải giả làm khách/quản lý): 'Ủa hôm nay Mùng 1 Tết Dương 2027 mà kho Hùng Anh vẫn nổ máy xe tải đi lắp máy giặt sấy — không cho anh em thợ nghỉ lễ à?!'",
+            "body_3_35s": "MC (cười đáp nhanh, nhịp jump-cut 3 ý dứt khoát):\n- 'Nghỉ sao được khi mai 02/01 Hà Nội chuyển rét đậm 12 đến 16 độ kèm mưa phùn cả tuần tới! Khách Hà Nội chỉ rảnh đúng 3 ngày nghỉ lễ 01 đến 03/01 ở nhà để nhận máy mà không phải xin nghỉ làm!'\n- 'Đầu năm nhiều chỗ bày trò tặng mũ bảo hiểm, sạc dự phòng hay phiếu mua hàng — riêng kho Hùng Anh lì xì thực tế bằng cách TRỪ THẲNG 2 đến 3 TRIỆU TIỀN MẶT khi mua trả thẳng hàng mới 100% nguyên đai nguyên kiện!'\n- (Quay cảnh thợ kiểm đai thùng) 'Đội xe và thợ riêng kho 56 Nguyễn Xiển chạy xuyên kỳ nghỉ nội thành Hà Nội, báo rõ vật tư trước khi đi, lắp xong chạy thử êm mới thanh toán và bảo hành công lắp 6 tháng!'",
+            "cta_35_47s": "'Nhà mình ở quận nào Hà Nội đang muốn tranh thủ 3 ngày nghỉ lắp luôn máy giặt sấy kịp tuần rét đậm? Comment [QUẬN + DÒNG MÁY] để kho Hùng Anh giữ chuyến xe chạy ngay hôm nay nhé!'",
+            "hashtags": "#tetduonglich2027 #maygiatsay #dienmayhunganh #56nguyenxien #hanoiret #tongkhodienmay"
+          },
+          {
+            "title": "Kịch bản MC 2 (48 giây — Giải mã thông số '10/7kg' trên máy giặt sấy & Bài toán 5 tuần tới Tết Âm 2027)",
+            "pillar": "Tuyến 2 & 4: Đánh vào video Electrolux 10/7kg của MediaMart + Tệp khách dọn nhà mới 5 tuần trước Tết Âm 2027",
+            "setting": "Góc trưng bày máy tại kho 214 Nguyễn Xiển có 1 máy giặt sấy 2-in-1 dán tem 10/7kg (Electrolux/LG) và ngay cạnh là cặp máy sấy rời Funiki/Casper/Heatpump; 1 chiếc chăn thu đông + giỏ đồ gia đình làm đạo cụ.",
+            "hook_0_3s": "[Chữ to: 'ĐỪNG TỐNG HẾT 10KG VÀO MÁY GIẶT SẤY 10/7KG!'] MC (ôm đống đồ định nhét vào lồng máy rồi khựng lại): 'Thấy máy giặt sấy ghi 10/7kg liền tống cả 10kg quần áo vừa giặt xong vào sấy luôn? Dừng ngay kẻo chạy 4 tiếng mà đồ vẫn ẩm!'",
+            "body_3_35s": "MC (chỉ tay vào 2 con số 10 và 7 trên máy, giải thích trực quan):\n- 'Số 10kg là tải GIẶT tối đa, còn số 7kg mới là tải SẤY chuẩn! Nếu anh chị nhồi đủ 10kg vào sấy chung 1 mẻ, 3kg dư ra sẽ bị bí hơi nóng, đồ vừa lâu khô vừa nhăn nhúm.'\n- 'Chỉ còn 5 tuần nữa là tới Tết Âm lịch 2027, chọn đúng ngay từ đầu theo 2 kiểu nhà Hà Nội:\n  Một là ban công chung cư chật chỉ vừa 1 máy → chốt máy 2-in-1 10/7kg nhưng khi sấy nhớ lấy bớt 30% đồ dày ra.\n  Hai là nhà có chỗ đặt cạnh hoặc xếp chồng lên máy giặt sẵn có → lấy luôn máy sấy rời 9 đến 10.5kg (Funiki, Casper thông hơi hoặc Heatpump LG, Electrolux) để sấy trọn một mẻ chăn ga cực nhàn!'\n- 'Cả 2 dòng tại kho 56 Nguyễn Xiển đều nguyên đai 100%, trả thẳng giá gốc rẻ hơn siêu thị 2 đến 3 triệu tiền mặt và xuất đủ hóa đơn VAT 2027.'",
+            "cta_35_48s": "'Comment ngay [SỐ NGƯỜI TRONG NHÀ + KIỂU BAN CÔNG] — Hùng Anh tư vấn chuẩn tải 10/7kg hay sấy rời và gửi báo giá kho khai xuân hôm nay 01/01 nhé!'",
+            "hashtags": "#maygiatsay107kg #maysaybomnhiet #kinhnghiemmuadienmay #funiki #casper #dienmayhunganh"
+          }
+        ],
+        "growth_tip_new_channel": "Mẹo tăng trưởng kênh TikTok mới ngày 01/01/2027 (Tận dụng TikTok Search theo mã model & Từ khóa địa phương đầu năm): Trong Kịch bản 2, hãy ghim bình luận đầu tiên ngay sau khi đăng với cú pháp chứa từ khóa tìm kiếm thực tế ('Giải thích thông số 10/7kg máy giặt sấy Electrolux EWW1023P5SC / LG & so sánh sấy rời Funiki Casper tại Hà Nội — Báo giá kho 56 Nguyễn Xiển không qua trung gian'). Đặt phụ đề to rõ ở 1/3 trên màn hình và đăng Kịch bản 1 lúc 11h00 sáng 01/01 (khung nghỉ trưa ngày lễ), Kịch bản 2 lúc 19h30 tối 01/01 để đón sóng tìm mua trước tuần rét đậm 02–07/01.",
+        "sources": [
+          {
+            "label": "Điện máy HC YouTube Shorts (31/12/2026) — 'Nhân viên có hiếu với công ty (Ngược đời)' (1,414 views), 'Nói chuyện kiểu trên trời!' (1,196 views), 'Máy giặt LG 19kg T2519SX5G' & TikTok @dienmayhc.official (85.3K followers / 678 video)",
+            "url": "https://www.youtube.com/shorts/PUtpIxt3KhU"
+          },
+          {
+            "label": "MediaMart YouTube Video & Shorts (31/12/2026) — 'Máy giặt sấy Electrolux Inverter 10/7Kg (EWW1023P5SC)' (208 views), 'Lý do là đây mọi người ơi' (953 views) & TikTok @mediamart.official (25K followers / 1,534 video)",
+            "url": "https://www.youtube.com/watch?v=GVpCf-sB-Ek"
+          },
+          {
+            "label": "Điện máy XANH YouTube Shorts & Video (31/12/2026) — 'Chỉ 165.000đ rinh ngay BÌNH ĐUN SIÊU TỐC Sunhouse' (380 views), 'Nồi chiên không dầu 1.390K' & TikTok @dienmayxanh.official (193.1K followers / 985 video, +7 video)",
+            "url": "https://www.youtube.com/shorts/zdllJDa_Wl0"
+          },
+          {
+            "label": "Eco-Mart YouTube (31/12/2026) — 'Review Tủ Lạnh Samsung RS80F65J2BSV 634L' (74 views) & TikTok @ecomart_official (14.2K followers / 1,092 video)",
+            "url": "https://www.youtube.com/watch?v=rRC6nAAVcts"
+          },
+          {
+            "label": "Điện máy Bảo Minh (@dienmaybaominh.vn / @dienmaybaominh246) — 'Dưới 9 triệu nên mua máy giặt nào?' (353 views) & TikTok nhích từ 51 → 52 video / 77 followers",
+            "url": "https://www.tiktok.com/@dienmaybaominh.vn"
+          },
+          {
+            "label": "4 Đại lý nhỏ / Tổng kho HN tách riêng — Phúc Khánh (dienmayphuckhanh.vn), Thịnh Phát (youtube.com/channel/UC3LZFzidGIFuUdUqfbWgOOw), Mạnh Nguyễn (manhnguyen.com.vn), BestBuys (muahangtaikho.vn)",
+            "url": "https://dienmayphuckhanh.vn"
+          },
+          {
+            "label": "VOV / VietNamNet / Dự báo thời tiết Hà Nội 01–07/01/2027 — Mùng 1/01 mưa nhỏ 15–19°C, từ 02–07/01 chuyển rét đậm 12–16°C kèm mưa phùn ẩm kéo dài",
+            "url": "https://vov.vn"
+          }
+        ]
+      }
+    },
     "2026-12-31": {
       "date": "2026-12-31",
       "facebook": {
